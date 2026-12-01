@@ -3,11 +3,16 @@
     .venv/bin/python tomo2_entes/2_extraer.py                         # todos los Tomos 2 vigentes del manifest
     .venv/bin/python tomo2_entes/2_extraer.py --anio 2018 --anio 2027
     .venv/bin/python tomo2_entes/2_extraer.py --pdf ruta.pdf --anio 2027 --fase proyecto   # un PDF suelto
+    .venv/bin/python tomo2_entes/2_extraer.py --forzar                # ignora la caché por documento
 
 Escribe, por documento, 1_extraccion/staging/stg_tomo2/<doc_id>_<tabla>.parquet con
 tabla ∈ {resumen, estado_gastos, transf_corr, transf_cap, totales} y un informe
 logs/extraccion_tomo2.json (páginas por tipo, filas, avisos). No valida cuadres: eso es 3_validar.py.
+
+Caché por documento: si su staging ya existe y se extrajo con el mismo código (huella de 2_extraer.py y
+t2_parseo.py), el documento se omite. --forzar la ignora. Así el maestro no repite los ≈ 45 s por PDF.
 """
+import hashlib
 import argparse
 import json
 import sys
@@ -24,6 +29,20 @@ from t2_parseo import (leer_cabecera, limites_anexo, lineas, parsear_anexo, pars
                        parsear_resumen)
 
 CLAVE = ["anio", "fase", "ente", "seccion", "seccion_den", "servicio", "servicio_den", "programa", "programa_den"]
+TABLAS = ("resumen", "estado_gastos", "transf_corr", "transf_cap", "totales")
+
+
+def huella_codigo() -> str:
+    """Huella del código que extrae: si cambia el parser, hay que volver a extraer."""
+    h = hashlib.sha256(VERSION_EXTRACTOR.encode())
+    for f in ("2_extraer.py", "t2_parseo.py"):
+        h.update((Path(__file__).resolve().parent / f).read_bytes())
+    return h.hexdigest()[:16]
+
+
+def en_cache(did: str, informes: dict, huella: str) -> bool:
+    return (informes.get(did, {}).get("huella_codigo") == huella
+            and all((STAGING / f"{did}_{t}.parquet").exists() for t in TABLAS))
 
 
 def reglas_verticales(pagina) -> list[float]:
@@ -87,6 +106,7 @@ def main() -> int:
     ap.add_argument("--anio", type=int, action="append")
     ap.add_argument("--fase", choices=["proyecto", "ley"])
     ap.add_argument("--pdf", type=Path, help="PDF suelto (requiere un único --anio y --fase)")
+    ap.add_argument("--forzar", action="store_true", help="vuelve a extraer aunque el staging esté al día")
     args = ap.parse_args()
 
     trabajos = []
@@ -104,16 +124,27 @@ def main() -> int:
 
     ruta_inf = LOGS / "extraccion_tomo2.json"
     informes = json.loads(ruta_inf.read_text()) if ruta_inf.exists() else {}
+    huella = huella_codigo()
+    omitidos = 0
     for ruta, anio, fase, sha in trabajos:
         did = doc_id(anio, fase, TOMO, sha)
+        if not args.forzar and en_cache(did, informes, huella):
+            omitidos += 1
+            continue
         dfs, inf = extraer_pdf(ruta, anio, fase)
         guardar(dfs, did, sha)
-        informes[did] = {"extraido_en": ahora(), **inf}
+        informes[did] = {"extraido_en": ahora(), "huella_codigo": huella, **inf}
         errores = sum(a["aviso"].startswith("ERROR") for a in inf["avisos"])
         print(f"{did}: páginas {inf['paginas']} · filas {inf['filas']} · avisos {len(inf['avisos'])} (errores {errores})")
+    if omitidos:
+        print(f"{omitidos} documentos sin cambios (staging al día; --forzar para repetirlos)")
     LOGS.mkdir(parents=True, exist_ok=True)
     ruta_inf.write_text(json.dumps(informes, ensure_ascii=False, indent=1))
-    log_evento("extraer_tomo2", documentos=len(trabajos))
+    log_evento("extraer_tomo2", documentos=len(trabajos), omitidos=omitidos)
+    errores = sum(a["aviso"].startswith("ERROR") for d in informes.values() for a in d.get("avisos", []))
+    if errores:
+        print(f"ERROR: {errores} páginas no se pudieron leer (ver logs/extraccion_tomo2.json)")
+        return 1
     return 0
 
 

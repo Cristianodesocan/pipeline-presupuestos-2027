@@ -87,3 +87,29 @@ fases:
     tareas:
       - {script: 3_carga/exportar_viz.py, destino: local}
       - {script: 3_carga/exportar_viz.py, args: [--fuente, supabase], destino: supabase}
+
+  # Tomo 2 (módulo tomo2_entes/): transferencias de los entes con presupuesto limitativo → gráfico 3 en Entes.
+  # Va al final porque valida y cuadra al euro contra los CSV de la web que genera «viz».
+  tomo2_extraccion:
+    depende: []
+    cache: false              # comprueba la web (descargas condicionales) y tiene su propia caché por documento
+    salidas: ["1_extraccion/staging/stg_tomo2/*_resumen.parquet"]
+    tareas:
+      - {script: tomo2_entes/1_descargar.py, filtro: true, forzar: true}
+      - {script: tomo2_entes/2_extraer.py, filtro: true, forzar: true}
+
+  tomo2:
+    depende: [tomo2_extraccion, viz]
+    cache: true
+    entradas: ["tomo2_entes/*.py", "config/entes_tomo2.yml", "config/clasificacion_subconceptos.yml",
+               "1_extraccion/staging/stg_tomo2/*_resumen.parquet", "1_extraccion/staging/stg_tomo2/*_estado_gastos.parquet",
+               "1_extraccion/staging/stg_tomo2/*_transf_corr.parquet", "1_extraccion/staging/stg_tomo2/*_transf_cap.parquet",
+               "1_extraccion/staging/stg_tomo2/*_totales.parquet",
+               "5_visualizacion/data/viz_capitulos.csv", "5_visualizacion/data/viz_treemap.csv",
+               "5_visualizacion/data/viz_transferencias.csv", "5_visualizacion/data/viz_transferencias_proyectos.csv"]
+    salidas: ["5_visualizacion/data/viz_transferencias_entes.csv", "5_visualizacion/data/viz_transferencias_entes_proyectos.csv",
+              "5_visualizacion/data/viz_entes_programas.csv", "5_visualizacion/data/viz_entes_notas.csv"]
+    tareas:
+      - {script: tomo2_entes/3_validar.py, bloqueante: true, nota: "V0-V9: cuadres internos y con la web"}
+      - {script: tomo2_entes/4_clasificar.py, bloqueante: true, nota: "concepto sin tipo o naturaleza sin resolver"}
+      - {script: tomo2_entes/5_exportar_viz.py, bloqueante: true, nota: "se niega a escribir si no cuadra con viz_capitulos.csv"}
