@@ -32,6 +32,17 @@ codigos_alternativos:
   ICI: [ICM]   # el Tomo 2 de 2015 ya dice «Instituto Canario de Igualdad»; la web lo tiene como ICM
                # (Instituto Canario de la Mujer, EICM_2015), antecesor de EICI_2016
 
+# Programas que cambian de organismo y siguen siendo el mismo programa (gráfico 6, evolución de los programas
+# de cada ente). En el ente de destino, los años anteriores a «desde» se toman del ente de origen y se etiquetan.
+# El trasvase del Parlamento (sección 01 de la CAC → ente) se enlaza desde el bloque «trasvases».
+enlaces_programas:
+  - {programa: "312B", de: ICHH, a: SCS, desde: 2026, tipo: traspaso,
+     nombre_de: "Instituto Canario de Hemodonación y Hemoterapia (ICHH)", nombre_a: "Servicio Canario de la Salud (SCS)",
+     nota: "El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH."}
+  - {programa: "232B", de: ICM, a: ICI, desde: 2016, tipo: cambio_ente,
+     nombre_de: "Instituto Canario de la Mujer (ICM)", nombre_a: "Instituto Canario de Igualdad (ICI)",
+     nota: "El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM."}
+
 # Cambios de perímetro que no son gasto nuevo. Se comprueban en 3_validar.py (V9), se exportan en la
 # Fase 4 y la web los señala en la Fase 5.
 trasvases:

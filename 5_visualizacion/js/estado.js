@@ -3,7 +3,7 @@
 import { comunicarEstado } from "./incrustar.js";
 
 const POR_DEFECTO = { tab: "peso", dim: "funciones", vista: "", anio: "", precios: "corrientes", color: "categoria",
-  medida: "importe", social: "0", seccion: "", zoom: "", sel: "", foco: "", prog: "", desde: "", hasta: "", paso: "" };
+  medida: "importe", social: "0", seccion: "", zoom: "", sel: "", foco: "", prog: "", ente6: "", desde: "", hasta: "", paso: "" };
 const VALIDOS = {
   tab: ["peso", "evolucion"], dim: ["funciones", "secciones", "programas", "entes"],
   precios: ["corrientes", "constantes"], color: ["categoria", "delta"], medida: ["importe", "por_habitante", "pct_pib", "var_pct"], social: ["0", "1"],
@@ -19,6 +19,7 @@ export function leerEstado() {
     if ((k === "desde" || k === "hasta" || k === "anio") && !/^\d{4}$/.test(v)) continue;
     if (k === "seccion" && !/^(\d{2}|varias|sin)$/.test(v)) continue;
     if (k === "prog" && !/^\d{3}[A-Z]$/.test(v)) continue;
+    if (k === "ente6" && !/^E[A-Z0-9]+_\d{4}$/.test(v)) continue;
     if (!VALIDOS[k] || VALIDOS[k].includes(v)) e[k] = v;
   }
   // selección de series: posición = ranura de color (los huecos se conservan para no repintar a nadie)
@@ -26,7 +27,8 @@ export function leerEstado() {
   e.zoom = e.zoom ? e.zoom.split("~") : [];
   e.foco = e.foco || null;     // partida fijada en el donut de capítulos (pestaña Peso)
   e.seccion = e.seccion || null;   // programas: solo los de una sección (clic en la leyenda); «varias» y «sin» incluidos
-  e.prog = e.prog || "";           // entes: programa del ente fijado al que se filtra el gráfico 3 (tabla de programas)
+  e.prog = e.prog || "";
+  e.ente6 = e.ente6 || "";         // entes, pestaña Evolución: ente cuyos programas desglosa el gráfico 6           // entes: programa del ente fijado al que se filtra el gráfico 3 (tabla de programas)
   return e;
 }
 

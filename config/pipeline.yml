@@ -108,7 +108,8 @@ fases:
                "5_visualizacion/data/viz_capitulos.csv", "5_visualizacion/data/viz_treemap.csv",
                "5_visualizacion/data/viz_transferencias.csv", "5_visualizacion/data/viz_transferencias_proyectos.csv"]
     salidas: ["5_visualizacion/data/viz_transferencias_entes.csv", "5_visualizacion/data/viz_transferencias_entes_proyectos.csv",
-              "5_visualizacion/data/viz_entes_programas.csv", "5_visualizacion/data/viz_entes_notas.csv"]
+              "5_visualizacion/data/viz_entes_programas.csv", "5_visualizacion/data/viz_entes_programas_serie.csv",
+              "5_visualizacion/data/viz_entes_notas.csv"]
     tareas:
       - {script: tomo2_entes/3_validar.py, bloqueante: true, nota: "V0-V9: cuadres internos y con la web"}
       - {script: tomo2_entes/4_clasificar.py, bloqueante: true, nota: "concepto sin tipo o naturaleza sin resolver"}

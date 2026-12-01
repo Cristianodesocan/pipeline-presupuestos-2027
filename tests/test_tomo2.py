@@ -405,3 +405,43 @@ def test_cache_por_documento_de_la_extraccion(tmp_path, monkeypatch):
     assert EXT.en_cache("2027_proyecto_t2_x", informes, h)
     assert not EXT.en_cache("2027_proyecto_t2_x", informes, "otra")       # cambió el parser
     assert not EXT.en_cache("2018_ley_t2_y", informes, h)                 # documento nuevo
+
+
+# ---------------------------------------------------------------- gráfico 6: evolución de los programas de cada ente
+@pytest.fixture(scope="module")
+def serie_prog():
+    datos = RAIZ / "5_visualizacion" / "data"
+    from t2_entes import cargar_config, ids_estables
+    cap = pd.read_csv(datos / "viz_capitulos.csv", dtype={"seccion": str, "programa": str})
+    nombres = pd.read_csv(datos / "viz_entes_programas.csv", dtype={"programa": str})
+    return EXP.serie_programas(cap, nombres, ids_estables(), cargar_config()), cap
+
+
+def test_serie_programas_cuadra_con_viz_capitulos(serie_prog):
+    s, cap = serie_prog
+    assert EXP.cuadre_serie(s, cap).ok.all()
+    assert list(s.columns) == EXP.COLS_SERIE and not s.duplicated(["anio", "id_serie"]).any()
+
+
+def test_serie_programas_enlaces_trazables(serie_prog):
+    s, cap = serie_prog
+    b = s[s.id_serie == "ESCS_2015|312B"].set_index("anio")
+    assert b.loc[2015, "fuente"].endswith("(ICHH)") and b.loc[2025, "fuente"].endswith("(ICHH)") and b.loc[2026, "fuente"] == "ente"
+    assert (b.enlace == "traspaso").all()
+    assert s[s.id_serie == "EICHH_2015|312B"].salida.iloc[0].startswith("Pasa al Servicio Canario de la Salud")
+    i = s[s.id_serie == "EICI_2016|232B"].set_index("anio")
+    assert i.loc[2015, "fuente"] == "Instituto Canario de la Mujer (ICM)" and i.loc[2016, "fuente"] == "ente"
+    # Parlamento: hasta 2021, la suma de la sección 01 (programa 911A) de viz_capitulos
+    p = s[s.id_serie == "EPC01_2022|911A"].set_index("anio")
+    ref = cap[(cap.dimension == "programa") & (cap.seccion == "01") & (cap.programa == "911A") & (cap.anio == 2018)]
+    assert p.loc[2018, "fuente"] == "Sección 01 de la CAC" and p.loc[2018, "importe"] == ref[EXP.CAPS_1_8].sum(axis=1).sum()
+    assert (p.enlace == "trasvase").all() and p.primer_anio.iloc[0] == 2015
+
+
+def test_serie_programas_etiquetas(serie_prog):
+    s, _ = serie_prog
+    meta = s.drop_duplicates("id_serie").set_index("id_serie")
+    assert meta.loc["ESCS_2015|312D", "fondos_ue"] and meta.loc["ESCS_2015|312H", "fondos_ue"]
+    assert not meta.loc["ESCS_2015|312F", "fondos_ue"]
+    assert meta.loc["EISTA_2015|462A", "renombrado"] and not meta.loc["ESCS_2015|312F", "renombrado"]
+    assert meta.loc["EISTA_2015|912A", "anios"] < meta.loc["EISTA_2015|912A", "ultimo_anio"] - meta.loc["EISTA_2015|912A", "primer_anio"] + 1

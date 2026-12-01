@@ -17,6 +17,7 @@ import {
 } from "./entidades.js";
 import { candidatas, filasSeries, FORMATO_MEDIDA, MAX_SERIES, pintarLineas } from "./lineas.js";
 import { calcularRanking, pintarRanking } from "./ranking.js";
+import { calcularProgramasEnte6, ESTADOS, filasTooltipPrograma } from "./programas_ente.js";
 import { construirPasos, pintarRecorrido } from "./recorrido.js";
 import {
   filasDetalle, filasTreemap, filasVisibles, filtroSeccion, nombreFiltroSeccion, pesoEnSeccion, pintarTreemap, rutaHasta,
@@ -125,7 +126,8 @@ for (const [id, tab] of [["tab-peso", "peso"], ["tab-evolucion", "evolucion"]]) 
     if (e.key === "ArrowRight" || e.key === "ArrowLeft") { estado.tab = estado.tab === "peso" ? "evolucion" : "peso"; actualizar(); $(`tab-${estado.tab}`).focus(); }
   });
 }
-for (const [boton, tabla] of [["ver-tabla-peso", "tabla-peso"], ["ver-tabla-evo", "tabla-evo"], ["ver-tabla-entidades", "tabla-entidades"]]) {
+for (const [boton, tabla] of [["ver-tabla-peso", "tabla-peso"], ["ver-tabla-evo", "tabla-evo"], ["ver-tabla-entidades", "tabla-entidades"],
+  ["ver-tabla-programas-6", "tabla-programas-6"]]) {
   $(boton).addEventListener("click", () => {
     const t = $(tabla); t.hidden = !t.hidden;
     $(boton).setAttribute("aria-expanded", !t.hidden); $(boton).textContent = t.hidden ? "Ver tabla" : "Ocultar tabla";
@@ -559,7 +561,8 @@ function pintarEvolucion() {
       .map((k) => ({ titulo: k, valor: (d) => d[k] })),
     { titulo: "euros_por_habitante", valor: (d) => (d.importe != null && datos.poblacion(d.anio) ? d.importe / datos.poblacion(d.anio) : null) }],
     largas);
-  pintarCambios(soc);
+  const { desde, hasta } = pintarCambios(soc);
+  pintarProgramasEnte6(desde, hasta, cands);
 }
 
 /* ---------- ranking «¿qué ha cambiado?» entre dos años */
@@ -579,20 +582,94 @@ function pintarCambios(soc) {
     + `${cfg.vistas ? ` · vista ${vistaNombre()}` : ""}${cfg.social && estado.social === "1" ? " · solo gasto social" : ""}`;
   pintarRanking({ contenedor: $("ranking"), res, desde, hasta, enLineas: new Set((estado.sel || []).filter(Boolean)),
     alElegir: (id) => {
+      const enEntes = cfg.nombre === "entes";
+      if (enEntes) estado.ente6 = id;                      // Entes: el ente elegido se desglosa por programas (gráfico 6)
       if (!estado.sel.includes(id)) {
         const libre = estado.sel.indexOf(null);
         if (libre >= 0) estado.sel[libre] = id;
         else if (estado.sel.length < MAX_SERIES) estado.sel.push(id);
         else estado.sel[MAX_SERIES - 1] = id;             // lleno: sustituye la última
         actualizar();
-      }
-      desplazarA("card-lineas");
+      } else if (enEntes) pintar();
+      desplazarA(enEntes && datos.hayProgramasEntes ? "card-programas-ente" : "card-lineas");
     } });
   $("pie-ranking").textContent = `${res.n} partidas comparables en los dos años.`
     + (res.excluidas ? ` ${res.excluidas} quedan fuera por no tener dato comparable en uno de ellos (altas, bajas o cambios de código)`
       + (cfg.nombre === "programas" && estado.vista !== "familia" ? "; la vista Familia recupera parte de ellas." : ".") : "")
-    + " Clic en una barra para añadirla al gráfico 4. Fuente: Tomo 3. Elaboración propia, ODESOCAN.";
+    + (cfg.nombre === "entes" && datos.hayProgramasEntes
+      ? " Clic en una barra para añadirla al gráfico 4 y ver sus programas en el gráfico 6."
+      : " Clic en una barra para añadirla al gráfico 4.")
+    + " Fuente: Tomo 3. Elaboración propia, ODESOCAN.";
+  return { desde, hasta };
 }
+
+/* ---------- gráfico 6 (Entes): ¿qué ha cambiado en los programas del ente elegido en el gráfico 5? */
+function pintarProgramasEnte6(desde, hasta, cands) {
+  const card = $("card-programas-ente");
+  card.hidden = cfg.nombre !== "entes" || !datos.hayProgramasEntes;
+  if (card.hidden) return;
+  const conDatos = cands.filter((c) => datos.serieProgramasEnte(c.id).length);
+  const id = conDatos.some((c) => c.id === estado.ente6) ? estado.ente6
+    : (estado.sel || []).find((s) => s && conDatos.some((c) => c.id === s)) || (conDatos[0] || {}).id;
+  const sel = $("ente-6");
+  sel.replaceChildren(...conDatos.map((c) => Object.assign(document.createElement("option"),
+    { value: c.id, textContent: sinCodigo(c.etiqueta), selected: c.id === id })));
+  const nombre = sinCodigo((conDatos.find((c) => c.id === id) || {}).etiqueta || "");
+  $("titulo-programas-6").textContent = `¿Qué ha cambiado en los programas de ${nombre} entre ${desde} y ${hasta}`
+    + `${datos.fases.get(hasta) === "proyecto" ? " (Proyecto)" : ""}?`;
+  $("sub-programas-6").textContent = `Programas del ente en ${preciosTxt()} · caps. 1-8 · mismos años que el gráfico 5`;
+  if (!id || desde === hasta) {
+    $("programas-6").replaceChildren(Object.assign(document.createElement("p"), { className: "cargando",
+      textContent: desde === hasta ? "Elige dos años distintos en el gráfico 5." : "Sin programas para este ente." }));
+    $("tabla-programas-6").replaceChildren(); $("csv-programas-6").onclick = null; $("pie-programas-6").textContent = "";
+    return;
+  }
+  const res = calcularProgramasEnte6(datos, estado, id, desde, hasta);
+  pintarRanking({ contenedor: $("programas-6"), res, desde, hasta, enLineas: new Set(), alElegir: null, conEtiquetas: true,
+    titulos: ["Suben", "Bajan"], filasTooltip: filasTooltipPrograma, vacio: "Este ente no tiene programas en ninguno de los dos años." });
+
+  // tabla y CSV: todos los programas del ente, con su importe en cada año (precios elegidos)
+  const f = (a) => (estado.precios === "constantes" ? datos.deflactorDe(a) : 1);
+  const valorEn = (d, a) => { const r = d.filas.find((x) => x.anio === a); return r ? r.importe * f(a) : null; };
+  const cols = [{ titulo: "Programa", valor: (d) => d.etiqueta },
+    { titulo: `${desde}→${hasta}`, valor: (d) => ESTADOS[d.estado] },
+    { titulo: "Etiquetas", valor: (d) => d.tags.map((x) => x.texto).join(" · ") || "—" },
+    ...datos.anios.map((a) => ({ titulo: String(a), valor: (d) => valorEn(d, a), fmt: (v) => (v == null ? "—" : fmt.meur(v).replace(" M€", "")),
+      numero: true, completo: (v) => `${fmt.entero(v)} €` }))];
+  pintarTabla($("tabla-programas-6"), cols, res.todos);
+  const largas = res.todos.flatMap((d) => d.filas.map((r) => ({ ...r, d })));
+  $("csv-programas-6").onclick = () => descargarCSV(`programas_${id}_${desde}_${hasta}_${estado.precios}.csv`, [
+    { titulo: "id_serie", valor: (r) => r.id_serie }, { titulo: "programa", valor: (r) => r.programa },
+    { titulo: "programa_den", valor: (r) => r.programa_den }, { titulo: "anio", valor: (r) => r.anio },
+    { titulo: `importe_${estado.precios}`, valor: (r) => Math.round(r.importe * f(r.anio)) },
+    { titulo: "fuente", valor: (r) => (r.fuente === "ente" ? nombre : r.fuente) }, { titulo: "enlace", valor: (r) => r.enlace || "" },
+    { titulo: `estado_${desde}_${hasta}`, valor: (r) => ESTADOS[r.d.estado] },
+    { titulo: "etiquetas", valor: (r) => r.d.tags.map((x) => x.texto).join(" · ") }], largas);
+
+  // pie: lo que no se ve en las barras y el cuadre con el total del ente del gráfico 5
+  const serieEnte = datos.series.filter((d) => d.dimension === "ente" && d.id_estable === id && d.precios === estado.precios);
+  const totalEnte = (a) => (serieEnte.find((d) => d.anio === a) || {}).importe;
+  const propio = (a) => d3.sum(res.todos, (d) => { const r = d.filas.find((x) => x.anio === a && x.fuente === "ente"); return r ? r.importe * f(a) : 0; });
+  const partes = [`${res.n} ${res.n === 1 ? "programa" : "programas"} con importe en ${desde} o en ${hasta}.`];
+  if (res.entreMedias.length) {
+    partes.push(`Además, solo entre medias: ${res.entreMedias.map((d) => `${d.programa} (${d3.min(d.filas, (r) => r.anio)}`
+      + `${d3.max(d.filas, (r) => r.anio) > d3.min(d.filas, (r) => r.anio) ? `-${d3.max(d.filas, (r) => r.anio)}` : ""})`).join(", ")}.`);
+  }
+  for (const a of [desde, hasta]) {
+    const te = totalEnte(a), sp = propio(a);
+    if (te != null && Math.abs(te - sp) > 1000) {
+      partes.push(`En ${a}, la suma de sus programas (${fmt.meur(sp)}) difiere en ${fmt.meurSigno(sp - te)} del total del ente en el gráfico 5: diferencia del propio Tomo.`);
+    }
+  }
+  const ajenos = res.todos.filter((d) => d.ajenoDesde);
+  if (ajenos.length) {
+    partes.push(`En ${desde}, ${ajenos.map((d) => d.programa).join(", ")} se compara${ajenos.length > 1 ? "n" : ""} con su importe en `
+      + `${[...new Set(ajenos.map((d) => d.ajenoDesde))].join(" y ")}. ${ajenos[0].meta.nota_enlace}`);
+  }
+  partes.push("Fuente: Tomo 3 (programas de cada ente, caps. 1-8) y Tomo 2 (nombres). Elaboración propia, ODESOCAN.");
+  $("pie-programas-6").textContent = partes.join(" ");
+}
+$("ente-6").addEventListener("change", (e) => { estado.ente6 = e.target.value; pintar(); });
 for (const id of ["rank-desde", "rank-hasta"]) {
   $(id).addEventListener("change", (e) => { estado[id === "rank-desde" ? "desde" : "hasta"] = e.target.value; pintar(); });
 }

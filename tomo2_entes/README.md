@@ -173,6 +173,7 @@ Exporta la serie que usa la web (ley 2015-2026 y proyecto 2027) a `5_visualizaci
 | `viz_transferencias_entes_proyectos.csv` | proyecto × subconcepto (con municipio e isla) | 2.087 |
 | `viz_entes_notas.csv` | notas por ente (el trasvase del Parlamento) | 1 |
 | `viz_entes_programas.csv` | nombre de cada programa de cada ente y año | 515 |
+| `viz_entes_programas_serie.csv` | evolución de cada programa de cada ente (gráfico 6), con trazabilidad | 568 |
 
 **Guarda**: antes de escribir comprueba, en los dos sentidos, que la suma por año × `id_estable` × programa × capítulo
 coincide al euro con `cap_4`/`cap_7` de `viz_capitulos.csv`. Hoy cuadran los 341 pares. Si no cuadra, no escribe
@@ -198,3 +199,25 @@ Así la web los trata igual en las dos fuentes.
   - el **trasvase del Parlamento**, desde 2022 (`viz_entes_notas.csv`);
   - en el **SCS**, cuánto de «familias e ISFL» son recetas farmacéuticas.
 - Los datos son opcionales: sin estos CSV, la web oculta el gráfico 3 en Entes, igual que antes.
+
+## Gráfico 6: evolución de los programas de cada ente (pestaña Evolución)
+
+`serie_programas()` en `5_exportar_viz.py` genera `viz_entes_programas_serie.csv`: una fila por año × ente × programa, con el importe de los caps. 1-8.
+
+- **Trazabilidad.** Cada programa se sigue por su código dentro del ente. Los que cambian de organismo son el mismo programa y se enlazan:
+  - en el ente de destino, los años anteriores se toman del de origen (columna `fuente`) y se etiquetan (`enlace`, `nota_enlace`);
+  - en el de origen, `salida` dice adónde pasa.
+
+  | Caso | Origen | Destino | Desde | Configuración |
+  |---|---|---|---|---|
+  | 312B Hemodonación y Hemoterapia | ICHH | SCS | 2026 | `config/entes_tomo2.yml · enlaces_programas` |
+  | 232B Igualdad | ICM | ICI | 2016 | `config/entes_tomo2.yml · enlaces_programas` |
+  | 911A/B/E/F/O/P | sección 01 de la CAC | Parlamento | 2022 | `trasvases` |
+
+  No hay más enlaces. Por ejemplo, el ACEC 323A (hasta 2021) y el 321C (desde 2022) tienen nombres distintos, así que no se tratan como el mismo programa.
+- **Metadatos de cada serie:** `primer_anio`, `ultimo_anio`, `anios` (con ellos la web detecta los programas intermitentes), `renombrado` y `fondos_ue` (MRR o REACT-EU en el nombre).
+- **Guarda:** las filas propias del ente (`fuente = ente`) suman, al euro, sus caps. 1-8 de `viz_capitulos.csv`. Hoy cuadran 198/198.
+
+En la web (`js/programas_ente.js`, que dibuja con `pintarRanking`), los programas del ente se comparan entre los años Desde y Hasta del gráfico 5:
+- cada uno sale como *continuo*, *nuevo*, *desaparece* o *solo entre medias*, con sus etiquetas;
+- un clic en un ente del gráfico 5 lo elige para el gráfico 6, y la elección queda en la URL (`ente6=…`).

@@ -334,6 +334,8 @@ footer { color: var(--text-muted); font-size: .875rem; padding: 18px 16px 32px; 
   .acciones .btn { flex: 1; min-height: 44px; }
   .acciones .mini-campo { flex: 1; justify-content: space-between; }
   .mini-campo select { flex: 1; }
+  #card-programas-ente .acciones .mini-campo { flex: 1 1 100%; }   /* gráfico 6: el ente, en su propia fila */
+  #ente-6 { min-width: 0; min-height: 44px; }
   .barra-foco .buscador, .selector .buscador { width: 100%; }
   .barra-foco .pista { display: none; }   /* la lista ya dice qué hace cada toque */
   .buscador input { width: 100%; min-height: 46px; }
