@@ -26,6 +26,20 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 | 4 · Exportación | `5_exportar_viz.py` | `5_visualizacion/data/viz_transferencias_entes*.csv`, `viz_entes_notas.csv` | hecho |
 | 5 · Web | `5_visualizacion/js/*` | gráfico 3 en la dimensión Entes + tabla de programas | hecho |
 
+Con el orquestador, que es lo habitual: las dos fases van al final del DAG de `config/pipeline.yml`.
+
+```bash
+.venv/bin/python 00_maestro.py --pasos tomo2_extraccion,tomo2    # descarga, extracción, validación, clasificación y exportación
+.venv/bin/python 00_maestro.py --pasos tomo2_extraccion --anio 2027 --fase proyecto --forzar   # repetir un documento
+```
+
+- `tomo2_extraccion` no se cachea como fase: `1_descargar.py` hace descargas condicionales y `2_extraer.py` omite los
+  documentos cuyo staging ya se extrajo con el mismo código (huella de `2_extraer.py` y `t2_parseo.py`).
+- `tomo2` se cachea por la huella de su código, su configuración, el staging y los CSV de la web contra los que cuadra.
+- Sus tres tareas son puertas de calidad: si una falla, el maestro se detiene y no se escribe nada en la web.
+
+Scripts sueltos, en el mismo orden:
+
 ```bash
 .venv/bin/python tomo2_entes/1_descargar.py                     # 16 PDF (2015-2027, ley y proyectos)
 .venv/bin/python tomo2_entes/2_extraer.py                       # ≈ 45 s por documento

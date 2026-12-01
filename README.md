@@ -31,14 +31,18 @@ python3 -m venv .venv.nosync && ln -s .venv.nosync .venv   # fuera de iCloud (ve
 .venv/bin/python 00_maestro.py --pasos analisis --solo programas
 .venv/bin/python 00_maestro.py --destino ambos --confirmar-produccion   # también Supabase (producción)
 .venv/bin/python 00_maestro.py --forzar --estricto               # sin cachés; los avisos de calidad también bloquean
+.venv/bin/python 00_maestro.py --pasos tomo2_extraccion,tomo2    # solo el Tomo 2 (transferencias de los entes)
 ```
 
-- **DAG:** `config/pipeline.yml` contiene las fases `extraccion → transformacion → carga → analisis → carga_analisis → viz`, sus tareas, dependencias, entradas y salidas. Cada tarea es un script que se lanza como subproceso con el mismo intérprete, así que sigue pudiendo ejecutarse suelto.
+- **DAG:** `config/pipeline.yml` contiene las fases `extraccion → transformacion → carga → analisis → carga_analisis → viz → tomo2_extraccion → tomo2`, sus tareas, dependencias, entradas y salidas.
+  Las dos últimas son el módulo [`tomo2_entes/`](tomo2_entes/README.md):
+  - `tomo2_extraccion` descarga y extrae los Tomos 2 (acepta `--anio`, `--fase` y `--forzar`, y tiene caché por documento);
+  - `tomo2` valida (V0-V9), clasifica y exporta los CSV de la dimensión Entes. Depende de `viz`, porque cuadra al euro contra `viz_capitulos.csv`. Cada tarea es un script que se lanza como subproceso con el mismo intérprete, así que sigue pudiendo ejecutarse suelto.
 - **Caché por fase:**
   - **Cuándo se omite una fase:** cuando la huella SHA-256 de sus entradas (código, configuración, crosswalks validados y artefactos previos) no ha cambiado desde la última ejecución correcta y sus salidas existen.
   - **Qué cuenta en la caché:** también los parámetros (`--destino`, `--solo`, `--anio`, `--fase`).
   - **Extracción:** no se cachea a nivel de fase, porque tiene su propia caché por documento y comprueba la web.
-- **Fail-fast:** si `validar_extraccion.py` o `2_transformacion/validar.py` fallan, el pipeline se detiene antes de cargar nada. El maestro nunca lanza una fase cuyas dependencias no tienen salidas.
+- **Fail-fast:** si `validar_extraccion.py` o `2_transformacion/validar.py` fallan, el pipeline se detiene antes de cargar nada. En el Tomo 2 son puertas `3_validar.py`, `4_clasificar.py` y `5_exportar_viz.py`, que no escribe si no cuadra. El maestro nunca lanza una fase cuyas dependencias no tienen salidas.
 - **Log:**
   - `logs/pipeline.jsonl` guarda una línea por tarea (`run_id`, script, código, duración).
   - `logs/maestro/<run_id>.log` guarda la salida completa.

@@ -22,7 +22,20 @@ def args(**kw):
 
 def test_dag_real_valido_y_en_orden():
     dag = maestro.cargar_dag()
-    assert maestro.orden_topologico(dag) == ["extraccion", "transformacion", "carga", "analisis", "carga_analisis", "viz"]
+    assert maestro.orden_topologico(dag) == ["extraccion", "transformacion", "carga", "analisis", "carga_analisis", "viz",
+                                             "tomo2_extraccion", "tomo2"]
+
+
+def test_plan_tomo2_pasa_filtro_y_forzar_y_sus_puertas_bloquean():
+    dag = maestro.cargar_dag()
+    p = dict(maestro.plan(dag, ["tomo2_extraccion", "tomo2"], args(anio=2015, fase="ley", forzar=True)))
+    assert [t["script"] for t in p["tomo2_extraccion"]] == ["tomo2_entes/1_descargar.py", "tomo2_entes/2_extraer.py"]
+    for t in p["tomo2_extraccion"]:
+        assert t["cmd"][-5:] == ["--anio", "2015", "--fase", "ley", "--forzar"]
+    assert [t["script"] for t in p["tomo2"]] == ["tomo2_entes/3_validar.py", "tomo2_entes/4_clasificar.py",
+                                               "tomo2_entes/5_exportar_viz.py"]
+    assert all(t.get("bloqueante") for t in p["tomo2"])
+    assert "viz" in dag["tomo2"]["depende"]          # cuadra contra los CSV que genera «viz»
 
 
 def test_ciclo_detectado():

@@ -389,3 +389,19 @@ def test_lugares_y_programas_exportados():
     cap = pd.read_csv(datos / "viz_capitulos.csv", dtype={"programa": str})
     ref = cap[(cap.dimension == "ente") & (cap.vista == "programa")]
     assert set(zip(ref.anio, ref.id_estable, ref.programa)) <= set(zip(prog.anio, prog.id_estable, prog.programa))
+
+
+# ---------------------------------------------------------------- integración en 00_maestro.py
+EXT = _modulo("extraer_t2_cache", "2_extraer.py")
+
+
+def test_cache_por_documento_de_la_extraccion(tmp_path, monkeypatch):
+    monkeypatch.setattr(EXT, "STAGING", tmp_path)
+    h = EXT.huella_codigo()
+    informes = {"2027_proyecto_t2_x": {"huella_codigo": h}}
+    assert not EXT.en_cache("2027_proyecto_t2_x", informes, h)            # falta el staging
+    for t in EXT.TABLAS:
+        (tmp_path / f"2027_proyecto_t2_x_{t}.parquet").write_bytes(b"")
+    assert EXT.en_cache("2027_proyecto_t2_x", informes, h)
+    assert not EXT.en_cache("2027_proyecto_t2_x", informes, "otra")       # cambió el parser
+    assert not EXT.en_cache("2018_ley_t2_y", informes, h)                 # documento nuevo
