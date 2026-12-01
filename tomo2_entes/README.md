@@ -22,8 +22,8 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 | 1a · Fuentes | `1_descargar.py` | `1_extraccion/raw/<año>/<fase>/tomo2_<sha8>.pdf` + `logs/manifest.jsonl` | hecho |
 | 1b · Extracción | `2_extraer.py` | `1_extraccion/staging/stg_tomo2/<doc_id>_<tabla>.parquet` + `logs/extraccion_tomo2.json` | hecho |
 | 2 · Enlace y validación | `3_validar.py` | `logs/validacion_tomo2.json` (V0-V9) | hecho |
-| 3 · Clasificación | `4_clasificar.py` | `stg_tomo2/clasificado_transferencias.parquet`, `revision_clasificacion.md` | en revisión |
-| 4 · Exportación | `5_exportar_viz.py` | `5_visualizacion/data/viz_transferencias_entes*.csv` | pendiente |
+| 3 · Clasificación | `4_clasificar.py` | `stg_tomo2/clasificado_transferencias.parquet`, `revision_clasificacion.md` | hecho |
+| 4 · Exportación | `5_exportar_viz.py` | `5_visualizacion/data/viz_transferencias_entes*.csv`, `viz_entes_notas.csv` | hecho |
 | 5 · Web | `5_visualizacion/js/*` | gráfico 3 en la dimensión Entes | pendiente |
 
 ```bash
@@ -32,6 +32,7 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 .venv/bin/python tomo2_entes/2_extraer.py --anio 2018 --anio 2027
 .venv/bin/python tomo2_entes/3_validar.py                      # V0-V9; sale ≠ 0 si falla una bloqueante
 .venv/bin/python tomo2_entes/4_clasificar.py                   # tipo de entidad y naturaleza → revision_clasificacion.md
+.venv/bin/python tomo2_entes/5_exportar_viz.py                 # CSV de la web; se niega a escribir si no cuadra (--comprobar: solo informa)
 .venv/bin/python -m pytest tests/test_tomo2.py
 ```
 
@@ -142,3 +143,25 @@ De 9 proyectos comunes, 6 coinciden. Los otros 3 tienen explicación:
 
 La revisión humana está en `revision_clasificacion.md`: concepto → tipo, subconceptos y naturaleza, casos dudosos
 (410, 482), los 5 mayores proyectos de cada tipo, el cruce y la distribución por ente.
+
+**Decisiones de la revisión (2026-12-01):**
+1. El concepto 410 se queda como tipo nuevo **ACAC · Administración de la CAC**.
+2. Las **recetas farmacéuticas del SCS** (unos 7.000 M€ entre 2015 y 2027) se quedan en **familias e ISFL**, junto al resto
+   de partidas, para reflejar la realidad de la clasificación económica. La web lo explica en la nota del gráfico.
+
+## Exportación (`5_exportar_viz.py`)
+
+Exporta la serie que usa la web (ley 2015-2026 y proyecto 2027) a `5_visualizacion/data/`:
+
+| Fichero | Grano | Filas |
+|---|---|---|
+| `viz_transferencias_entes.csv` | año × ente × programa × servicio × capítulo × tipo de entidad × naturaleza | 737 |
+| `viz_transferencias_entes_proyectos.csv` | proyecto × subconcepto (con municipio e isla) | 2.087 |
+| `viz_entes_notas.csv` | notas por ente (el trasvase del Parlamento) | 1 |
+
+**Guarda**: antes de escribir comprueba, en los dos sentidos, que la suma por año × `id_estable` × programa × capítulo
+coincide al euro con `cap_4`/`cap_7` de `viz_capitulos.csv`. Hoy cuadran los 341 pares. Si no cuadra, no escribe
+nada y sale con código 1. La escritura es atómica.
+
+El informe de control (consola y `logs/exportacion_tomo2.json`) da, por ente y año, los caps. 4 y 7, su % sobre el
+total del ente y los 5 tipos receptores principales. Para el último año da también el desglose por servicio.

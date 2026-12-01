@@ -323,3 +323,41 @@ def test_tipos_coinciden_con_los_de_la_web():
 
 def test_clave_nombre_para_el_cruce():
     assert CLA._clave_nombre("Fundación ADSIS.") == CLA._clave_nombre("FUNDACION  ADSIS")
+
+
+# ---------------------------------------------------------------- Fase 4: exportación
+EXP = _modulo("exportar_t2", "5_exportar_viz.py")
+
+
+def _caps_ref(cap4, cap7=0):
+    return pd.DataFrame([{"dimension": "ente", "vista": "programa", "anio": 2027, "fase": "proyecto",
+                          "id_estable": "EICV_2015", "programa": "261D", "cap_4": cap4, "cap_7": cap7}])
+
+
+def _agregado(importe, capitulo=4):
+    return pd.DataFrame([{"anio": 2027, "fase": "proyecto", "id_estable": "EICV_2015", "programa": "261D",
+                          "capitulo": capitulo, "importe": importe}])
+
+
+def test_guarda_cuadra_y_detecta_descuadres():
+    assert EXP.cuadre(_agregado(100), _caps_ref(100)).ok.all()
+    assert not EXP.cuadre(_agregado(99), _caps_ref(100)).ok.all()           # descuadre
+    assert not EXP.cuadre(_agregado(100), _caps_ref(100, 5)).ok.all()       # cap. 7 en la web sin exportar
+
+
+def test_csv_exportados_cuadran_con_la_web():
+    datos = RAIZ / "5_visualizacion" / "data"
+    ruta = datos / "viz_transferencias_entes.csv"
+    if not ruta.exists():
+        pytest.skip("sin viz_transferencias_entes.csv: python tomo2_entes/5_exportar_viz.py")
+    agr = pd.read_csv(ruta, dtype={"programa": str, "servicio": str})
+    assert list(agr.columns) == EXP.COLS_AGREGADO
+    proy = pd.read_csv(datos / "viz_transferencias_entes_proyectos.csv",
+                       dtype={"programa": str, "servicio": str, "proyecto_cod": str, "subconcepto": str})
+    assert list(proy.columns) == EXP.COLS_PROYECTOS
+    assert proy.importe.sum() == agr.importe.sum()
+    cap = pd.read_csv(datos / "viz_capitulos.csv", dtype={"seccion": str, "programa": str})
+    assert EXP.cuadre(agr, cap).ok.all()
+    notas = pd.read_csv(datos / "viz_entes_notas.csv")
+    assert list(notas.columns) == EXP.COLS_NOTAS
+    assert (notas.id_estable == "EPC01_2022").any() and notas.nota.str.contains("Trasvase").all()

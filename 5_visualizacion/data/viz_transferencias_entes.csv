@@ -1,0 +1,738 @@
+anio,fase,id_estable,programa,servicio,servicio_den,capitulo,sector_orden,sector,tipo_entidad_id,tipo_entidad,naturaleza,importe
+2015,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÙBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Sin distinguir,53270
+2015,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,264653
+2015,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,147062
+2015,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,24459
+2015,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,460000
+2015,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,45213
+2015,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,16306
+2015,ley,EICM_2015,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,402374
+2015,ley,EICM_2015,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Sin distinguir,10000
+2015,ley,EICM_2015,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,5065000
+2015,ley,EICM_2015,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,802583
+2015,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,6
+2015,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,6
+2015,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,79482
+2015,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,18060000
+2015,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,866400
+2015,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,27223462
+2015,ley,EISTA_2015,462A,4501,INSTITUT0 CANARIO DE ESTADÍSTICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Sin distinguir,103000
+2015,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,32899720
+2015,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,55250
+2015,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,451853
+2015,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,142000
+2015,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,7,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,800000
+2015,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,9468330
+2015,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,56727564
+2015,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,20483883
+2015,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,6275440
+2015,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,6750996
+2015,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,1543921
+2015,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,7000000
+2015,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,3199957
+2015,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,2132549
+2015,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,1067203
+2015,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,4625504
+2015,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Sin distinguir,2246854
+2015,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,322841
+2015,ley,ESCS_2015,311C,3952,GERENCIA SERVICIOS SANITARIOS LANZAROTE,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,100071
+2015,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,35724287
+2015,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,468369
+2015,ley,ESCS_2015,312C,3919,SECRETARIA DEL SERVICIO,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,700000
+2015,ley,ESCS_2015,312C,3923,DIRECCIÓN GENERAL DE RECURSOS ECONOMICOS,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,1800000
+2015,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,1890321
+2015,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,2543132
+2015,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,3635105
+2015,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,377376
+2015,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,663590
+2015,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,1816112
+2015,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,3503910
+2015,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,26575224
+2015,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,450698940
+2015,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,130000
+2015,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,600000
+2016,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÙBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Sin distinguir,53407
+2016,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,271491
+2016,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,150875
+2016,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,33000
+2016,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,460000
+2016,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,45213
+2016,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,20000
+2016,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,402374
+2016,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Sin distinguir,10000
+2016,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,60000
+2016,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,5065000
+2016,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,898373
+2016,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,17116800
+2016,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,500000
+2016,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,8195248
+2016,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,26390609
+2016,ley,EISTA_2015,462A,4501,INSTITUT0 CANARIO DE ESTADÍSTICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Sin distinguir,156000
+2016,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,29399720
+2016,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,55250
+2016,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,480000
+2016,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,82000
+2016,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,81340
+2016,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,7,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,600000
+2016,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,10676365
+2016,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,62061962
+2016,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,33827163
+2016,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,6597898
+2016,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,3856798
+2016,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,2015759
+2016,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,10975198
+2016,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,5929200
+2016,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,1929841
+2016,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,1067203
+2016,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,4625504
+2016,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Sin distinguir,2449562
+2016,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,322841
+2016,ley,ESCS_2015,311C,3952,GERENCIA SERVICIOS SANITARIOS LANZAROTE,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,100071
+2016,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,35724287
+2016,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,468369
+2016,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,1890321
+2016,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,2543132
+2016,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,3635105
+2016,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,377376
+2016,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,663590
+2016,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,1816112
+2016,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,3503910
+2016,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,26575224
+2016,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,450818699
+2016,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,30000
+2016,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,600000
+2017,ley,EATC_2015,932A,7201,AGENCIA TRIBUTARIA CANARIA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Sin distinguir,255370
+2017,ley,EATC_2015,932A,7201,AGENCIA TRIBUTARIA CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,50000
+2017,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Sin distinguir,53942
+2017,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,289733
+2017,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,160999
+2017,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,33000
+2017,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,560000
+2017,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,60000
+2017,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,60000
+2017,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,402374
+2017,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Sin distinguir,10000
+2017,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,80000
+2017,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,5250317
+2017,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,898373
+2017,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,18416400
+2017,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,1776800
+2017,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,30043444
+2017,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,34932428
+2017,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,105250
+2017,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,480000
+2017,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,82000
+2017,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,15310024
+2017,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,85699958
+2017,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,37847338
+2017,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,6691313
+2017,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,6174266
+2017,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,2139582
+2017,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,8855222
+2017,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,7153250
+2017,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,1929841
+2017,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,1067203
+2017,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,4667211
+2017,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Sin distinguir,2457483
+2017,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,384898
+2017,ley,ESCS_2015,311C,3952,GERENCIA SERVICIOS SANITARIOS LANZAROTE,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,100071
+2017,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,36366287
+2017,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,468369
+2017,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,300000
+2017,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,2027908
+2017,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,2731061
+2017,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,3803726
+2017,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,405263
+2017,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,712626
+2017,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,1952418
+2017,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,3762837
+2017,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,26575224
+2017,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,450818699
+2017,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,30000
+2017,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,1228000
+2018,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Sin distinguir,56055
+2018,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,277933
+2018,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,154443
+2018,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,88400
+2018,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,590000
+2018,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,60000
+2018,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,439945
+2018,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Sin distinguir,10000
+2018,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,4910317
+2018,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,1968373
+2018,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,50000
+2018,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,15840000
+2018,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,3526800
+2018,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,38043444
+2018,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,39202428
+2018,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,835250
+2018,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,654888
+2018,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,82000
+2018,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Sin distinguir,1000000
+2018,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,18639219
+2018,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,72259410
+2018,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,64116143
+2018,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Sin distinguir,1300000
+2018,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,7085284
+2018,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,3773877
+2018,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,4736676
+2018,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Sin distinguir,8855222
+2018,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,6174250
+2018,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Sin distinguir,1989841
+2018,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,1590003
+2018,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,4807211
+2018,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Sin distinguir,2457483
+2018,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,391898
+2018,ley,ESCS_2015,311C,3952,GERENCIA SERVICIOS SANITARIOS LANZAROTE,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,100071
+2018,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,37393736
+2018,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,498369
+2018,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,300000
+2018,ley,ESCS_2015,312C,3923,DIRECCIÓN GENERAL DE RECURSOS ECONOMICOS,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Sin distinguir,5000000
+2018,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,2177908
+2018,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,2844407
+2018,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,337270
+2018,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,4078726
+2018,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,555263
+2018,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,735934
+2018,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,2065764
+2018,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,4037837
+2018,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Sin distinguir,26575224
+2018,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,493223980
+2018,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Sin distinguir,30000
+2018,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Sin distinguir,1528000
+2019,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Transferencia,56055
+2019,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Transferencia,277933
+2019,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,154443
+2019,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,88400
+2019,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,590000
+2019,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Transferencia,60000
+2019,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,446474
+2019,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,10000
+2019,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,6400317
+2019,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,978373
+2019,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,150000
+2019,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,50000
+2019,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,18416400
+2019,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,8750000
+2019,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,1100000
+2019,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Subvención,2591410
+2019,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,1850000
+2019,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,138600
+2019,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,5000000
+2019,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,18047300
+2019,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,44932428
+2019,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,105250
+2019,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,480000
+2019,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,82000
+2019,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,1000000
+2019,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,132220733
+2019,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,18578804
+2019,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,1300000
+2019,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,8677318
+2019,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,7301879
+2019,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,8855222
+2019,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,10181013
+2019,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,60000
+2019,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Transferencia,1929841
+2019,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,15000
+2019,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,1524203
+2019,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,60000
+2019,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5273934
+2019,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,120000
+2019,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,2703233
+2019,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,391898
+2019,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,38393736
+2019,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,498369
+2019,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,300000
+2019,ley,ESCS_2015,312C,3923,DIRECCIÓN GENERAL DE RECURSOS ECONOMICOS,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,5000000
+2019,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2230374
+2019,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2899907
+2019,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,337270
+2019,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,4576888
+2019,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,565833
+2019,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,767731
+2019,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2119107
+2019,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,4535999
+2019,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,28361095
+2019,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,495849708
+2019,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,30000
+2019,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,1800527
+2020,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Transferencia,62112
+2020,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Transferencia,347248
+2020,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,192960
+2020,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,88400
+2020,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,590000
+2020,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Transferencia,60000
+2020,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,446474
+2020,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,10000
+2020,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,6850317
+2020,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,1068373
+2020,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,500000
+2020,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,250000
+2020,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,50000
+2020,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,18416400
+2020,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,8750000
+2020,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,700000
+2020,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,4500000
+2020,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,5000000
+2020,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,7600000
+2020,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,21329600
+2020,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,48835921
+2020,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,105250
+2020,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,804888
+2020,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,82000
+2020,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,155213508
+2020,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,18578804
+2020,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,2300000
+2020,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,9044305
+2020,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,13378150
+2020,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,8855222
+2020,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,10710820
+2020,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,1989841
+2020,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,1067203
+2020,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,5273934
+2020,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,2703233
+2020,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,10000
+2020,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,356898
+2020,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,42093736
+2020,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,818369
+2020,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,300000
+2020,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,50000
+2020,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2343239
+2020,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3048552
+2020,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,307270
+2020,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5420544
+2020,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,586893
+2020,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,795191
+2020,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2183974
+2020,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5437439
+2020,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,29361095
+2020,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,497297998
+2020,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,150000
+2020,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,1661777
+2021,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Transferencia,64026
+2021,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Transferencia,298874
+2021,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,166079
+2021,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,88400
+2021,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,590000
+2021,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,200000
+2021,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Transferencia,60000
+2021,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,586474
+2021,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,10000
+2021,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,7000317
+2021,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,1908048
+2021,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,100000
+2021,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,500000
+2021,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,15940000
+2021,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,9750000
+2021,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,250000
+2021,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,3100000
+2021,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,19529696
+2021,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,13300000
+2021,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,21430800
+2021,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,53222300
+2021,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,415046
+2021,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,837000
+2021,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,82000
+2021,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,1000000
+2021,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,142352285
+2021,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,18578804
+2021,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,1300000
+2021,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,11556375
+2021,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,25549522
+2021,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2021,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,10357998
+2021,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,10710820
+2021,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,2186254
+2021,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,1625926
+2021,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,5399934
+2021,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,2783233
+2021,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,356898
+2021,ley,ESCS_2015,311C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,150000
+2021,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,46312163
+2021,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,10000
+2021,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,913369
+2021,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,300000
+2021,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,4925855
+2021,ley,ESCS_2015,312C,3923,DIRECCIÓN GENERAL DE RECURSOS ECONOMICOS,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,20000
+2021,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2343239
+2021,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3048552
+2021,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,571313
+2021,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5156501
+2021,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,586893
+2021,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,795191
+2021,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2183974
+2021,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5437439
+2021,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,OEPCAC,Otras entidades públicas de la CAC,Transferencia,100000
+2021,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,32173380
+2021,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,505044196
+2021,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,30000
+2021,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,1661777
+2022,ley,ECES_2015,911J,7001,CONSEJO ECONÓMICO Y SOCIAL,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,66000
+2022,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Transferencia,298874
+2022,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,166079
+2022,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,88400
+2022,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,715197
+2022,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Transferencia,60000
+2022,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,586474
+2022,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,20000
+2022,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,7450317
+2022,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,1938009
+2022,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,10000
+2022,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,500000
+2022,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,15000000
+2022,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,993500
+2022,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,100000
+2022,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,16200000
+2022,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,21777396
+2022,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2400000
+2022,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,10630995
+2022,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,2000000
+2022,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,6500000
+2022,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,7000000
+2022,ley,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3419700
+2022,ley,EPC01_2022,911O,0102,AUDIENCIA DE CUENTAS,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,7707
+2022,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,56992300
+2022,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,415046
+2022,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,837000
+2022,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,158141
+2022,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,217197486
+2022,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,7000000
+2022,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,2300000
+2022,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,13724923
+2022,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,21889490
+2022,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2022,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,10357998
+2022,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,2186254
+2022,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,1625926
+2022,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,5399934
+2022,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,2783233
+2022,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,356898
+2022,ley,ESCS_2015,311C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,150000
+2022,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,47374683
+2022,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,10000
+2022,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,713369
+2022,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,500000
+2022,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,4925854
+2022,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2343239
+2022,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3048552
+2022,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,571313
+2022,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5156501
+2022,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,586893
+2022,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,795191
+2022,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2183974
+2022,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5437439
+2022,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,OEPCAC,Otras entidades públicas de la CAC,Transferencia,100000
+2022,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,33110860
+2022,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,505044196
+2022,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,250000
+2022,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,30000
+2022,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,2061777
+2023,ley,ECES_2015,911J,7001,CONSEJO ECONÓMICO Y SOCIAL,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,86000
+2023,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Transferencia,64026
+2023,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Transferencia,298874
+2023,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,166079
+2023,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,88400
+2023,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,685468
+2023,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Transferencia,60000
+2023,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,591173
+2023,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,25000
+2023,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,8550317
+2023,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,2778310
+2023,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,10000
+2023,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,2773600
+2023,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,200000
+2023,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,15000000
+2023,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,19207142
+2023,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,14442649
+2023,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,21848195
+2023,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2400000
+2023,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,15155740
+2023,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,250400
+2023,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,7181622
+2023,ley,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3419700
+2023,ley,EPC01_2022,911O,0102,AUDIENCIA DE CUENTAS,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,7494
+2023,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,58082300
+2023,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,1575046
+2023,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,837000
+2023,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,158141
+2023,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,15000000
+2023,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,192304956
+2023,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,2600000
+2023,ley,ESCE_2015,241H,5070,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,11466557
+2023,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,13724923
+2023,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,21383876
+2023,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2023,ley,ESCE_2015,241K,5070,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,1979344
+2023,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,22357998
+2023,ley,ESCE_2015,241L,5070,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,3523024
+2023,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,2492009
+2023,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,1684624
+2023,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,5734966
+2023,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,2922396
+2023,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,356898
+2023,ley,ESCS_2015,311C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,150000
+2023,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,47874683
+2023,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,10000
+2023,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,720863
+2023,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,25331
+2023,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,500000
+2023,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,2280010
+2023,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2394909
+2023,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3120232
+2023,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,571313
+2023,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5949419
+2023,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,670170
+2023,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,836560
+2023,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2275787
+2023,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,6337439
+2023,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,OEPCAC,Otras entidades públicas de la CAC,Transferencia,100000
+2023,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,33110860
+2023,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,522144196
+2023,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,275000
+2023,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,25800
+2023,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,45000
+2023,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,2061777
+2024,ley,ECES_2015,911J,7001,CONSEJO ECONÓMICO Y SOCIAL,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,40000
+2024,ley,ECES_2015,911J,7001,CONSEJO ECONÓMICO Y SOCIAL,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,166000
+2024,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Transferencia,64026
+2024,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Transferencia,298874
+2024,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,166079
+2024,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,88400
+2024,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,650000
+2024,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,736468
+2024,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Transferencia,60000
+2024,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,527968
+2024,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,20000
+2024,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,8600317
+2024,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,1888009
+2024,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,10000
+2024,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,3699719
+2024,ley,EICV_2015,261B,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,1000000
+2024,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,15000000
+2024,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,16540177
+2024,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,12037460
+2024,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2024,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,15945800
+2024,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,9000000
+2024,ley,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,2000
+2024,ley,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3700000
+2024,ley,EPC01_2022,911F,0103,CONSEJO CONSULTIVO,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,2000
+2024,ley,EPC01_2022,911O,0102,AUDIENCIA DE CUENTAS,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,26494
+2024,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,59162300
+2024,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,475046
+2024,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,837000
+2024,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,158141
+2024,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Transferencia,5000000
+2024,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,210191971
+2024,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,2600000
+2024,ley,ESCE_2015,241H,5070,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,897866
+2024,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,14965454
+2024,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,20451687
+2024,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2024,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,20357998
+2024,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,2492009
+2024,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,1684624
+2024,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,6044266
+2024,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,3021193
+2024,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,356898
+2024,ley,ESCS_2015,311C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,175331
+2024,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,51674683
+2024,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,35000
+2024,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,860863
+2024,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,500000
+2024,ley,ESCS_2015,312C,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,5000
+2024,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2394909
+2024,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3120232
+2024,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,571313
+2024,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5949419
+2024,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,670170
+2024,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,836560
+2024,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2275787
+2024,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,6337439
+2024,ley,ESCS_2015,312C,3953,GERENCIA SERVICIOS SANITARIOS FUERTEVENTURA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,500000
+2024,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,2,Sector público autonómico,OEPCAC,Otras entidades públicas de la CAC,Transferencia,100000
+2024,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,33110860
+2024,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,643291984
+2024,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,275000
+2024,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,25800
+2024,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,45000
+2024,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,2061777
+2025,ley,ECES_2015,911J,7001,CONSEJO ECONÓMICO Y SOCIAL,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,40000
+2025,ley,ECES_2015,911J,7001,CONSEJO ECONÓMICO Y SOCIAL,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,66000
+2025,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Transferencia,64026
+2025,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Transferencia,298874
+2025,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,166079
+2025,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,88400
+2025,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,40000
+2025,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,736468
+2025,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Transferencia,60000
+2025,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,30000
+2025,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,8683893
+2025,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,1757359
+2025,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,10000
+2025,ley,EICV_2015,261A,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,600000
+2025,ley,EICV_2015,261B,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,2000000
+2025,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,15000000
+2025,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,18637711
+2025,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,5500000
+2025,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2025,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,11424189
+2025,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,400
+2025,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,1700000
+2025,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,4800000
+2025,ley,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,2000
+2025,ley,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3700000
+2025,ley,EPC01_2022,911F,0103,CONSEJO CONSULTIVO,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,2000
+2025,ley,EPC01_2022,911O,0102,AUDIENCIA DE CUENTAS,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,26494
+2025,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,59162300
+2025,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,475046
+2025,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,1177421
+2025,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,158141
+2025,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,1000000
+2025,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,214367449
+2025,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,2600000
+2025,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,14774363
+2025,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,19562998
+2025,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2025,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,23357998
+2025,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,1968675
+2025,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,1684624
+2025,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,6512609
+2025,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,3905229
+2025,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,356898
+2025,ley,ESCS_2015,311A,3919,SECRETARÍA DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,30000
+2025,ley,ESCS_2015,311C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,175331
+2025,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,255000
+2025,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,875863
+2025,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,500000
+2025,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2394909
+2025,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3120232
+2025,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,571313
+2025,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,5949419
+2025,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,670170
+2025,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,836560
+2025,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2275787
+2025,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,6337439
+2025,ley,ESCS_2015,312F,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,2,Sector público autonómico,OEPCAC,Otras entidades públicas de la CAC,Transferencia,100000
+2025,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,632988982
+2025,ley,ESCS_2015,312F,3923,DIRECCIÓN GENERAL DE RECURSOS ECONÓMICOS,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,1000000
+2025,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,275000
+2025,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,25800
+2025,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,45000
+2025,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,2061777
+2026,ley,ECES_2015,911J,7001,CONSEJO ECONÓMICO Y SOCIAL,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,106000
+2026,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Transferencia,64026
+2026,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,298874
+2026,ley,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,166079
+2026,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,146400
+2026,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,20000
+2026,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,706468
+2026,ley,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Transferencia,60000
+2026,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,30000
+2026,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,8643893
+2026,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,2298015
+2026,ley,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,7,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,10000
+2026,ley,EICV_2015,261B,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,2000000
+2026,ley,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,15000000
+2026,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,8400000
+2026,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,5500000
+2026,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2026,ley,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,7680912
+2026,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,125200
+2026,ley,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,2000000
+2026,ley,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,2000
+2026,ley,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3769000
+2026,ley,EPC01_2022,911F,0103,CONSEJO CONSULTIVO,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,2000
+2026,ley,EPC01_2022,911O,0102,AUDIENCIA DE CUENTAS,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,28994
+2026,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,59162300
+2026,ley,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,475046
+2026,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,1203089
+2026,ley,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,158141
+2026,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,1100000
+2026,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,216132814
+2026,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,2600000
+2026,ley,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,541950
+2026,ley,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,14774363
+2026,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,19637330
+2026,ley,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2026,ley,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,20357998
+2026,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,1968675
+2026,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,1684624
+2026,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,6720391
+2026,ley,ESCS_2015,231A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,4011681
+2026,ley,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,356898
+2026,ley,ESCS_2015,311C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,175331
+2026,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,638000
+2026,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,951388
+2026,ley,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,1917000
+2026,ley,ESCS_2015,312C,3931,DIRECCIÓN AREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3005612
+2026,ley,ESCS_2015,312C,3932,DIRECCIÓN AREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,4060177
+2026,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,571313
+2026,ley,ESCS_2015,312C,3933,DIRECCIÓN AREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,6526900
+2026,ley,ESCS_2015,312C,3934,DIRECCIÓN AREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,877318
+2026,ley,ESCS_2015,312C,3935,DIRECCIÓN AREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,1160677
+2026,ley,ESCS_2015,312C,3936,DIRECCIÓN AREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2872533
+2026,ley,ESCS_2015,312C,3937,DIRECCIÓN AREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,6975727
+2026,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,2,Sector público autonómico,OEPCAC,Otras entidades públicas de la CAC,Transferencia,100000
+2026,ley,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,615379194
+2026,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,275000
+2026,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,25800
+2026,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,45000
+2026,ley,ESCS_2015,313A,3921,SALUD PÙBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,1000000
+2026,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,3061777
+2026,ley,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,7,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,500000
+2027,proyecto,ECES_2015,911J,7001,CONSEJO ECONÓMICO Y SOCIAL,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,110240
+2027,proyecto,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,2,Sector público autonómico,ACAC,Administración de la CAC,Transferencia,64026
+2027,proyecto,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,298874
+2027,proyecto,EICAP_2015,921G,4301,INSTITUTO CANARIO DE ADMINISTRACIÓN PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,166079
+2027,proyecto,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,5,Empresas privadas,EMP,Empresas privadas,Transferencia,116920
+2027,proyecto,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,20000
+2027,proyecto,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,706468
+2027,proyecto,EICCA_2015,413A,4401,INSTITUTO CANARIO DE CALIDAD AGROALIMENTARIA,7,5,Empresas privadas,EMP,Empresas privadas,Transferencia,147000
+2027,proyecto,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,1,Administración del Estado,EST,Estado y sus organismos,Transferencia,300045
+2027,proyecto,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Transferencia,8600317
+2027,proyecto,EICI_2016,232B,4801,INSTITUTO CANARIO DE IGUALDAD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,1766359
+2027,proyecto,EICV_2015,261C,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,15000000
+2027,proyecto,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,31095000
+2027,proyecto,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,6500000
+2027,proyecto,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,3000000
+2027,proyecto,EICV_2015,261D,4901,INSTITUTO CANARIO DE LA VIVIENDA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,21176105
+2027,proyecto,EICV_2015,261D,4970,MECANISMO PARA LA RECUPERACIÓN Y LA RESILIENCIA,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,5000000
+2027,proyecto,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,2000
+2027,proyecto,EPC01_2022,911A,0101,SERVICIOS GENERALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3769000
+2027,proyecto,EPC01_2022,911F,0103,CONSEJO CONSULTIVO,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,2000
+2027,proyecto,EPC01_2022,911O,0102,AUDIENCIA DE CUENTAS,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,28994
+2027,proyecto,EPC01_2022,911P,0101,SERVICIOS GENERALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,30000
+2027,proyecto,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,4,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,59162300
+2027,proyecto,ERTPC_2015,921J,7101,RADIOTELEVISIÓN CANARIA,7,2,Sector público autonómico,SMCAC,Sociedades mercantiles públicas de la CAC,Transferencia,475046
+2027,proyecto,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,1203089
+2027,proyecto,ESCE_2015,241E,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,158141
+2027,proyecto,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,1100000
+2027,proyecto,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,215755814
+2027,proyecto,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Subvención,2600000
+2027,proyecto,ESCE_2015,241H,5001,SERVICIO CANARIO DE EMPLEO,7,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,625327
+2027,proyecto,ESCE_2015,241J,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,14774363
+2027,proyecto,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,19837330
+2027,proyecto,ESCE_2015,241K,5001,SERVICIO CANARIO DE EMPLEO,7,5,Empresas privadas,EMP,Empresas privadas,Subvención,2000000
+2027,proyecto,ESCE_2015,241L,5001,SERVICIO CANARIO DE EMPLEO,4,5,Empresas privadas,EMP,Empresas privadas,Subvención,27356295
+2027,proyecto,ESCS_2015,231A,3921,SALUD PÚBLICA,4,4,Corporaciones locales,AYTO,Ayuntamientos y sus entes,Subvención,1968675
+2027,proyecto,ESCS_2015,231A,3921,SALUD PÚBLICA,4,4,Corporaciones locales,CAB,Cabildos insulares y sus entes,Subvención,1684624
+2027,proyecto,ESCS_2015,231A,3921,SALUD PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,6720391
+2027,proyecto,ESCS_2015,231A,3921,SALUD PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,4100219
+2027,proyecto,ESCS_2015,311A,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,356898
+2027,proyecto,ESCS_2015,311C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FUND,Fundaciones (no públicas de la CAC),Transferencia,175331
+2027,proyecto,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,638000
+2027,proyecto,ESCS_2015,312C,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,951388
+2027,proyecto,ESCS_2015,312C,3931,DIRECCIÓN ÁREA FUERTEVENTURA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,3005612
+2027,proyecto,ESCS_2015,312C,3932,DIRECCIÓN ÁREA LANZAROTE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,4060177
+2027,proyecto,ESCS_2015,312C,3933,DIRECCIÓN ÁREA GRAN CANARIA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,6526900
+2027,proyecto,ESCS_2015,312C,3934,DIRECCIÓN ÁREA LA GOMERA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,877318
+2027,proyecto,ESCS_2015,312C,3935,DIRECCIÓN ÁREA EL HIERRO,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,1160677
+2027,proyecto,ESCS_2015,312C,3936,DIRECCIÓN ÁREA LA PALMA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,2872533
+2027,proyecto,ESCS_2015,312C,3937,DIRECCIÓN ÁREA TENERIFE,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,6975727
+2027,proyecto,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,2,Sector público autonómico,OEPCAC,Otras entidades públicas de la CAC,Transferencia,100000
+2027,proyecto,ESCS_2015,312F,3922,DIRECCIÓN GENERAL DE PROGRAMAS ASISTENCIALES,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Transferencia,724580571
+2027,proyecto,ESCS_2015,313A,3921,SALUD PÚBLICA,4,3,Universidades públicas,UNIV,Universidades públicas canarias,Subvención,275000
+2027,proyecto,ESCS_2015,313A,3921,SALUD PÚBLICA,4,6,Familias e instituciones sin fines de lucro,FAMISFL,Familias e instituciones sin fines de lucro,Subvención,25800
+2027,proyecto,ESCS_2015,465A,3918,DIRECCIÓN DEL SERVICIO CANARIO DE LA SALUD,4,2,Sector público autonómico,FPCAC,Fundaciones públicas de la CAC,Transferencia,3061777

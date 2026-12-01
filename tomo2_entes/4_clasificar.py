@@ -23,7 +23,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from t2_comun import CONFIG, LOGS, MODULO, STAGING, VIZ_DATA, ahora, cargar_staging, log_evento  # noqa: E402
+from t2_comun import CONFIG, LOGS, MODULO, STAGING, VIZ_DATA, ahora, cargar_staging, log_evento, serie  # noqa: E402
 from t2_entes import enlazar  # noqa: E402
 
 SALIDA = STAGING / "clasificado_transferencias.parquet"
@@ -103,12 +103,6 @@ def cruce_tomos_7_8(c: pd.DataFrame) -> pd.DataFrame:
     nuestro["tomos_7_8"] = nuestro.clave.map(ref)
     comunes = nuestro[nuestro.tomos_7_8.notna()].drop(columns="clave")
     return comunes.assign(coincide=comunes.tipo_entidad_id == comunes.tomos_7_8)
-
-
-def serie(c: pd.DataFrame) -> pd.DataFrame:
-    """Una versión por año, como la web: la ley y, en 2027, el proyecto."""
-    ultima = c.groupby("anio").fase.agg(lambda s: "ley" if "ley" in set(s) else "proyecto")
-    return c[c.fase == c.anio.map(ultima)]
 
 
 # ---------------------------------------------------------------- informe de revisión

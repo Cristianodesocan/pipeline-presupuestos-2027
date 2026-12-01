@@ -61,3 +61,9 @@ def cargar_staging(tabla: str, docs: list[dict] | None = None):
             raise FileNotFoundError(f"falta {ruta.name}: ejecuta tomo2_entes/2_extraer.py")
         partes.append(pd.read_parquet(ruta))
     return pd.concat(partes, ignore_index=True) if partes else pd.DataFrame()
+
+
+def serie(df):
+    """Una versión por año, como la web: la ley y, si no hay ley (2027), el proyecto."""
+    ultima = df.groupby("anio").fase.agg(lambda s: "ley" if "ley" in set(s) else "proyecto")
+    return df[df.fase == df.anio.map(ultima)]
