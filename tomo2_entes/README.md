@@ -21,7 +21,7 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 |---|---|---|---|
 | 1a · Fuentes | `1_descargar.py` | `1_extraccion/raw/<año>/<fase>/tomo2_<sha8>.pdf` + `logs/manifest.jsonl` | hecho |
 | 1b · Extracción | `2_extraer.py` | `1_extraccion/staging/stg_tomo2/<doc_id>_<tabla>.parquet` + `logs/extraccion_tomo2.json` | hecho |
-| 2 · Validación | `3_validar.py` | `logs/validacion_tomo2.json` (V1-V8) | pendiente |
+| 2 · Enlace y validación | `3_validar.py` | `logs/validacion_tomo2.json` (V0-V9) | hecho |
 | 3 · Clasificación | `4_clasificar.py` | `config/clasificacion_subconceptos.yml`, `revision_clasificacion.md` | pendiente |
 | 4 · Exportación | `5_exportar_viz.py` | `5_visualizacion/data/viz_transferencias_entes*.csv` | pendiente |
 | 5 · Web | `5_visualizacion/js/*` | gráfico 3 en la dimensión Entes | pendiente |
@@ -30,6 +30,7 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 .venv/bin/python tomo2_entes/1_descargar.py                     # 15 PDF (2016-2027, ley y proyectos)
 .venv/bin/python tomo2_entes/2_extraer.py                       # ≈ 45 s por documento
 .venv/bin/python tomo2_entes/2_extraer.py --anio 2018 --anio 2027
+.venv/bin/python tomo2_entes/3_validar.py                      # V0-V9; sale ≠ 0 si falla una bloqueante
 .venv/bin/python -m pytest tests/test_tomo2.py
 ```
 
@@ -69,3 +70,49 @@ Detalles de la maqueta que resuelve el parser:
   del código. Si la línea suelta va en negrita, se asigna al proyecto más cercano; si va en redonda, a la
   descripción del subconcepto anterior. Un corte con guion al final de línea se suelda («TENE-» + «RIFE»).
 - **Proyecto que sigue en la página siguiente**: se arrastra por (tipo, ente, servicio, programa).
+
+## Enlace con la web (`config/entes_tomo2.yml`, `t2_entes.py`)
+
+Cada denominación del Tomo 2 se pasa a un código de ente (SCS, ICV, PC01…) mediante su nombre normalizado
+(sin tildes ni espacios, en mayúsculas), con alias para los cambios de nombre:
+- APMU: «Ag.Protección Medio Urbano y Natural» en 2016-2017, «Ag. Canaria (de) Protección del Medio Natural» desde 2018;
+- RINC: «Rincon» o «Rincón».
+
+El `id_estable` de cada año **no se escribe a mano**: se toma de la etiqueta «Nombre (CÓDIGO)» de
+`viz_treemap.csv`. Así el enlace usa exactamente los mismos ids que la web.
+
+### Trasvase del Parlamento
+
+Hasta 2021, el Parlamento era la **sección 01** de la CAC (programas 911A/B/E/F/O/P), y sus transferencias
+ya están en `viz_transferencias.csv`. Desde 2022 es un **ente** con presupuesto propio (EPC01_2022, en el Tomo 2),
+financiado por la transferencia de la **sección 08, programa 912L** (tipo PARL).
+
+Es un **trasvase**, no gasto nuevo: el total del Parlamento en el Tomo 2 es, al euro, esa transferencia
+(V9, 2022-2027). Por ejemplo, en 2027: 48.508.816 € = 47.886.503 (cap. 4) + 622.313 (cap. 7). Por eso no se
+suma al gasto de la CAC. La nota vive en `config/entes_tomo2.yml` (`trasvases`): se exportará en la Fase 4
+y la web la mostrará en la Fase 5.
+
+## Validación (`3_validar.py`)
+
+| Id | Comprobación | Tipo | Resultado (2016-2027) |
+|---|---|---|---|
+| V0 | Cada ente tiene `id_estable` y los entes de cada año = los de `viz_capitulos.csv` | bloqueante | 15/15 documentos |
+| V1 | Estado de Gastos: subconcepto → concepto → artículo → capítulo → «Total Programa» | bloqueante | 36.422/36.422 |
+| V2 | Resumen = Estado de Gastos (ente × programa × capítulo) | bloqueante | 4.896/4.896 |
+| V3 | Anexo de transferencias corrientes = cap. 4 (servicio × programa y subconcepto) | bloqueante | 1.194/1.194 |
+| V4 | Anexo de transferencias de capital (año t) = cap. 7 (ídem) | bloqueante | 243/243 |
+| V5 | Totales impresos (Programa/Servicio/Sección/Ente) y proyecto = Σ subconceptos | bloqueante en el año t | 6.633/6.644 (las 11 restantes son t-1, informativas) |
+| V6 | Cuadre externo con `viz_capitulos.csv` (ente × programa) | bloqueante en caps. 4 y 7 | 3.840/3.840 (todos los capítulos) |
+| V7 | Claves únicas y ningún subconcepto sin proyecto | bloqueante | 45/45 (sin duplicados) |
+| V8 | Avisos | aviso | ver abajo |
+| V9 | Trasvase del Parlamento | bloqueante | 2016-2021: sección 01; 2022-2027: Tomo 2 = transferencia CAC al euro |
+
+Avisos (V8):
+- **2015** no tiene Tomo 2.
+- Los **proyectos 2023, 2025 y 2026** no tienen referencia en la web: solo se validan por dentro.
+- Hay servicios **MRR** en 2022-2027 (ICV 4970, SCE 5070/5071, SCS 3918/395x, ATC 7271, ISTA 4571, ICI 4870). Se exportan como el resto.
+- Altas, bajas y cambios de nombre: PC01 entra en 2022; ICHH sale en 2026 (su programa 312B pasa al SCS);
+  APMU y RINC cambian de denominación.
+- En tres proyectos del **anexo de capital**, la columna t-1 del proyecto no suma la de sus subconceptos.
+  **El error está en el PDF**: el subconcepto se recodificó (78000 → 78002 en 2019; 78001 nuevo en 2027) y su t-1 sale a 0.
+  Los casos son ICV 2019 (14700033, 187G0002) y SCE 2027 (237G0520). No afecta al año t, que es el que se exporta.

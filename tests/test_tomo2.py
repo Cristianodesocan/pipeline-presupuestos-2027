@@ -177,3 +177,85 @@ def test_portada_tomo2_2027():
     with pdfplumber.open(RAIZ / reg["fichero"]) as pdf:
         p = leer_portada(pdf)
     assert (p["anio"], p["fase"], p["tomo"]) == (2027, "proyecto", 2)
+
+
+# ---------------------------------------------------------------- Fase 2: enlace y validación
+import importlib.util  # noqa: E402
+
+import pandas as pd  # noqa: E402
+
+from t2_entes import codigos_por_nombre, normalizar  # noqa: E402
+
+
+def _modulo(nombre, fichero):
+    spec = importlib.util.spec_from_file_location(nombre, RAIZ / "tomo2_entes" / fichero)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+VAL = _modulo("validar_t2", "3_validar.py")
+BLQ = dict(anio=2027, fase="proyecto", ente="X", servicio="0101", programa="911A")
+
+
+def test_normalizar_y_alias_de_entes():
+    assert normalizar("Consorcio El Rincon (La Orotava)") == normalizar("Consorcio El Rincón  (La Orotava)")
+    mapa = codigos_por_nombre()
+    assert mapa[normalizar("Ag.Protección Medio Urbano y Natural")] == "APMU"
+    assert mapa[normalizar("Ag. Canaria Protección del Medio Natural")] == "APMU"
+    assert mapa[normalizar("Parlamento de Canarias")] == "PC01"
+
+
+def test_v1_detecta_hijo_que_no_suma():
+    eg = pd.DataFrame([{**BLQ, "codigo": c, "importe": i} for c, i in
+                       [("4", 100), ("48", 100), ("480", 100), ("48001", 60), ("48002", 30)]])
+    tot = pd.DataFrame([{**BLQ, "tabla": "estado_gastos", "nivel_total": "Programa", "importe": 100}])
+    r = VAL.v1_jerarquia(eg, tot)
+    malos = r[~r.ok]
+    assert list(malos.comprobacion) == ["nivel 5→3"] and malos.dif.iloc[0] == -10
+
+
+def test_v_anexo_por_bloque_y_subconcepto():
+    eg = pd.DataFrame([{**BLQ, "codigo": c, "importe": i} for c, i in [("4", 50), ("48001", 30), ("44602", 20)]])
+    anexo = pd.DataFrame([{**BLQ, "proyecto_cod": "P1", "subconcepto": "48001", "importe": 30},
+                          {**BLQ, "proyecto_cod": "P2", "subconcepto": "44602", "importe": 15}])
+    r = VAL.v_anexo(anexo, eg, "4")
+    assert set(r[~r.ok].nivel) == {"servicio×programa", "subconcepto"}
+    assert r[(r.nivel == "subconcepto") & (r.subconcepto == "48001")].ok.all()
+
+
+def test_v6_solo_compara_anios_con_tomo2():
+    resumen = pd.DataFrame([{"anio": 2027, "fase": "proyecto", "id_estable": "EPC01_2022", "programa": "911A",
+                             **{c: 0 for c in VAL.CAPS}, "cap_4": 10}])
+    cap = pd.DataFrame([{"dimension": "ente", "vista": "programa", "anio": a, "fase": f, "id_estable": "EPC01_2022",
+                         "programa": "911A", **{c: 0 for c in VAL.CAPS}, "cap_4": 10}
+                        for a, f in ((2027, "proyecto"), (2015, "ley"))])
+    r = VAL.v6_externo(resumen, cap)
+    assert set(r.anio) == {2027} and r.ok.all()
+
+
+def test_v9_trasvase_parlamento():
+    cfg = {"trasvases": {"PC01": {"desde": 2022, "antes": {"seccion": "01", "programas": ["911A"]},
+                                  "financiacion": {"seccion": "08", "programa": "912L", "tipo_entidad_id": "PARL"}}}}
+    resumen = pd.DataFrame([{"anio": 2021, "fase": "ley", "codigo_ente": "SCS", "total": 5},
+                            {"anio": 2022, "fase": "ley", "codigo_ente": "PC01", "total": 100}])
+    cap = pd.DataFrame([{"dimension": "programa", "anio": 2021, "seccion": "01", "programa": "911A"}])
+    trf = pd.DataFrame([{"anio": 2022, "fase": "ley", "seccion": "08", "programa": "912L", "tipo_entidad_id": "PARL",
+                         "importe": i} for i in (98, 2)])
+    r = VAL.v9_trasvase(resumen, cap, trf, cfg)
+    assert r.ok.all() and list(r.comprobacion) == ["antes: sección, no ente", "Tomo 2 = transferencia CAC"]
+    trf.loc[0, "importe"] = 97
+    assert not VAL.v9_trasvase(resumen, cap, trf, cfg).ok.all()
+
+
+def test_validacion_completa_sobre_staging():
+    """V0-V9 sobre el staging real: todas las bloqueantes cuadran (se omite sin staging)."""
+    from t2_comun import STAGING, docs_vigentes
+    docs = docs_vigentes()
+    if not docs or not all((STAGING / f"{d['doc_id']}_resumen.parquet").exists() for d in docs):
+        pytest.skip("sin staging del Tomo 2: python tomo2_entes/2_extraer.py")
+    resultados, avisos = VAL.validar()
+    for v, df in resultados.items():
+        assert VAL.fallos_bloqueantes(v, df).empty, v
+    v9 = resultados["V9"]
+    assert v9[v9.comprobacion == "Tomo 2 = transferencia CAC"].con_referencia.sum() >= 6

@@ -1,0 +1,39 @@
+# Enlace de los entes del Tomo 2 con su código y su id_estable (tomo2_entes/t2_entes.py).
+#
+# El Tomo 2 nombra cada ente con la misma abreviatura que el Tomo 3 (tablas 3.1 y 3.2), pero sin código.
+# Aquí se da, para cada código, las denominaciones con que aparece (se comparan normalizadas: mayúsculas,
+# sin tildes y sin espacios). El id_estable de cada año NO se escribe a mano: se busca el código en la
+# etiqueta «Nombre (CÓDIGO)» de 5_visualizacion/data/viz_treemap.csv (dimension = ente).
+
+entes:
+  ACEC: ["Ag. Can. de Calidad Univ. y Evaluac. Edu"]
+  APMU:                                   # cambia de nombre en 2018 (urbano y natural → natural)
+    - "Ag.Protección Medio Urbano y Natural"
+    - "Ag. Canaria de Protección del Medio Natural"
+    - "Ag. Canaria Protección del Medio Natural"
+  ATC: ["Agencia Tributaria Canaria"]
+  CES: ["Consejo Económico y Social"]
+  ICAP: ["Instituto Canario Administración Pública"]
+  ICCA: ["Instituto Canario Calidad Agroalimentar."]
+  ICHH: ["Instituto Canario Hemodon. y Hemoterapia"]   # último año como ente: 2025 (en 2026 pasa al SCS)
+  ICIA: ["Instituto Canario Investigacio. Agrarias"]
+  ICI: ["Instituto Canario de Igualdad"]
+  ICV: ["Instituto Canario de la Vivienda"]
+  ISTA: ["Instituto Canario de Estadística"]
+  PC01: ["Parlamento de Canarias"]                     # ente desde 2022: ver «trasvases»
+  RINC: ["Consorcio El Rincón (La Orotava)"]
+  RTPC: ["Radiotelevisión Canaria"]
+  SCE: ["Servicio Canario de Empleo"]
+  SCS: ["Servicio Canario de la Salud"]
+
+# Cambios de perímetro que no son gasto nuevo. Se comprueban en 3_validar.py (V9), se exportan en la
+# Fase 4 y la web los señala en la Fase 5.
+trasvases:
+  PC01:
+    desde: 2022
+    antes: {dimension: seccion, seccion: "01", programas: [911A, 911B, 911E, 911F, 911O, 911P]}
+    financiacion: {seccion: "08", programa: 912L, tipo_entidad_id: PARL}
+    nota: >-
+      Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente
+      con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L).
+      No es gasto nuevo ni se suma al de la CAC.

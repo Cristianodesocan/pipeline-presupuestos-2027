@@ -34,3 +34,30 @@ def documentos(anios: list[int] | None = None, fase: str | None = None) -> list[
     """Entradas del catálogo filtradas por año y fase."""
     return [d for d in cargar_fuentes()["documentos"]
             if (not anios or d["anio"] in anios) and (fase is None or d["fase"] == fase)]
+
+
+VIZ_DATA = RAIZ / "5_visualizacion" / "data"
+TABLAS_STAGING = ("resumen", "estado_gastos", "transf_corr", "transf_cap", "totales")
+
+
+def docs_vigentes() -> list[dict]:
+    """[{anio, fase, doc_id, sha256}] de los Tomos 2 del catálogo con PDF descargado y vigente."""
+    out = []
+    for d in documentos():
+        v = manifest.vigente(d["anio"], d["fase"], TOMO)
+        if v:
+            out.append({"anio": d["anio"], "fase": d["fase"], "sha256": v["sha256"],
+                        "doc_id": doc_id(d["anio"], d["fase"], TOMO, v["sha256"])})
+    return out
+
+
+def cargar_staging(tabla: str, docs: list[dict] | None = None):
+    """Concatena el staging de `tabla` de los documentos vigentes (o de `docs`)."""
+    import pandas as pd
+    partes = []
+    for d in docs if docs is not None else docs_vigentes():
+        ruta = STAGING / f"{d['doc_id']}_{tabla}.parquet"
+        if not ruta.exists():
+            raise FileNotFoundError(f"falta {ruta.name}: ejecuta tomo2_entes/2_extraer.py")
+        partes.append(pd.read_parquet(ruta))
+    return pd.concat(partes, ignore_index=True) if partes else pd.DataFrame()
