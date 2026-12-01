@@ -22,7 +22,7 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 | 1a · Fuentes | `1_descargar.py` | `1_extraccion/raw/<año>/<fase>/tomo2_<sha8>.pdf` + `logs/manifest.jsonl` | hecho |
 | 1b · Extracción | `2_extraer.py` | `1_extraccion/staging/stg_tomo2/<doc_id>_<tabla>.parquet` + `logs/extraccion_tomo2.json` | hecho |
 | 2 · Enlace y validación | `3_validar.py` | `logs/validacion_tomo2.json` (V0-V9) | hecho |
-| 3 · Clasificación | `4_clasificar.py` | `config/clasificacion_subconceptos.yml`, `revision_clasificacion.md` | pendiente |
+| 3 · Clasificación | `4_clasificar.py` | `stg_tomo2/clasificado_transferencias.parquet`, `revision_clasificacion.md` | en revisión |
 | 4 · Exportación | `5_exportar_viz.py` | `5_visualizacion/data/viz_transferencias_entes*.csv` | pendiente |
 | 5 · Web | `5_visualizacion/js/*` | gráfico 3 en la dimensión Entes | pendiente |
 
@@ -31,6 +31,7 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 .venv/bin/python tomo2_entes/2_extraer.py                       # ≈ 45 s por documento
 .venv/bin/python tomo2_entes/2_extraer.py --anio 2018 --anio 2027
 .venv/bin/python tomo2_entes/3_validar.py                      # V0-V9; sale ≠ 0 si falla una bloqueante
+.venv/bin/python tomo2_entes/4_clasificar.py                   # tipo de entidad y naturaleza → revision_clasificacion.md
 .venv/bin/python -m pytest tests/test_tomo2.py
 ```
 
@@ -118,3 +119,26 @@ Avisos (V8):
 - En tres proyectos del **anexo de capital**, la columna t-1 del proyecto no suma la de sus subconceptos.
   **El error está en el PDF**: el subconcepto se recodificó (78000 → 78002 en 2019; 78001 nuevo en 2027) y su t-1 sale a 0.
   Los casos son ICV 2019 (14700033, 187G0002) y SCE 2027 (237G0520). No afecta al año t, que es el que se exporta.
+
+## Clasificación (`4_clasificar.py`, `config/clasificacion_subconceptos.yml`)
+
+**Tipo de entidad receptora**: lo da el **concepto** económico, los 3 primeros dígitos del subconcepto.
+Entre 2015 y 2027 aparecen 17 conceptos (44 subconceptos), todos con tipo asignado. Los tipos, sectores y su orden
+son los de `viz_transferencias.csv`, salvo uno nuevo: **ACAC · Administración de la CAC** (concepto 410). Corresponde a
+las aportaciones del ente a la propia CAC, unos 0,1 M€ al año, y no existe en los Tomos 7 y 8 porque la CAC no se
+transfiere a sí misma.
+
+**Naturaleza**: «Sin distinguir» hasta 2018. Desde 2019 se toma de la descripción («Transf.» → Transferencia,
+«Subvenc.» → Subvención) y, si no basta, del último dígito del subconcepto.
+
+**Bloquea** si hay un concepto sin tipo, una naturaleza sin resolver, un subconcepto en el anexo de otro capítulo
+o filas sin `id_estable`.
+
+**Cruce con los Tomos 7 y 8**: los códigos de proyecto no se comparten, así que se cruza por la denominación normalizada.
+De 9 proyectos comunes, 6 coinciden. Los otros 3 tienen explicación:
+- el proyecto del Parlamento se reparte entre dos subconceptos (ISFL y universidades);
+- en El Pinar, los Tomos 7 y 8 recogen el tramo CAC → ICV y el Tomo 2 el tramo ICV → ayuntamiento;
+- la Real Academia de Medicina cae en el mismo sector (FAMISFL frente a FAMISFL/FUND).
+
+La revisión humana está en `revision_clasificacion.md`: concepto → tipo, subconceptos y naturaleza, casos dudosos
+(410, 482), los 5 mayores proyectos de cada tipo, el cruce y la distribución por ente.

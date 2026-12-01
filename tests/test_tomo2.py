@@ -277,3 +277,49 @@ def test_validacion_completa_sobre_staging():
         assert VAL.fallos_bloqueantes(v, df).empty, v
     v9 = resultados["V9"]
     assert v9[v9.comprobacion == "Tomo 2 = transferencia CAC"].con_referencia.sum() >= 6
+
+
+# ---------------------------------------------------------------- Fase 3: clasificación
+CLA = _modulo("clasificar_t2", "4_clasificar.py")
+REGLAS = CLA.cargar_reglas()
+
+
+@pytest.mark.parametrize("anio, sub, den, esperado", [
+    (2018, "48000", "A familias e instituciones sin fines de lucro", "Sin distinguir"),
+    (2018, "45002", "A otros entes públicos de Ayuntamientos", "Sin distinguir"),   # termina en 2, pero antes de 2019
+    (2027, "48001", "Transf. a familias e Instituc. sin fines de lucro", "Transferencia"),
+    (2027, "48002", "Subvenc. a familias e Instituc. sin fines de lucro", "Subvención"),
+    (2027, "40005", "Transferencias al Estado", "Transferencia"),
+    (2020, "45008", "Algo sin prefijo", "Subvención"),                               # último dígito
+    (2020, "45009", "Algo sin prefijo", None),                                       # sin resolver → bloquea
+])
+def test_naturaleza(anio, sub, den, esperado):
+    assert CLA.naturaleza(anio, sub, den, REGLAS) == esperado
+
+
+def test_clasificar_tipos_y_bloqueo_de_concepto_desconocido():
+    df = pd.DataFrame([
+        {"anio": 2027, "subconcepto": "44301", "subconcepto_den": "Transferencias a Sdes", "capitulo": 4},
+        {"anio": 2027, "subconcepto": "75004", "subconcepto_den": "Subvenciones a Ayuntamientos", "capitulo": 7},
+        {"anio": 2027, "subconcepto": "48201", "subconcepto_den": "Transferencias a fundaciones", "capitulo": 4},
+        {"anio": 2027, "subconcepto": "49001", "subconcepto_den": "Transf. al exterior", "capitulo": 4},
+    ]).assign(importe=1, id_estable="X", ente="X")
+    c = CLA.clasificar(df, REGLAS)
+    assert list(c.tipo_entidad_id[:3]) == ["SMCAC", "AYTO", "FUND"]
+    assert c.sector_orden.iloc[1] == 4 and c.tipo_entidad.iloc[0] == "Sociedades mercantiles públicas de la CAC"
+    problemas = CLA.problemas_bloqueantes(c, REGLAS)
+    assert len(problemas) == 1 and "concepto 490 sin tipo" in problemas[0]
+
+
+def test_tipos_coinciden_con_los_de_la_web():
+    """Los tipos compartidos con viz_transferencias.csv llevan la misma etiqueta, sector y orden."""
+    ruta = RAIZ / "5_visualizacion" / "data" / "viz_transferencias.csv"
+    web = pd.read_csv(ruta).drop_duplicates("tipo_entidad_id").set_index("tipo_entidad_id")
+    for tid, t in REGLAS["tipos"].items():
+        if tid in web.index:
+            assert (t["tipo"], t["sector"], t["sector_orden"]) == \
+                (web.loc[tid, "tipo_entidad"], web.loc[tid, "sector"], web.loc[tid, "sector_orden"]), tid
+
+
+def test_clave_nombre_para_el_cruce():
+    assert CLA._clave_nombre("Fundación ADSIS.") == CLA._clave_nombre("FUNDACION  ADSIS")
