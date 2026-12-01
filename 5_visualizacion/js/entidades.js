@@ -4,7 +4,9 @@
    Misma selección que el donut (señalado › fijado › todo lo visible). Barras horizontales agrupadas por sector,
    apiladas cap. 4 / cap. 7 con los colores de esas porciones del donut; debajo, los proyectos de mayor importe.
    Los datos los genera el pipeline «transferencias a entidades» (4_carga/exportar_viz.py), que comprueba que cuadran
-   al euro con los caps. 4 y 7 de viz_capitulos.csv. */
+   al euro con los caps. 4 y 7 de viz_capitulos.csv.
+   En la dimensión Entes, los datos salen del Tomo 2 (módulo tomo2_entes/, mismo cuadre al euro) y, con un ente fijado,
+   la tabla de sus programas dice qué parte de cada uno se transfiere y filtra el gráfico a uno de ellos. */
 /* global d3 */
 import { anchoTexto, CAPITULOS, fmt, mostrarTooltip, moverTooltip, ocultarTooltip, paleta } from "./comun.js";
 import { clavePar } from "./flujo.js";
@@ -24,9 +26,31 @@ function cargarProyectos(datos) {
   return pidiendo;
 }
 
+/* proyectos de los entes (Tomo 2): otro fichero, que solo se pide en la dimensión Entes (0,4 MB) */
+let proyectosEntes = null, pidiendoEntes = null;
+function cargarProyectosEntes() {
+  if (!pidiendoEntes) {
+    pidiendoEntes = d3.csv("data/viz_transferencias_entes_proyectos.csv",
+      (d) => ({ ...d, anio: +d.anio, capitulo: +d.capitulo, importe: +d.importe }))
+      .then((filas) => { proyectosEntes = filas; return filas; })
+      .catch(() => { proyectosEntes = []; return []; });
+  }
+  return pidiendoEntes;
+}
+
+/** Programa al que se filtra el gráfico 3 en Entes: solo con un único ente, que además esté fijado. */
+export function programaFiltrado(estado, filas) {
+  return filas.length === 1 && filas[0].id_estable === estado.foco && estado.prog ? estado.prog : null;
+}
+
 /** Filas de transferencias (agregadas o proyectos) que pertenecen a la selección; null si no se puede seguir. */
 function deLaSeleccion(cfg, estado, filas, candidatas) {
-  if (cfg.nombre === "entes" || !filas.length) return null;
+  if (!filas.length) return null;
+  if (cfg.nombre === "entes") {        // entes (Tomo 2): por id del ente y, si hay filtro, por programa
+    const ids = new Set(filas.map((f) => f.id_estable));
+    const prog = programaFiltrado(estado, filas);
+    return candidatas.filter((p) => ids.has(p.id_estable) && (!prog || p.programa === prog));
+  }
   const claves = filas.map((f) => clavePar(cfg, estado, f));
   if (claves.some((c) => !c)) return null;
   return candidatas.filter((p) => claves.some((c) => c.de(p)));
@@ -35,7 +59,8 @@ function deLaSeleccion(cfg, estado, filas, candidatas) {
 /** Agrega por tipo de entidad: [{id, sector, sector_orden, tipo, c4, c7, total, nat:{…}}] y el total. */
 export function calcularEntidades(datos, cfg, estado, filas) {
   const anio = +estado.anio;
-  const sel = deLaSeleccion(cfg, estado, filas, datos.transferenciasDe(anio));
+  const fuente = cfg.nombre === "entes" ? datos.transferenciasEnteDe(anio) : datos.transferenciasDe(anio);
+  const sel = deLaSeleccion(cfg, estado, filas, fuente);
   if (!sel) return null;
   const f = estado.precios === "constantes" ? datos.deflactorDe(anio) : 1;
   const porTipo = new Map();
@@ -53,7 +78,8 @@ export function calcularEntidades(datos, cfg, estado, filas) {
   return { tipos, total: d3.sum(tipos, (o) => o.total), factor: f };
 }
 
-export function pintarEntidades({ contenedor, leyenda, nota, lista, tituloLista, res, capsDonut, nombre, alListo }) {
+export function pintarEntidades({ contenedor, leyenda, nota, lista, tituloLista, res, capsDonut, nombre, alListo,
+  refCuadre = "las porciones 4 y 7 del gráfico 2" }) {
   const pal = paleta();
   contenedor.replaceChildren();
   leyenda.replaceChildren();
@@ -123,8 +149,8 @@ export function pintarEntidades({ contenedor, leyenda, nota, lista, tituloLista,
   const donut = (capsDonut[4] || 0) + (capsDonut[7] || 0);
   const cuadra = Math.abs(donut - res.total) <= 1000;
   nota.textContent = `Total transferido: ${fmt.meur(res.total)}`
-    + (cuadra ? ", igual que las porciones 4 y 7 del gráfico 2. "
-      : `; el gráfico 2 suma ${fmt.meur(donut)} en esos capítulos (la diferencia está en partidas sin desglose). `)
+    + (cuadra ? `, igual que ${refCuadre}. `
+      : `; ${refCuadre} suman ${fmt.meur(donut)} (la diferencia está en partidas sin desglose). `)
     + "Tipo de entidad según el concepto económico del subconcepto (p. ej. 460 = cabildos); la naturaleza "
     + "(transferencia o subvención) solo se distingue desde 2019.";
   alListo && alListo();
@@ -132,14 +158,72 @@ export function pintarEntidades({ contenedor, leyenda, nota, lista, tituloLista,
 
 /** Proyectos de la selección (de mayor a menor importe). Devuelve null mientras se cargan. */
 export function proyectosDe(datos, cfg, estado, filas) {
-  if (!proyectos) { cargarProyectos(datos); return null; }
+  const entes = cfg.nombre === "entes";
+  if (entes ? !proyectosEntes : !proyectos) { if (entes) cargarProyectosEntes(); else cargarProyectos(datos); return null; }
   const anio = +estado.anio;
   const f = estado.precios === "constantes" ? datos.deflactorDe(anio) : 1;
-  const sel = deLaSeleccion(cfg, estado, filas, proyectos.filter((p) => p.anio === anio)) || [];
+  const sel = deLaSeleccion(cfg, estado, filas, (entes ? proyectosEntes : proyectos).filter((p) => p.anio === anio)) || [];
   return sel.map((p) => ({ ...p, valor: p.importe * f })).sort((a, b) => b.valor - a.valor);
 }
 
-export function esperarProyectos(datos) { return cargarProyectos(datos); }
+export function esperarProyectos(datos, cfg) { return cfg && cfg.nombre === "entes" ? cargarProyectosEntes() : cargarProyectos(datos); }
+
+/* ---------- Entes: qué parte de cada programa del ente se transfiere (caps. 4 y 7 sobre el total de caps. 1-8) */
+export function calcularProgramasEnte(datos, estado, idEnte) {
+  const anio = +estado.anio;
+  const f = estado.precios === "constantes" ? datos.deflactorDe(anio) : 1;
+  return datos.programasEnteDe(anio, idEnte).map((p) => {
+    const total = CAPITULOS.reduce((s, c) => s + (p.caps[c.n] || 0), 0) * f;
+    const c4 = (p.caps[4] || 0) * f, c7 = (p.caps[7] || 0) * f;
+    return { programa: p.programa, programa_den: p.programa_den, total, c4, c7,
+      pct4: total > 0 ? (100 * c4) / total : 0, pct7: total > 0 ? (100 * c7) / total : 0 };
+  }).filter((p) => p.total > 0).sort((a, b) => b.total - a.total);
+}
+
+export function pintarProgramasEnte({ contenedor, filas, activo, alElegir }) {
+  const pal = paleta();
+  contenedor.replaceChildren();
+  const tabla = document.createElement("table");
+  tabla.className = "tabla-programas";
+  const thead = tabla.createTHead().insertRow();
+  for (const [t, n] of [["Programa", false], ["Total", true], ["Cap. 4", true], ["Cap. 7", true], ["Parte transferida", false]]) {
+    const th = document.createElement("th"); th.scope = "col"; th.textContent = t; if (n) th.className = "n"; thead.append(th);
+  }
+  const tb = tabla.createTBody();
+  for (const p of filas) {
+    const tr = tb.insertRow();
+    const sinTransf = p.c4 + p.c7 <= 0;
+    tr.className = (p.programa === activo ? "activo" : "") + (sinTransf ? " sin-transf" : "");
+    if (!sinTransf) {
+      tr.tabIndex = 0;
+      tr.setAttribute("role", "button");
+      tr.setAttribute("aria-pressed", p.programa === activo);
+      tr.title = p.programa === activo ? "Quitar el filtro de programa" : "Ver solo las transferencias de este programa";
+      const elegir = () => alElegir(p.programa === activo ? null : p.programa);
+      tr.addEventListener("click", elegir);
+      tr.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); elegir(); } });
+    }
+    const td0 = tr.insertCell();
+    const cod = document.createElement("b"); cod.textContent = p.programa;
+    td0.append(cod, document.createTextNode(p.programa_den ? ` · ${p.programa_den}` : ""));
+    for (const v of [p.total, p.c4, p.c7]) {
+      const td = tr.insertCell(); td.className = "n"; td.textContent = v > 0 ? fmt.meur(v) : "—";
+    }
+    const td = tr.insertCell();
+    const barra = document.createElement("span"); barra.className = "barra-prog";
+    barra.setAttribute("aria-hidden", "true");
+    for (const [n, pct] of [[4, p.pct4], [7, p.pct7]]) {
+      if (pct <= 0) continue;
+      const s = document.createElement("span"); s.style.width = `${Math.max(1, pct)}%`; s.style.background = colorCap(pal, n);
+      barra.append(s);
+    }
+    const txt = document.createElement("span"); txt.className = "pct-prog";
+    txt.textContent = sinTransf ? "sin transferencias"
+      : `${fmt.pct(p.pct4)} cap. 4` + (p.pct7 > 0 ? ` · ${fmt.pct(p.pct7)} cap. 7` : "");
+    td.append(barra, txt);
+  }
+  contenedor.append(tabla);
+}
 
 export function pintarListaProyectos({ lista, titulo, filas, nombresTipo, total }) {
   lista.replaceChildren();

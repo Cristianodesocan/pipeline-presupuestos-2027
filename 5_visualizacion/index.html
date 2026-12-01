@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/odesocan.css?v=f8646e5e5c">
+  <link rel="stylesheet" href="css/odesocan.css?v=afa5f28274">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 </head>
 <body>
@@ -156,6 +156,12 @@
         <div class="leyenda" id="leyenda-entidades"></div>
         <div class="lienzo" id="entidades" role="list"></div>
         <p class="nota-caps" id="nota-entidades"></p>
+        <div class="sub-bloque" id="bloque-programas-ente" hidden>
+          <h3 id="titulo-programas-ente">Programas del ente</h3>
+          <p class="nota-caps" id="pista-programas-ente"></p>
+          <div class="chip-filtro" id="filtro-programa" hidden></div>
+          <div class="tabla-wrap" id="programas-ente"></div>
+        </div>
         <div class="sub-bloque" id="bloque-proyectos">
           <h3 id="titulo-proyectos">Proyectos con mayor importe</h3>
           <ol class="lista-proyectos" id="lista-proyectos"></ol>
@@ -163,8 +169,10 @@
         <div class="tabla-wrap" id="tabla-entidades" hidden></div>
         <figcaption>Desglose de los capítulos 4 (transferencias corrientes) y 7 (transferencias de capital) del gráfico 2 según quién
           recibe el dinero, con la misma selección (lo señalado, lo fijado o todo lo visible en el gráfico 1). Pasa el ratón por una barra
-          para ver el reparto por capítulo y naturaleza. «Ver tabla» y «Descargar CSV» dan todos los proyectos de la selección.
-          Fuente: Tomos 7 «Anexo de Transferencias Corrientes» y 8 «Anexo de Operaciones de Capital». Elaboración propia, ODESOCAN.</figcaption>
+          para ver el reparto por capítulo y naturaleza. «Ver tabla» y «Descargar CSV» dan todos los proyectos de la selección. En la dimensión Entes los datos salen del Tomo 2 (anexos de transferencias de cada organismo) y, con un ente fijado, la
+          tabla de sus programas dice qué parte de cada uno se transfiere: clic en un programa para ver solo sus transferencias.
+          Fuente: Tomos 7 «Anexo de Transferencias Corrientes» y 8 «Anexo de Operaciones de Capital»; en Entes, Tomo 2 «Organismos
+          autónomos y otros entes públicos» (anexos de transferencias de cada organismo). Elaboración propia, ODESOCAN.</figcaption>
       </figure>
     </section>
 
@@ -244,10 +252,10 @@
   <div class="tooltip" id="tooltip" role="status" aria-live="polite" hidden></div>
   <!-- versiones:inicio -->
   <script type="importmap">
-  {"imports": {"./js/buscador.js": "./js/buscador.js?v=8fb521af54", "./js/comun.js": "./js/comun.js?v=71923369b9", "./js/donut.js": "./js/donut.js?v=6dba127fe9", "./js/entidades.js": "./js/entidades.js?v=9f0fe80a8f", "./js/estado.js": "./js/estado.js?v=be6f13c73a", "./js/flujo.js": "./js/flujo.js?v=fd209c67b7", "./js/incrustar.js": "./js/incrustar.js?v=02a391780a", "./js/lineas.js": "./js/lineas.js?v=46febe93c5", "./js/ranking.js": "./js/ranking.js?v=77df24e638", "./js/recorrido.js": "./js/recorrido.js?v=069e4b0f4d", "./js/treemap.js": "./js/treemap.js?v=95cd04cb2a"}}
+  {"imports": {"./js/buscador.js": "./js/buscador.js?v=8fb521af54", "./js/comun.js": "./js/comun.js?v=1bdd3d17c8", "./js/donut.js": "./js/donut.js?v=6dba127fe9", "./js/entidades.js": "./js/entidades.js?v=32ad3b1e5f", "./js/estado.js": "./js/estado.js?v=ea482a4b3a", "./js/flujo.js": "./js/flujo.js?v=fd209c67b7", "./js/incrustar.js": "./js/incrustar.js?v=02a391780a", "./js/lineas.js": "./js/lineas.js?v=46febe93c5", "./js/ranking.js": "./js/ranking.js?v=77df24e638", "./js/recorrido.js": "./js/recorrido.js?v=069e4b0f4d", "./js/treemap.js": "./js/treemap.js?v=95cd04cb2a"}}
   </script>
   <!-- versiones:fin -->
-  <script type="module" src="js/app.js?v=3542d022cf"></script>
+  <script type="module" src="js/app.js?v=dcf8f4dacf"></script>
   <script>
     // Con doble clic (file://) el navegador no ejecuta módulos ni lee data/*.csv: avisar en vez de quedarse en blanco.
     if (!/^https?:$/.test(location.protocol)) {

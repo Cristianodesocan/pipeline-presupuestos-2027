@@ -10,6 +10,7 @@ Salidas (5_visualizacion/data/):
 - viz_transferencias_entes.csv            año × ente × programa × servicio × capítulo × tipo de entidad × naturaleza
 - viz_transferencias_entes_proyectos.csv  un registro por proyecto y subconcepto
 - viz_entes_notas.csv                     notas por ente (trasvase del Parlamento), de config/entes_tomo2.yml
+- viz_entes_programas.csv                 nombre de cada programa de cada ente y año (resumen del Tomo 2)
 
 GUARDA: se niega a escribir si la suma por (año, fase, id_estable, programa, capítulo) no coincide al euro
 con cap_4 / cap_7 de viz_capitulos.csv (dimension = ente, vista = programa), en los dos sentidos.
@@ -33,6 +34,21 @@ COLS_AGREGADO = ["anio", "fase", "id_estable", "programa", "servicio", "servicio
 COLS_PROYECTOS = ["anio", "id_estable", "programa", "servicio", "capitulo", "proyecto_cod", "proyecto_den",
                   "subconcepto", "subconcepto_den", "tipo_entidad_id", "naturaleza", "municipio", "isla", "importe"]
 COLS_NOTAS = ["id_estable", "desde", "hasta", "tipo", "nota"]
+COLS_PROGRAMAS = ["anio", "id_estable", "programa", "programa_den"]
+
+# Lugares con la misma grafía que los Tomos 7 y 8 (viz_transferencias_proyectos.csv), para que la web los trate igual
+ISLAS = {"VARIAS ISLAS": "Varias islas", "PROV.LAS PALMAS": "Provincia de Las Palmas",
+         "PROV.SANTA CRUZ DE TENERIFE": "Provincia de Santa Cruz de Tenerife", "EL HIERRO": "El Hierro",
+         "LA GOMERA": "La Gomera", "LA PALMA": "La Palma", "LA GRACIOSA": "La Graciosa", "GRAN CANARIA": "Gran Canaria",
+         "TENERIFE": "Tenerife", "LANZAROTE": "Lanzarote", "FUERTEVENTURA": "Fuerteventura", "EXTERIOR": "Exterior"}
+MUNICIPIOS = {"VARIOS MUNICIPIOS": "Varios municipios", "SIN ESPECIFICAR": "Sin especificar"}
+
+
+def normalizar_lugar(valor, tabla: dict):
+    """Grafía de los Tomos 7 y 8; lo que no está en la tabla (municipios con nombre propio) se deja igual."""
+    if not isinstance(valor, str):
+        return valor
+    return tabla.get(valor.strip().upper(), valor.strip())
 CLAVE = ["anio", "fase", "id_estable", "programa", "capitulo"]
 
 
@@ -43,10 +59,19 @@ def agregar(c: pd.DataFrame) -> pd.DataFrame:
 
 
 def proyectos(c: pd.DataFrame) -> pd.DataFrame:
+    c = c.assign(municipio=c.municipio.map(lambda v: normalizar_lugar(v, MUNICIPIOS)),
+                 isla=c.isla.map(lambda v: normalizar_lugar(v, ISLAS)))
     k = COLS_PROYECTOS[:-1]
     p = c.groupby(k, dropna=False).importe.sum().reset_index()
     return p.sort_values(["anio", "id_estable", "programa", "servicio", "capitulo", "proyecto_cod", "subconcepto"]
                          ).reset_index(drop=True)[COLS_PROYECTOS]
+
+
+def programas(resumen: pd.DataFrame) -> pd.DataFrame:
+    """Nombre de cada programa de cada ente y año (tabla de programas del gráfico 3)."""
+    r = resumen.dropna(subset=["id_estable"])
+    return (r[COLS_PROGRAMAS].drop_duplicates(["anio", "id_estable", "programa"])
+            .sort_values(["anio", "id_estable", "programa"]).reset_index(drop=True))
 
 
 def notas(cfg: dict, ids: pd.DataFrame) -> pd.DataFrame:
@@ -163,7 +188,8 @@ def main() -> int:
         return 0
     rutas = [escribir(agregado, "viz_transferencias_entes.csv"),
              escribir(proys, "viz_transferencias_entes_proyectos.csv"),
-             escribir(notas(cargar_config(), ids_estables()), "viz_entes_notas.csv")]
+             escribir(notas(cargar_config(), ids_estables()), "viz_entes_notas.csv"),
+             escribir(programas(enlazar(serie(cargar_staging("resumen")))), "viz_entes_programas.csv")]
     for r in rutas:
         print(f"escrito {r.relative_to(VIZ_DATA.parent.parent)} ({r.stat().st_size / 1024:,.0f} KB)")
     log_evento("exportar_tomo2", estado="ok", filas=len(agregado))

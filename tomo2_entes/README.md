@@ -24,7 +24,7 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 | 2 · Enlace y validación | `3_validar.py` | `logs/validacion_tomo2.json` (V0-V9) | hecho |
 | 3 · Clasificación | `4_clasificar.py` | `stg_tomo2/clasificado_transferencias.parquet`, `revision_clasificacion.md` | hecho |
 | 4 · Exportación | `5_exportar_viz.py` | `5_visualizacion/data/viz_transferencias_entes*.csv`, `viz_entes_notas.csv` | hecho |
-| 5 · Web | `5_visualizacion/js/*` | gráfico 3 en la dimensión Entes | pendiente |
+| 5 · Web | `5_visualizacion/js/*` | gráfico 3 en la dimensión Entes + tabla de programas | hecho |
 
 ```bash
 .venv/bin/python tomo2_entes/1_descargar.py                     # 16 PDF (2015-2027, ley y proyectos)
@@ -158,6 +158,7 @@ Exporta la serie que usa la web (ley 2015-2026 y proyecto 2027) a `5_visualizaci
 | `viz_transferencias_entes.csv` | año × ente × programa × servicio × capítulo × tipo de entidad × naturaleza | 737 |
 | `viz_transferencias_entes_proyectos.csv` | proyecto × subconcepto (con municipio e isla) | 2.087 |
 | `viz_entes_notas.csv` | notas por ente (el trasvase del Parlamento) | 1 |
+| `viz_entes_programas.csv` | nombre de cada programa de cada ente y año | 515 |
 
 **Guarda**: antes de escribir comprueba, en los dos sentidos, que la suma por año × `id_estable` × programa × capítulo
 coincide al euro con `cap_4`/`cap_7` de `viz_capitulos.csv`. Hoy cuadran los 341 pares. Si no cuadra, no escribe
@@ -165,3 +166,21 @@ nada y sale con código 1. La escritura es atómica.
 
 El informe de control (consola y `logs/exportacion_tomo2.json`) da, por ente y año, los caps. 4 y 7, su % sobre el
 total del ente y los 5 tipos receptores principales. Para el último año da también el desglose por servicio.
+
+Municipios e islas se escriben como en los Tomos 7 y 8 («Varios municipios», «Provincia de Las Palmas», «La Gomera»…).
+Así la web los trata igual en las dos fuentes.
+
+## Web (dimensión Entes, pestaña Peso)
+
+- **Gráfico 3** («¿A quién se transfiere?»): con la misma selección que el donut (el ente señalado, el fijado o todos los visibles), muestra
+  los caps. 4 y 7 por tipo de entidad receptora, la lista de los proyectos de mayor importe, «Ver tabla» y «Descargar CSV».
+  En Entes, la tabla y el CSV añaden las columnas Ente, Servicio y Subconcepto.
+- **Programas del ente fijado**: una tabla con el total (caps. 1-8), el cap. 4, el cap. 7 y una barra con la parte transferida de cada programa.
+  Un clic (o Intro) en un programa filtra el gráfico, los proyectos y el CSV a ese programa. El filtro aparece en un chip («Quitar filtro ×»)
+  y se guarda en la URL (`prog=…`). Se borra al cambiar de ente o de dimensión; si el programa no existe ese año, se ignora.
+- **Cuadre**: la nota dice si el total coincide con las porciones 4 y 7 del donut o, con el filtro activo, con los caps. 4 y 7 del programa.
+- **Notas**:
+  - el origen (Tomo 2);
+  - el **trasvase del Parlamento**, desde 2022 (`viz_entes_notas.csv`);
+  - en el **SCS**, cuánto de «familias e ISFL» son recetas farmacéuticas.
+- Los datos son opcionales: sin estos CSV, la web oculta el gráfico 3 en Entes, igual que antes.

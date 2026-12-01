@@ -361,3 +361,31 @@ def test_csv_exportados_cuadran_con_la_web():
     notas = pd.read_csv(datos / "viz_entes_notas.csv")
     assert list(notas.columns) == EXP.COLS_NOTAS
     assert (notas.id_estable == "EPC01_2022").any() and notas.nota.str.contains("Trasvase").all()
+
+
+# ---------------------------------------------------------------- Fase 5: datos para la web
+@pytest.mark.parametrize("valor, tabla, esperado", [
+    ("VARIOS MUNICIPIOS", "MUNICIPIOS", "Varios municipios"),
+    ("SIN ESPECIFICAR", "MUNICIPIOS", "Sin especificar"),
+    ("Gáldar", "MUNICIPIOS", "Gáldar"),                       # los municipios con nombre propio no se tocan
+    ("PROV.SANTA CRUZ DE TENERIFE", "ISLAS", "Provincia de Santa Cruz de Tenerife"),
+    ("LA GOMERA", "ISLAS", "La Gomera"),
+    ("VARIAS ISLAS", "ISLAS", "Varias islas"),
+])
+def test_normalizar_lugar_como_tomos_7_y_8(valor, tabla, esperado):
+    assert EXP.normalizar_lugar(valor, getattr(EXP, tabla)) == esperado
+
+
+def test_lugares_y_programas_exportados():
+    datos = RAIZ / "5_visualizacion" / "data"
+    if not (datos / "viz_entes_programas.csv").exists():
+        pytest.skip("sin viz_entes_programas.csv: python tomo2_entes/5_exportar_viz.py")
+    proy = pd.read_csv(datos / "viz_transferencias_entes_proyectos.csv", dtype=str)
+    web = pd.read_csv(datos / "viz_transferencias_proyectos.csv", dtype=str)
+    assert set(proy.isla.dropna()) <= set(web.isla.dropna())        # misma grafía de islas que los Tomos 7 y 8
+    assert not proy.municipio.dropna().str.isupper().any()
+    prog = pd.read_csv(datos / "viz_entes_programas.csv", dtype={"programa": str})
+    assert list(prog.columns) == EXP.COLS_PROGRAMAS and not prog.duplicated(["anio", "id_estable", "programa"]).any()
+    cap = pd.read_csv(datos / "viz_capitulos.csv", dtype={"programa": str})
+    ref = cap[(cap.dimension == "ente") & (cap.vista == "programa")]
+    assert set(zip(ref.anio, ref.id_estable, ref.programa)) <= set(zip(prog.anio, prog.id_estable, prog.programa))

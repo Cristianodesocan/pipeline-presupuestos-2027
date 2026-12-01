@@ -1,0 +1,516 @@
+anio,id_estable,programa,programa_den
+2015,EACEC_2015,323A,Apoyo a los Estudios Universitarios
+2015,EACEC_2015,912A,Dirección Política y Gobierno
+2015,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2015,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2015,EATC_2015,912A,Dirección Política y Gobierno
+2015,EATC_2015,932A,Gestion Tributaria
+2015,ECES_2015,911J,Consejo Económico y Social
+2015,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2015,EICCA_2015,413A,Calidad Agroalimentaria
+2015,EICHH_2015,312B,Hemodonación y Hemoterapia
+2015,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2015,EICM_2015,232B,Promoción Igualdad de Oportunidades para Mujeres
+2015,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2015,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2015,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2015,EICV_2015,261D,Fomento de Viviendas Protegidas
+2015,EICV_2015,912A,Dirección Política y Gobierno
+2015,EISTA_2015,462A,Estadística y Documentación
+2015,EISTA_2015,462B,Estudios Socioeconómicos
+2015,EISTA_2015,912A,Dirección Política y Gobierno
+2015,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2015,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2015,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2015,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2015,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2015,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2015,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2015,ESCS_2015,231A,Atención a las Drogodependencias
+2015,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2015,ESCS_2015,311C,Formación del Personal Sanitario
+2015,ESCS_2015,312C,Atención Especializada
+2015,ESCS_2015,312F,Atención Primaria
+2015,ESCS_2015,313A,Salud Pública
+2015,ESCS_2015,465A,Investigación Sanitaria
+2015,ESCS_2015,912A,Dirección Política y Gobierno
+2016,EACEC_2015,323A,Apoyo a los Estudios Universitarios
+2016,EACEC_2015,912A,Dirección Política y Gobierno
+2016,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2016,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2016,EATC_2015,912A,Dirección Política y Gobierno
+2016,EATC_2015,932A,Gestion Tributaria
+2016,ECES_2015,911J,Consejo Económico y Social
+2016,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2016,EICCA_2015,413A,Calidad Agroalimentaria
+2016,EICHH_2015,312B,Hemodonación y Hemoterapia
+2016,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2016,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2016,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2016,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2016,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2016,EICV_2015,261D,Fomento de Viviendas Protegidas
+2016,EICV_2015,912A,Dirección Política y Gobierno
+2016,EISTA_2015,462A,Estadística y Documentación
+2016,EISTA_2015,462B,Estudios Socioeconómicos
+2016,EISTA_2015,912A,Dirección Política y Gobierno
+2016,ERINC_2016,261E,Ordenación del territorio
+2016,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2016,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2016,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2016,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2016,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2016,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2016,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2016,ESCS_2015,231A,Atención a las Drogodependencias
+2016,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2016,ESCS_2015,311C,Formación del Personal Sanitario
+2016,ESCS_2015,312C,Atención Especializada
+2016,ESCS_2015,312F,Atención Primaria
+2016,ESCS_2015,313A,Salud Pública
+2016,ESCS_2015,465A,Investigación Sanitaria
+2016,ESCS_2015,912A,Dirección Política y Gobierno
+2017,EACEC_2015,323A,Apoyo a los Estudios Universitarios
+2017,EACEC_2015,912A,Dirección Política y Gobierno
+2017,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2017,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2017,EATC_2015,912A,Dirección Política y Gobierno
+2017,EATC_2015,923C,Gestión del Tesoro y Política Financiera
+2017,EATC_2015,932A,Gestion Tributaria
+2017,ECES_2015,911J,Consejo Económico y Social
+2017,EICAP_2015,912G,Relaciones con el Parlamento
+2017,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2017,EICCA_2015,413A,Calidad Agroalimentaria
+2017,EICHH_2015,312B,Hemodonación y Hemoterapia
+2017,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2017,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2017,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2017,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2017,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2017,EICV_2015,261D,Fomento de Viviendas Protegidas
+2017,EICV_2015,912A,Dirección Política y Gobierno
+2017,EISTA_2015,462A,Estadística y Documentación
+2017,EISTA_2015,462B,Estudios Socioeconómicos
+2017,EISTA_2015,912A,Dirección Política y Gobierno
+2017,ERINC_2016,261E,Ordenación del territorio
+2017,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2017,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2017,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2017,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2017,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2017,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2017,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2017,ESCS_2015,231A,Atención a las Drogodependencias
+2017,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2017,ESCS_2015,311C,Formación del Personal Sanitario
+2017,ESCS_2015,312C,Atención Especializada
+2017,ESCS_2015,312F,Atención Primaria
+2017,ESCS_2015,313A,Salud Pública
+2017,ESCS_2015,465A,Investigación Sanitaria
+2017,ESCS_2015,912A,Dirección Política y Gobierno
+2018,EACEC_2015,323A,Apoyo a los Estudios Universitarios
+2018,EACEC_2015,912A,Dirección Política y Gobierno
+2018,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2018,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2018,EATC_2015,912A,Dirección Política y Gobierno
+2018,EATC_2015,932A,Gestion Tributaria
+2018,ECES_2015,911J,Consejo Económico y Social
+2018,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2018,EICCA_2015,413A,Calidad Agroalimentaria
+2018,EICHH_2015,312B,Hemodonación y Hemoterapia
+2018,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2018,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2018,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2018,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2018,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2018,EICV_2015,261D,Fomento de Viviendas Protegidas
+2018,EICV_2015,912A,Dirección Política y Gobierno
+2018,EISTA_2015,462A,Estadística y Documentación
+2018,EISTA_2015,462B,Estudios Socioeconómicos
+2018,EISTA_2015,912A,Dirección Política y Gobierno
+2018,ERINC_2016,261E,Ordenación del territorio
+2018,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2018,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2018,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2018,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2018,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2018,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2018,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2018,ESCS_2015,231A,Atención a las Drogodependencias
+2018,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2018,ESCS_2015,311C,Formación del Personal Sanitario
+2018,ESCS_2015,312C,Atención Especializada
+2018,ESCS_2015,312F,Atención Primaria
+2018,ESCS_2015,313A,Salud Pública
+2018,ESCS_2015,465A,Investigación Sanitaria
+2018,ESCS_2015,912A,Dirección Política y Gobierno
+2019,EACEC_2015,321B,Form. Permanente del Profesorado e Innov. Educat.
+2019,EACEC_2015,323A,Apoyo a los Estudios Universitarios
+2019,EACEC_2015,912A,Dirección Política y Gobierno
+2019,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2019,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2019,EATC_2015,912A,Dirección Política y Gobierno
+2019,EATC_2015,932A,Gestion Tributaria
+2019,ECES_2015,911J,Consejo Económico y Social
+2019,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2019,EICCA_2015,413A,Calidad Agroalimentaria
+2019,EICHH_2015,312B,Hemodonación y Hemoterapia
+2019,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2019,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2019,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2019,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2019,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2019,EICV_2015,261D,Fomento de Viviendas Protegidas
+2019,EICV_2015,912A,Dirección Política y Gobierno
+2019,EISTA_2015,462A,Estadística y Documentación
+2019,EISTA_2015,462B,Estudios Socioeconómicos
+2019,EISTA_2015,912A,Dirección Política y Gobierno
+2019,ERINC_2016,261E,Ordenación del territorio
+2019,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2019,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2019,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2019,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2019,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2019,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2019,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2019,ESCS_2015,231A,Atención a las Drogodependencias
+2019,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2019,ESCS_2015,311C,Formación del Personal Sanitario
+2019,ESCS_2015,312C,Atención Especializada
+2019,ESCS_2015,312F,Atención Primaria
+2019,ESCS_2015,313A,Salud Pública
+2019,ESCS_2015,465A,Investigación Sanitaria
+2019,ESCS_2015,912A,Dirección Política y Gobierno
+2020,EACEC_2015,323A,Apoyo a los Estudios Universitarios
+2020,EACEC_2015,912A,Dirección Política y Gobierno
+2020,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2020,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2020,EATC_2015,912A,Dirección Política y Gobierno
+2020,EATC_2015,932A,Gestion Tributaria
+2020,ECES_2015,911J,Consejo Económico y Social
+2020,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2020,EICCA_2015,413A,Calidad Agroalimentaria
+2020,EICHH_2015,312B,Hemodonación y Hemoterapia
+2020,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2020,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2020,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2020,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2020,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2020,EICV_2015,261D,Fomento de Viviendas Protegidas
+2020,EICV_2015,912A,Dirección Política y Gobierno
+2020,EISTA_2015,462A,Estadística y Documentación
+2020,EISTA_2015,462B,Estudios Socioeconómicos
+2020,EISTA_2015,912A,Dirección Política y Gobierno
+2020,ERINC_2016,261E,Ordenación del territorio
+2020,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2020,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2020,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2020,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2020,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2020,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2020,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2020,ESCS_2015,231A,Atención a las Drogodependencias
+2020,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2020,ESCS_2015,311C,Formación del Personal Sanitario
+2020,ESCS_2015,312C,Atención Especializada
+2020,ESCS_2015,312F,Atención Primaria
+2020,ESCS_2015,313A,Salud Pública
+2020,ESCS_2015,465A,Investigación Sanitaria
+2020,ESCS_2015,912A,Dirección Política y Gobierno
+2021,EACEC_2015,323A,Apoyo a los Estudios Universitarios
+2021,EACEC_2015,912A,Dirección Política y Gobierno
+2021,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2021,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2021,EATC_2015,912A,Dirección Política y Gobierno
+2021,EATC_2015,932A,Gestion Tributaria
+2021,ECES_2015,911J,Consejo Económico y Social
+2021,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2021,EICCA_2015,413A,Calidad Agroalimentaria
+2021,EICHH_2015,312B,Hemodonación y Hemoterapia
+2021,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2021,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2021,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2021,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2021,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2021,EICV_2015,261D,Fomento de Viviendas Protegidas
+2021,EICV_2015,912A,Dirección Política y Gobierno
+2021,EISTA_2015,462A,Estadística y Documentación
+2021,EISTA_2015,462B,Estudios Socioeconómicos
+2021,ERINC_2016,261E,Ordenación del territorio
+2021,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2021,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2021,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2021,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2021,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2021,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2021,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2021,ESCS_2015,231A,Atención a las Drogodependencias
+2021,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2021,ESCS_2015,311C,Formación del Personal Sanitario
+2021,ESCS_2015,312C,Atención Especializada
+2021,ESCS_2015,312F,Atención Primaria
+2021,ESCS_2015,313A,Salud Pública
+2021,ESCS_2015,465A,Investigación Sanitaria
+2021,ESCS_2015,912A,Dirección Política y Gobierno
+2022,EACEC_2015,321C,Calidad y Evaluac del Sistema Educativo Canario
+2022,EACEC_2015,912A,Dirección Política y Gobierno
+2022,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2022,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2022,EATC_2015,912A,Dirección Política y Gobierno
+2022,EATC_2015,932A,Gestion Tributaria
+2022,ECES_2015,911J,Consejo Económico y Social
+2022,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2022,EICCA_2015,413A,Calidad Agroalimentaria
+2022,EICHH_2015,312B,Hemodonación y Hemoterapia
+2022,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2022,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2022,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2022,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2022,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2022,EICV_2015,261D,Fomento de Viviendas Protegidas
+2022,EICV_2015,912A,Dirección Política y Gobierno
+2022,EISTA_2015,462A,"Estadística, analítica de datos e intelig. de gob"
+2022,EISTA_2015,462B,Estudios Socioeconómicos
+2022,EPC01_2022,911A,Actuación Legislativa y de Control
+2022,EPC01_2022,911B,Diputado del Común
+2022,EPC01_2022,911E,Junta Electoral de Canarias
+2022,EPC01_2022,911F,Acción Consultiva
+2022,EPC01_2022,911O,Control externo del Sector Público
+2022,EPC01_2022,911P,Comisionado de la Transparencia
+2022,ERINC_2016,261E,Ordenación del territorio
+2022,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2022,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2022,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2022,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2022,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2022,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2022,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2022,ESCS_2015,231A,Atención a las Drogodependencias
+2022,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2022,ESCS_2015,311C,Formación del Personal Sanitario
+2022,ESCS_2015,311F,Dirección Adm. y Servicios Generales REACT-EU
+2022,ESCS_2015,312C,Atención Especializada
+2022,ESCS_2015,312D,Atención Especializada MRR
+2022,ESCS_2015,312E,Atención Especializada REACT EU
+2022,ESCS_2015,312F,Atención Primaria
+2022,ESCS_2015,312G,Atención Primaria MRR
+2022,ESCS_2015,313A,Salud Pública
+2022,ESCS_2015,465A,Investigación Sanitaria
+2022,ESCS_2015,912A,Dirección Política y Gobierno
+2023,EACEC_2015,321C,Calidad y Evaluac del Sistema Educativo Canario
+2023,EACEC_2015,912A,Dirección Política y Gobierno
+2023,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2023,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2023,EATC_2015,912A,Dirección Política y Gobierno
+2023,EATC_2015,932A,Gestion Tributaria
+2023,ECES_2015,911J,Consejo Económico y Social
+2023,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2023,EICCA_2015,413A,Calidad Agroalimentaria
+2023,EICHH_2015,312B,Hemodonación y Hemoterapia
+2023,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2023,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2023,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2023,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2023,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2023,EICV_2015,261D,Fomento de Viviendas Protegidas
+2023,EICV_2015,912A,Dirección Política y Gobierno
+2023,EISTA_2015,462A,"Estadística, analítica de datos e intelig. de gob"
+2023,EPC01_2022,911A,Actuación Legislativa y de Control
+2023,EPC01_2022,911B,Diputado del Común
+2023,EPC01_2022,911E,Junta Electoral de Canarias
+2023,EPC01_2022,911F,Acción Consultiva
+2023,EPC01_2022,911O,Control externo del Sector Público
+2023,EPC01_2022,911P,Comisionado de la Transparencia
+2023,ERINC_2016,261E,Ordenación del territorio
+2023,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2023,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2023,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2023,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2023,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2023,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2023,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2023,ESCS_2015,231A,Atención a las Drogodependencias
+2023,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2023,ESCS_2015,311C,Formación del Personal Sanitario
+2023,ESCS_2015,311E,Dirección Administrativa y Servicios Generales MRR
+2023,ESCS_2015,311F,Dirección Adm. y Servicios Generales REACT-EU
+2023,ESCS_2015,312C,Atención Especializada
+2023,ESCS_2015,312D,Atención Especializada MRR
+2023,ESCS_2015,312E,Atención Especializada REACT EU
+2023,ESCS_2015,312F,Atención Primaria
+2023,ESCS_2015,312H,Atención Primaria REACT EU
+2023,ESCS_2015,313A,Salud Pública
+2023,ESCS_2015,465A,Investigación Sanitaria
+2023,ESCS_2015,912A,Dirección Política y Gobierno
+2024,EACEC_2015,321C,Calidad y Evaluac del Sistema Educativo Canario
+2024,EACEC_2015,912A,Dirección Política y Gobierno
+2024,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2024,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2024,EATC_2015,912A,Dirección Política y Gobierno
+2024,EATC_2015,932A,Gestion Tributaria
+2024,ECES_2015,911J,Consejo Económico y Social
+2024,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2024,EICCA_2015,413A,Calidad Agroalimentaria
+2024,EICHH_2015,312B,Hemodonación y Hemoterapia
+2024,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2024,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2024,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2024,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2024,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2024,EICV_2015,261D,Fomento de Viviendas Protegidas
+2024,EICV_2015,912A,Dirección Política y Gobierno
+2024,EISTA_2015,462A,"Estadística, analítica de datos e intelig. de gob"
+2024,EPC01_2022,911A,Actuación Legislativa y de Control
+2024,EPC01_2022,911B,Diputado del Común
+2024,EPC01_2022,911E,Junta Electoral de Canarias
+2024,EPC01_2022,911F,Acción Consultiva
+2024,EPC01_2022,911O,Control externo del Sector Público
+2024,EPC01_2022,911P,Comisionado de la Transparencia
+2024,ERINC_2016,261E,Ordenación del territorio
+2024,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2024,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2024,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2024,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2024,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2024,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2024,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2024,ESCS_2015,231A,Atención a las Drogodependencias
+2024,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2024,ESCS_2015,311C,Formación del Personal Sanitario
+2024,ESCS_2015,311E,Dirección Administrativa y Servicios Generales MRR
+2024,ESCS_2015,311F,Dirección Adm. y Servicios Generales REACT-EU
+2024,ESCS_2015,312C,Atención Especializada
+2024,ESCS_2015,312D,Atención Especializada MRR
+2024,ESCS_2015,312F,Atención Primaria
+2024,ESCS_2015,313A,Salud Pública
+2024,ESCS_2015,465A,Investigación Sanitaria
+2024,ESCS_2015,912A,Dirección Política y Gobierno
+2025,EACEC_2015,321C,Calidad y Evaluac del Sistema Educativo Canario
+2025,EACEC_2015,912A,Dirección Política y Gobierno
+2025,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2025,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2025,EATC_2015,912A,Dirección Política y Gobierno
+2025,EATC_2015,932A,Gestion Tributaria
+2025,ECES_2015,911J,Consejo Económico y Social
+2025,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2025,EICCA_2015,413A,Calidad Agroalimentaria
+2025,EICHH_2015,312B,Hemodonación y Hemoterapia
+2025,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2025,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2025,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2025,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2025,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2025,EICV_2015,261D,Fomento de Viviendas Protegidas
+2025,EICV_2015,912A,Dirección Política y Gobierno
+2025,EISTA_2015,462A,"Estadística, analítica de datos e intelig. de gob"
+2025,EISTA_2015,912A,Dirección Política y Gobierno
+2025,EPC01_2022,911A,Actuación Legislativa y de Control
+2025,EPC01_2022,911B,Diputado del Común
+2025,EPC01_2022,911E,Junta Electoral de Canarias
+2025,EPC01_2022,911F,Acción Consultiva
+2025,EPC01_2022,911O,Control externo del Sector Público
+2025,EPC01_2022,911P,Comisionado de la Transparencia
+2025,ERINC_2016,261E,Ordenación del territorio
+2025,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2025,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2025,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2025,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2025,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2025,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2025,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2025,ESCS_2015,231A,Atención a las Drogodependencias
+2025,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2025,ESCS_2015,311C,Formación del Personal Sanitario
+2025,ESCS_2015,311E,Dirección Administrativa y Servicios Generales MRR
+2025,ESCS_2015,312C,Atención Especializada
+2025,ESCS_2015,312D,Atención Especializada MRR
+2025,ESCS_2015,312F,Atención Primaria
+2025,ESCS_2015,312G,Atención Primaria MRR
+2025,ESCS_2015,313A,Salud Pública
+2025,ESCS_2015,465A,Investigación Sanitaria
+2025,ESCS_2015,912A,Dirección Política y Gobierno
+2026,EACEC_2015,321C,Calidad y Evaluac del Sistema Educativo Canario
+2026,EACEC_2015,912A,Dirección Política y Gobierno
+2026,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2026,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2026,EATC_2015,912A,Dirección Política y Gobierno
+2026,EATC_2015,932A,Gestion Tributaria
+2026,ECES_2015,911J,Consejo Económico y Social
+2026,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2026,EICCA_2015,413A,Calidad Agroalimentaria
+2026,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2026,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2026,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2026,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2026,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2026,EICV_2015,261D,Fomento de Viviendas Protegidas
+2026,EICV_2015,912A,Dirección Política y Gobierno
+2026,EISTA_2015,462A,"Estadística, analítica de datos e intelig. de gob"
+2026,EISTA_2015,912A,Dirección Política y Gobierno
+2026,EPC01_2022,911A,Actuación Legislativa y de Control
+2026,EPC01_2022,911B,Diputado del Común
+2026,EPC01_2022,911E,Junta Electoral de Canarias
+2026,EPC01_2022,911F,Acción Consultiva
+2026,EPC01_2022,911O,Control externo del Sector Público
+2026,EPC01_2022,911P,Comisionado de la Transparencia
+2026,ERINC_2016,261E,Ordenación del territorio
+2026,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2026,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2026,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2026,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2026,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2026,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2026,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2026,ESCS_2015,231A,Atención a las Drogodependencias
+2026,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2026,ESCS_2015,311C,Formación del Personal Sanitario
+2026,ESCS_2015,311E,Dirección Administrativa y Servicios Generales MRR
+2026,ESCS_2015,312B,Hemodonación y Hemoterapia
+2026,ESCS_2015,312C,Atención Especializada
+2026,ESCS_2015,312D,Atención Especializada MRR
+2026,ESCS_2015,312F,Atención Primaria
+2026,ESCS_2015,313A,Salud Pública
+2026,ESCS_2015,465A,Investigación Sanitaria
+2026,ESCS_2015,912A,Dirección Política y Gobierno
+2027,EACEC_2015,321C,Calidad y Evaluac del Sistema Educativo Canario
+2027,EACEC_2015,912A,Dirección Política y Gobierno
+2027,EAPMU_2015,456A,Disciplina Urbanística y Medioambiental
+2027,EAPMU_2015,456K,Dirección Administrativa y Servicios Generales
+2027,EATC_2015,912A,Dirección Política y Gobierno
+2027,EATC_2015,932A,Gestion Tributaria
+2027,ECES_2015,911J,Consejo Económico y Social
+2027,EICAP_2015,921G,Formación y Perfeccionamiento Personal de AA.PP.
+2027,EICCA_2015,413A,Calidad Agroalimentaria
+2027,EICIA_2015,467A,Investigación y Desarrollo Tecnológico Agrario
+2027,EICI_2016,232B,Promoción Igualdad de Oportunidades para Mujeres
+2027,EICV_2015,261A,"Dirección, Promoción y Gestión en mat. de Vivienda"
+2027,EICV_2015,261B,Promoción y Rehabilit. Parque Públ. de Viviendas
+2027,EICV_2015,261C,Gestión de Viviendas de Promoción Pública
+2027,EICV_2015,261D,Fomento de Viviendas Protegidas
+2027,EICV_2015,912A,Dirección Política y Gobierno
+2027,EISTA_2015,462A,"Estadística, analítica de datos e intelig. de gob."
+2027,EISTA_2015,912A,Dirección Política y Gobierno
+2027,EPC01_2022,911A,Actuación Legislativa y de Control
+2027,EPC01_2022,911B,Diputación del Común
+2027,EPC01_2022,911E,Junta Electoral de Canarias
+2027,EPC01_2022,911F,Acción Consultiva
+2027,EPC01_2022,911O,Control externo del Sector Público
+2027,EPC01_2022,911P,Comisionado de la Transparencia
+2027,ERINC_2016,261E,Ordenación del territorio
+2027,ERTPC_2015,921J,Medios de Comunic. Social y Relaciones Informativ.
+2027,ESCE_2015,241E,Dirección y Gestión Administrativa del SCE
+2027,ESCE_2015,241H,Inserción y Reinserción Ocupac. de Desempleados
+2027,ESCE_2015,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad
+2027,ESCE_2015,241K,Refuerzo de la Capacidad Empresarial
+2027,ESCE_2015,241L,Integración Lab. Pers. con Especiales Dificultades
+2027,ESCE_2015,241M,Modernización del Servicio Canario de Empleo
+2027,ESCS_2015,231A,Atención a las Drogodependencias
+2027,ESCS_2015,311A,Dirección Administrativa y Servicios Generales
+2027,ESCS_2015,311C,Formación del Personal Sanitario
+2027,ESCS_2015,311E,Dirección Administrativa y Servicios Generales MRR
+2027,ESCS_2015,312B,Hemodonación y Hemoterapia
+2027,ESCS_2015,312C,Atención Especializada
+2027,ESCS_2015,312F,Atención Primaria
+2027,ESCS_2015,313A,Salud Pública
+2027,ESCS_2015,465A,Investigación Sanitaria
+2027,ESCS_2015,912A,Dirección Política y Gobierno
