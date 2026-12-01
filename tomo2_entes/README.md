@@ -27,7 +27,7 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 | 5 · Web | `5_visualizacion/js/*` | gráfico 3 en la dimensión Entes | pendiente |
 
 ```bash
-.venv/bin/python tomo2_entes/1_descargar.py                     # 15 PDF (2016-2027, ley y proyectos)
+.venv/bin/python tomo2_entes/1_descargar.py                     # 16 PDF (2015-2027, ley y proyectos)
 .venv/bin/python tomo2_entes/2_extraer.py                       # ≈ 45 s por documento
 .venv/bin/python tomo2_entes/2_extraer.py --anio 2018 --anio 2027
 .venv/bin/python tomo2_entes/3_validar.py                      # V0-V9; sale ≠ 0 si falla una bloqueante
@@ -36,12 +36,12 @@ Cada fase acaba en un punto de control. No se pasa a la siguiente sin revisarla.
 
 ## Fuentes (`config/fuentes_tomo2.yml`)
 
-Hay 15 documentos: la ley de 2016 a 2026; el proyecto de 2027; y los proyectos de 2023, 2025 y 2026.
+Hay 16 documentos: la ley de 2015 a 2026; el proyecto de 2027; y los proyectos de 2023, 2025 y 2026.
 Los nombres de fichero no siguen una plantilla (`TOMO_2_-_2016_Organismos_Autxnomos…`, `TOMO-2-Organismos-Autonomos.pdf` en 2020…).
 Las rutas salen de la carpeta de cada Tomo 3, del portal de transparencia (`presupuestos-entes/`) y del portal de 2025.
 
-**2015 no está disponible**: no aparece en la galería con ningún nombre probado, y el archivo antiguo
-(`dgplani/presupuestos/2015_2001/`) da 404. Si se consigue el PDF, basta con añadir su entrada al catálogo.
+**2015** está en `2015/TOMO_2_-_2015_Organismos_Autonomos_y_otros_entes_Publicos.pdf`, con «entes» en minúscula.
+El servidor distingue mayúsculas, por eso el primer sondeo, con «Entes», no lo encontró.
 
 El validador propio del Tomo 2 comprueba la firma %PDF, el tamaño, la portada (año, fase y «TOMO 2») y que
 aparezca «ESTRUCTURA ECONÓMICA DE GASTOS». El de `1_extraccion/_comun/validacion_pdf.py` no sirve aquí:
@@ -77,6 +77,9 @@ Cada denominación del Tomo 2 se pasa a un código de ente (SCS, ICV, PC01…) m
 (sin tildes ni espacios, en mayúsculas), con alias para los cambios de nombre:
 - APMU: «Ag.Protección Medio Urbano y Natural» en 2016-2017, «Ag. Canaria (de) Protección del Medio Natural» desde 2018;
 - RINC: «Rincon» o «Rincón».
+- ICI en 2015: el Tomo 2 ya dice «Instituto Canario de Igualdad», pero la web lo tiene ese año como **ICM**
+  (Instituto Canario de la Mujer, EICM_2015). `codigos_alternativos` lo resuelve: si el código no existe en la web
+  ese año, se prueba el antecesor.
 
 El `id_estable` de cada año **no se escribe a mano**: se toma de la etiqueta «Nombre (CÓDIGO)» de
 `viz_treemap.csv`. Así el enlace usa exactamente los mismos ids que la web.
@@ -94,21 +97,20 @@ y la web la mostrará en la Fase 5.
 
 ## Validación (`3_validar.py`)
 
-| Id | Comprobación | Tipo | Resultado (2016-2027) |
+| Id | Comprobación | Tipo | Resultado (2015-2027) |
 |---|---|---|---|
-| V0 | Cada ente tiene `id_estable` y los entes de cada año = los de `viz_capitulos.csv` | bloqueante | 15/15 documentos |
-| V1 | Estado de Gastos: subconcepto → concepto → artículo → capítulo → «Total Programa» | bloqueante | 36.422/36.422 |
-| V2 | Resumen = Estado de Gastos (ente × programa × capítulo) | bloqueante | 4.896/4.896 |
-| V3 | Anexo de transferencias corrientes = cap. 4 (servicio × programa y subconcepto) | bloqueante | 1.194/1.194 |
-| V4 | Anexo de transferencias de capital (año t) = cap. 7 (ídem) | bloqueante | 243/243 |
-| V5 | Totales impresos (Programa/Servicio/Sección/Ente) y proyecto = Σ subconceptos | bloqueante en el año t | 6.633/6.644 (las 11 restantes son t-1, informativas) |
-| V6 | Cuadre externo con `viz_capitulos.csv` (ente × programa) | bloqueante en caps. 4 y 7 | 3.840/3.840 (todos los capítulos) |
-| V7 | Claves únicas y ningún subconcepto sin proyecto | bloqueante | 45/45 (sin duplicados) |
+| V0 | Cada ente tiene `id_estable` y los entes de cada año = los de `viz_capitulos.csv` | bloqueante | 16/16 documentos |
+| V1 | Estado de Gastos: subconcepto → concepto → artículo → capítulo → «Total Programa» | bloqueante | 38.492/38.492 |
+| V2 | Resumen = Estado de Gastos (ente × programa × capítulo) | bloqueante | 5.176/5.176 |
+| V3 | Anexo de transferencias corrientes = cap. 4 (servicio × programa y subconcepto) | bloqueante | 1.266/1.266 |
+| V4 | Anexo de transferencias de capital (año t) = cap. 7 (ídem) | bloqueante | 259/259 |
+| V5 | Totales impresos (Programa/Servicio/Sección/Ente) y proyecto = Σ subconceptos | bloqueante en el año t | 6.992/7.003 (las 11 restantes son t-1, informativas) |
+| V6 | Cuadre externo con `viz_capitulos.csv` (ente × programa) | bloqueante en caps. 4 y 7 | 4.120/4.120 (todos los capítulos) |
+| V7 | Claves únicas y ningún subconcepto sin proyecto | bloqueante | 48/48 (sin duplicados) |
 | V8 | Avisos | aviso | ver abajo |
-| V9 | Trasvase del Parlamento | bloqueante | 2016-2021: sección 01; 2022-2027: Tomo 2 = transferencia CAC al euro |
+| V9 | Trasvase del Parlamento | bloqueante | 2015-2021: sección 01; 2022-2027: Tomo 2 = transferencia CAC al euro |
 
 Avisos (V8):
-- **2015** no tiene Tomo 2.
 - Los **proyectos 2023, 2025 y 2026** no tienen referencia en la web: solo se validan por dentro.
 - Hay servicios **MRR** en 2022-2027 (ICV 4970, SCE 5070/5071, SCS 3918/395x, ATC 7271, ISTA 4571, ICI 4870). Se exportan como el resto.
 - Altas, bajas y cambios de nombre: PC01 entra en 2022; ICHH sale en 2026 (su programa 312B pasa al SCS);

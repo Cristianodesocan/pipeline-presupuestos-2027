@@ -47,7 +47,17 @@ def ids_estables(treemap: pd.DataFrame | None = None) -> pd.DataFrame:
 
 def enlazar(df: pd.DataFrame, ids: pd.DataFrame | None = None, cfg: dict | None = None) -> pd.DataFrame:
     """Añade codigo_ente e id_estable (NaN si el nombre o el año no se encuentran: lo detecta V0)."""
+    cfg = cfg or cargar_config()
     mapa = codigos_por_nombre(cfg)
     ids = ids if ids is not None else ids_estables()
-    out = df.assign(codigo_ente=df.ente.map(lambda n: mapa.get(normalizar(n))))
+    existentes = set(zip(ids.anio, ids.codigo_ente))
+    alternativos = cfg.get("codigos_alternativos", {})
+
+    def codigo(anio, nombre):
+        cod = mapa.get(normalizar(nombre))
+        if cod is not None and (anio, cod) not in existentes:
+            cod = next((a for a in alternativos.get(cod, []) if (anio, a) in existentes), cod)
+        return cod
+
+    out = df.assign(codigo_ente=[codigo(a, n) for a, n in zip(df.anio, df.ente)])
     return out.merge(ids[["anio", "codigo_ente", "id_estable"]], on=["anio", "codigo_ente"], how="left")

@@ -145,6 +145,9 @@ DORADAS = [  # (año, fase, tabla, filtro, esperado) — leídas a mano en el PD
     (2018, "ley", "estado_gastos", dict(servicio="3918", programa="312C", codigo="4"), 37_892_105),
     (2018, "ley", "estado_gastos", dict(servicio="3918", programa="312C", codigo="7"), 300_000),
     (2018, "ley", "transf_corr", dict(proyecto_cod="14498302", subconcepto="44300"), 35_178_434),
+    (2015, "ley", "estado_gastos", dict(ente="Servicio Canario de la Salud", servicio="3918", programa="311A",
+                                        codigo="4"), 322_841),
+    (2015, "ley", "transf_corr", dict(proyecto_cod="14478302"), 5_943),
 ]
 
 
@@ -156,11 +159,17 @@ def test_cifras_doradas(extraido, anio, fase, tabla, filtro, esperado):
     assert df.importe.sum() == esperado
 
 
-@pytest.mark.parametrize("anio, fase", [(2018, "ley"), (2027, "proyecto")])
+@pytest.mark.parametrize("anio, fase", [(2015, "ley"), (2018, "ley"), (2027, "proyecto")])
 def test_sin_avisos_y_resumen_scs(extraido, anio, fase):
     dfs, informe = extraido(anio, fase)
     assert informe["avisos"] == []
     assert dfs["resumen"].ente.notna().all() and dfs["estado_gastos"].ente.notna().all()
+
+
+def test_resumen_scs_312F_2015(extraido):
+    rs = extraido(2015, "ley")[0]["resumen"]
+    f = rs[(rs.ente == "Servicio Canario de la Salud") & (rs.programa == "312F")]
+    assert (f.cap_4.sum(), f.total.sum()) == (477_274_164, 845_861_482)
 
 
 def test_resumen_scs_2027(extraido):
@@ -204,6 +213,15 @@ def test_normalizar_y_alias_de_entes():
     assert mapa[normalizar("Ag.Protección Medio Urbano y Natural")] == "APMU"
     assert mapa[normalizar("Ag. Canaria Protección del Medio Natural")] == "APMU"
     assert mapa[normalizar("Parlamento de Canarias")] == "PC01"
+
+
+def test_enlace_2015_igualdad_es_icm_en_la_web():
+    """El Tomo 2 de 2015 ya dice «Instituto Canario de Igualdad»; la web lo tiene como ICM (EICM_2015)."""
+    from t2_entes import enlazar
+    ids = pd.DataFrame([{"anio": 2015, "codigo_ente": "ICM", "id_estable": "EICM_2015"},
+                        {"anio": 2016, "codigo_ente": "ICI", "id_estable": "EICI_2016"}])
+    df = pd.DataFrame([{"anio": a, "ente": "Instituto Canario de Igualdad"} for a in (2015, 2016)])
+    assert list(enlazar(df, ids).id_estable) == ["EICM_2015", "EICI_2016"]
 
 
 def test_v1_detecta_hijo_que_no_suma():

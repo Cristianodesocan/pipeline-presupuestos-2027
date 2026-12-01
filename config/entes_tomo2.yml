@@ -26,6 +26,12 @@ entes:
   SCE: ["Servicio Canario de Empleo"]
   SCS: ["Servicio Canario de la Salud"]
 
+# Mismo ente que la web identifica con otro código en algunos años: si el código no existe en
+# viz_treemap.csv ese año, se prueba el siguiente de la lista.
+codigos_alternativos:
+  ICI: [ICM]   # el Tomo 2 de 2015 ya dice «Instituto Canario de Igualdad»; la web lo tiene como ICM
+               # (Instituto Canario de la Mujer, EICM_2015), antecesor de EICI_2016
+
 # Cambios de perímetro que no son gasto nuevo. Se comprueban en 3_validar.py (V9), se exportan en la
 # Fase 4 y la web los señala en la Fase 5.
 trasvases:

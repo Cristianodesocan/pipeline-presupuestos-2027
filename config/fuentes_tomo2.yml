@@ -4,13 +4,13 @@
 # Rutas verificadas el 2026-12-01 sondeando la carpeta de cada Tomo 3 (config/fuentes.yml), el portal
 # de transparencia (presupuestos-entes/, que enlaza 2016-2022) y el portal de 2025.
 # sha256 = huella de la versión validada (se rellena tras la primera descarga).
-#
-# PENDIENTE 2015: el fichero no está en galeria/Presupuestos/2015/ con ningún nombre probado y la página
-# del archivo antiguo (dgplani/presupuestos/2015_2001/) da 404. Si se consigue el PDF, añadir aquí la entrada.
+# 2015: «…_y_otros_entes_Publicos.pdf» con «entes» en minúscula (el servidor distingue mayúsculas).
 
 base_url: https://www.gobiernodecanarias.org/cmsgob1/export/sites/hacienda/planificacionypresupuesto/galeria/Presupuestos/
 
 documentos:
+  - {anio: 2015, fase: ley, tomo: 2, ruta: 2015/TOMO_2_-_2015_Organismos_Autonomos_y_otros_entes_Publicos.pdf,
+     sha256: ecbee359bd3b42ddebefa7c68cfb10cc938e4c648621e7794d3d637795b3c0e0, verificado: 2026-12-01}
   - {anio: 2016, fase: ley, tomo: 2, ruta: 2016/tomos_ley/TOMO_2_-_2016_Organismos_Autxnomos_y_otros_Entes_Pxblicos.pdf,
      sha256: 7efbc172bcabeccc5ad5b37899752df0fcb7409510e1a1335e6ccbdc1e998902, verificado: 2026-12-01}
   - {anio: 2017, fase: ley, tomo: 2, ruta: 2017/ley/TOMO_2_2017_Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
