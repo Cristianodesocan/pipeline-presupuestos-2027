@@ -56,7 +56,8 @@ export const codigoFuncion = (id) => {
 export const sinCodigo = (t) => (t || "").replace(/\s*\([^()]*\)\s*$/, "");
 
 export async function cargarDatos() {
-  const [treemap, series, meta, capitulos, aniosInfo, transferencias, transfEntes, programasEntes, notasEntes] = await Promise.all([
+  const [treemap, series, meta, capitulos, aniosInfo, transferencias, transfEntes, programasEntes, notasEntes, serieProgEntes] =
+    await Promise.all([
     d3.csv("data/viz_treemap.csv", tipar(NUM_TREEMAP)),
     d3.csv("data/viz_series.csv", tipar(NUM_SERIES)),
     d3.csv("data/viz_meta.csv", tipar(["inicio", "fin"])),
@@ -68,6 +69,9 @@ export async function cargarDatos() {
     d3.csv("data/viz_transferencias_entes.csv", tipar(["anio", "capitulo", "sector_orden", "importe"])).catch(() => []),
     d3.csv("data/viz_entes_programas.csv", tipar(["anio"])).catch(() => []),
     d3.csv("data/viz_entes_notas.csv", tipar(["desde", "hasta"])).catch(() => []),
+    // opcional: evolución de los programas de cada ente, con su trazabilidad (gráfico 6)
+    d3.csv("data/viz_entes_programas_serie.csv", (d) => ({ ...tipar(["anio", "importe", "primer_anio", "ultimo_anio", "anios"])(d),
+      renombrado: d.renombrado === "True", fondos_ue: d.fondos_ue === "True" })).catch(() => []),
   ]);
   const infoAnio = new Map(aniosInfo.map((d) => [d.anio, d]));
   const vistaEstructura = [...new Set(treemap.map((d) => d.vista))].find((v) => v && v.startsWith("estructura_")) || "estructura";
@@ -128,6 +132,7 @@ export async function cargarDatos() {
   const transfAnio = d3.group(transferencias, (d) => d.anio);
   const transfEntesAnio = d3.group(transfEntes, (d) => d.anio);
   const nombreProgramaEnte = new Map(programasEntes.map((d) => [`${d.anio}|${d.id_estable}|${d.programa}`, d.programa_den]));
+  const serieProgPorEnte = d3.group(serieProgEntes, (d) => d.id_ente);
 
   return {
     treemap, series, meta, anios, ultimo, fases, ventanas, actual, vistaEstructura,
@@ -144,6 +149,9 @@ export async function cargarDatos() {
     programasEnteDe: (anio, id) => (entesPrograma.get(anio) || []).filter((d) => d.id_estable === id).map((d) => ({
       programa: d.programa, programa_den: nombreProgramaEnte.get(`${anio}|${id}|${d.programa}`) || "",
       caps: Object.fromEntries([...CAPITULOS, CAPITULO_9].map((c) => [c.n, d[`cap_${c.n}`] || 0])), deflactor: d.deflactor })),
+    hayProgramasEntes: serieProgEntes.length > 0,
+    /** Evolución de los programas de un ente (gráfico 6): filas año × serie, con importes de otro organismo si se enlazan. */
+    serieProgramasEnte: (id) => serieProgPorEnte.get(id) || [],
     /** Notas de un ente que valen para ese año (p. ej. el trasvase del Parlamento desde 2022). */
     notasEnte: (id, anio) => notasEntes.filter((n) => n.id_estable === id && (!n.desde || n.desde <= anio)
       && (!n.hasta || anio <= n.hasta)),

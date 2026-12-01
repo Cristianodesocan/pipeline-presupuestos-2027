@@ -11,6 +11,7 @@ Salidas (5_visualizacion/data/):
 - viz_transferencias_entes_proyectos.csv  un registro por proyecto y subconcepto
 - viz_entes_notas.csv                     notas por ente (trasvase del Parlamento), de config/entes_tomo2.yml
 - viz_entes_programas.csv                 nombre de cada programa de cada ente y año (resumen del Tomo 2)
+- viz_entes_programas_serie.csv           evolución de los programas de cada ente (gráfico 6), con su trazabilidad
 
 GUARDA: se niega a escribir si la suma por (año, fase, id_estable, programa, capítulo) no coincide al euro
 con cap_4 / cap_7 de viz_capitulos.csv (dimension = ente, vista = programa), en los dos sentidos.
@@ -35,6 +36,9 @@ COLS_PROYECTOS = ["anio", "id_estable", "programa", "servicio", "capitulo", "pro
                   "subconcepto", "subconcepto_den", "tipo_entidad_id", "naturaleza", "municipio", "isla", "importe"]
 COLS_NOTAS = ["id_estable", "desde", "hasta", "tipo", "nota"]
 COLS_PROGRAMAS = ["anio", "id_estable", "programa", "programa_den"]
+COLS_SERIE = ["anio", "id_ente", "id_serie", "programa", "programa_den", "etiqueta", "importe", "fuente", "enlace",
+              "nota_enlace", "salida", "primer_anio", "ultimo_anio", "anios", "renombrado", "fondos_ue"]
+CAPS_1_8 = ["cap_1", "cap_2", "cap_3", "cap_4", "cap_6", "cap_7", "cap_8"]
 
 # Lugares con la misma grafía que los Tomos 7 y 8 (viz_transferencias_proyectos.csv), para que la web los trate igual
 ISLAS = {"VARIAS ISLAS": "Varias islas", "PROV.LAS PALMAS": "Provincia de Las Palmas",
@@ -72,6 +76,75 @@ def programas(resumen: pd.DataFrame) -> pd.DataFrame:
     r = resumen.dropna(subset=["id_estable"])
     return (r[COLS_PROGRAMAS].drop_duplicates(["anio", "id_estable", "programa"])
             .sort_values(["anio", "id_estable", "programa"]).reset_index(drop=True))
+
+
+def _nombre_limpio(n) -> str:
+    import re
+    return re.sub(r"[\s.]+$", "", str(n or "")).strip()
+
+
+def serie_programas(capitulos: pd.DataFrame, nombres: pd.DataFrame, ids: pd.DataFrame, cfg: dict) -> pd.DataFrame:
+    """Evolución de los programas de cada ente del gráfico 5 (gráfico 6). Importe = caps. 1-8 (euros corrientes).
+
+    Cada serie es un programa dentro de un ente («id_ente|programa»). Si el programa viene de otro organismo
+    (enlaces_programas) o de una sección de la CAC (trasvases), los años anteriores se toman de allí y se etiquetan
+    (fuente, enlace, nota_enlace): así la serie es trazable. En el origen, «salida» dice adónde pasa."""
+    ep = capitulos[(capitulos.dimension == "ente") & (capitulos.vista == "programa")].copy()
+    ep["importe"] = ep[CAPS_1_8].fillna(0).sum(axis=1)
+    cod_de_id = dict(zip(ids.id_estable, ids.codigo_ente))
+    id_de_cod = ids.groupby("codigo_ente").id_estable.agg(lambda s: sorted(set(s))[-1]).to_dict()
+    nombre_ente = ids.drop_duplicates("codigo_ente", keep="last").set_index("codigo_ente").etiqueta.to_dict()
+    den = nombres.set_index(["anio", "id_estable", "programa"]).programa_den.to_dict()
+    filas = [{"anio": r.anio, "id_ente": r.id_estable, "programa": r.programa, "importe": r.importe, "fuente": "ente",
+              "programa_den": den.get((r.anio, r.id_estable, r.programa), "")} for r in ep.itertuples()]
+    enlaces = {}                                                  # (id_ente, programa) → (tipo, nota)
+    salidas = {}                                                  # (id_ente, programa) → texto
+    for e in cfg.get("enlaces_programas", []):
+        id_de, id_a = id_de_cod.get(e["de"]), id_de_cod.get(e["a"])
+        if not (id_de and id_a):
+            raise ValueError(f"enlace de programa con ente desconocido: {e}")
+        org = ep[(ep.id_estable == id_de) & (ep.programa == e["programa"]) & (ep.anio < e["desde"])]
+        filas += [{"anio": r.anio, "id_ente": id_a, "programa": e["programa"], "importe": r.importe,
+                   "fuente": e.get("nombre_de") or nombre_ente.get(e["de"], e["de"]),
+                   "programa_den": den.get((r.anio, id_de, r.programa), "")} for r in org.itertuples()]
+        enlaces[(id_a, e["programa"])] = (e["tipo"], e["nota"])
+        salidas[(id_de, e["programa"])] = f"Pasa al {e.get('nombre_a') or nombre_ente.get(e['a'], e['a'])} en {e['desde']}"
+    for cod, tr in cfg.get("trasvases", {}).items():           # Parlamento: sección 01 de la CAC hasta 2021
+        id_a = id_de_cod.get(cod)
+        prog = capitulos[(capitulos.dimension == "programa") & (capitulos.seccion == tr["antes"]["seccion"])
+                         & capitulos.programa.isin(tr["antes"]["programas"]) & (capitulos.anio < tr["desde"])].copy()
+        prog["importe"] = prog[CAPS_1_8].fillna(0).sum(axis=1)
+        for (anio, programa), imp in prog.groupby(["anio", "programa"]).importe.sum().items():
+            filas.append({"anio": anio, "id_ente": id_a, "programa": programa, "importe": imp,
+                          "fuente": f"Sección {tr['antes']['seccion']} de la CAC", "programa_den": ""})
+        for programa in tr["antes"]["programas"]:
+            enlaces[(id_a, programa)] = ("trasvase", " ".join(tr["nota"].split()))
+    s = pd.DataFrame(filas)
+    s["id_serie"] = s.id_ente + "|" + s.programa
+    # nombre: el del propio año; si no lo hay (sección 01), el más antiguo conocido de la serie
+    s = s.sort_values(["id_serie", "anio"])
+    conocido = s[s.programa_den != ""].groupby("id_serie").programa_den
+    s["programa_den"] = s.programa_den.where(s.programa_den != "", s.id_serie.map(conocido.first()))
+    s["etiqueta"] = s.id_serie.map(conocido.last())
+    g = s.groupby("id_serie")
+    s["primer_anio"], s["ultimo_anio"], s["anios"] = g.anio.transform("min"), g.anio.transform("max"), g.anio.transform("nunique")
+    s["renombrado"] = g.programa_den.transform(lambda x: x.map(_nombre_limpio).nunique() > 1)
+    s["fondos_ue"] = s.etiqueta.str.contains(r"\b(?:MRR|REACT)", regex=True, na=False)
+    s["enlace"] = [enlaces.get((i, p), ("", ""))[0] for i, p in zip(s.id_ente, s.programa)]
+    s["nota_enlace"] = [enlaces.get((i, p), ("", ""))[1] for i, p in zip(s.id_ente, s.programa)]
+    s["salida"] = [salidas.get((i, p), "") for i, p in zip(s.id_ente, s.programa)]
+    return s.sort_values(["id_ente", "programa", "anio"]).reset_index(drop=True)[COLS_SERIE]
+
+
+def cuadre_serie(serie: pd.DataFrame, capitulos: pd.DataFrame) -> pd.DataFrame:
+    """Las filas propias del ente (fuente = ente) deben sumar, al euro, sus caps. 1-8 de viz_capitulos.csv."""
+    ep = capitulos[(capitulos.dimension == "ente") & (capitulos.vista == "programa")]
+    ref = ep.assign(importe=ep[CAPS_1_8].fillna(0).sum(axis=1)).groupby(["anio", "id_estable"]).importe.sum()
+    ref.index = ref.index.set_names(["anio", "id_ente"])
+    propio = serie[serie.fuente == "ente"].groupby(["anio", "id_ente"]).importe.sum()
+    d = pd.concat([propio.rename("serie"), ref.rename("viz_capitulos")], axis=1).fillna(0)
+    d["dif"] = d.serie - d.viz_capitulos
+    return d.assign(ok=d.dif.abs() < 0.5).reset_index()
 
 
 def notas(cfg: dict, ids: pd.DataFrame) -> pd.DataFrame:
@@ -146,6 +219,13 @@ def main() -> int:
     agregado, proys = agregar(c), proyectos(c)
     comp = cuadre(agregado, capitulos)
     malos = comp[~comp.ok]
+    nombres_prog = programas(enlazar(serie(cargar_staging("resumen"))))
+    serie_prog = serie_programas(capitulos, nombres_prog, ids_estables(), cargar_config())
+    comp_serie = cuadre_serie(serie_prog, capitulos)
+    print(f"Serie de programas (gráfico 6): {serie_prog.id_serie.nunique()} programas, {len(serie_prog)} filas; "
+          f"cuadre con viz_capitulos.csv {int(comp_serie.ok.sum())}/{len(comp_serie)}")
+    if not comp_serie.ok.all():
+        malos = pd.concat([malos, comp_serie[~comp_serie.ok]], ignore_index=True)
 
     eg = enlazar(serie(cargar_staging("estado_gastos")))
     inf = informe(c, capitulos, eg)
@@ -189,7 +269,8 @@ def main() -> int:
     rutas = [escribir(agregado, "viz_transferencias_entes.csv"),
              escribir(proys, "viz_transferencias_entes_proyectos.csv"),
              escribir(notas(cargar_config(), ids_estables()), "viz_entes_notas.csv"),
-             escribir(programas(enlazar(serie(cargar_staging("resumen")))), "viz_entes_programas.csv")]
+             escribir(nombres_prog, "viz_entes_programas.csv"),
+             escribir(serie_prog, "viz_entes_programas_serie.csv")]
     for r in rutas:
         print(f"escrito {r.relative_to(VIZ_DATA.parent.parent)} ({r.stat().st_size / 1024:,.0f} KB)")
     log_evento("exportar_tomo2", estado="ok", filas=len(agregado))

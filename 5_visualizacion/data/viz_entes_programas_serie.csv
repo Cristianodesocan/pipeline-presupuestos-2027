@@ -1,0 +1,569 @@
+anio,id_ente,id_serie,programa,programa_den,etiqueta,importe,fuente,enlace,nota_enlace,salida,primer_anio,ultimo_anio,anios,renombrado,fondos_ue
+2019,EACEC_2015,EACEC_2015|321B,321B,Form. Permanente del Profesorado e Innov. Educat.,Form. Permanente del Profesorado e Innov. Educat.,1200000.0,ente,,,,2019,2019,1,False,False
+2022,EACEC_2015,EACEC_2015|321C,321C,Calidad y Evaluac del Sistema Educativo Canario,Calidad y Evaluac del Sistema Educativo Canario,1293908.0,ente,,,,2022,2027,6,False,False
+2023,EACEC_2015,EACEC_2015|321C,321C,Calidad y Evaluac del Sistema Educativo Canario,Calidad y Evaluac del Sistema Educativo Canario,1304255.0,ente,,,,2022,2027,6,False,False
+2024,EACEC_2015,EACEC_2015|321C,321C,Calidad y Evaluac del Sistema Educativo Canario,Calidad y Evaluac del Sistema Educativo Canario,1339033.0,ente,,,,2022,2027,6,False,False
+2025,EACEC_2015,EACEC_2015|321C,321C,Calidad y Evaluac del Sistema Educativo Canario,Calidad y Evaluac del Sistema Educativo Canario,1339555.0,ente,,,,2022,2027,6,False,False
+2026,EACEC_2015,EACEC_2015|321C,321C,Calidad y Evaluac del Sistema Educativo Canario,Calidad y Evaluac del Sistema Educativo Canario,1361266.0,ente,,,,2022,2027,6,False,False
+2027,EACEC_2015,EACEC_2015|321C,321C,Calidad y Evaluac del Sistema Educativo Canario,Calidad y Evaluac del Sistema Educativo Canario,1353900.0,ente,,,,2022,2027,6,False,False
+2015,EACEC_2015,EACEC_2015|323A,323A,Apoyo a los Estudios Universitarios,Apoyo a los Estudios Universitarios,514720.0,ente,,,,2015,2021,7,False,False
+2016,EACEC_2015,EACEC_2015|323A,323A,Apoyo a los Estudios Universitarios,Apoyo a los Estudios Universitarios,578333.0,ente,,,,2015,2021,7,False,False
+2017,EACEC_2015,EACEC_2015|323A,323A,Apoyo a los Estudios Universitarios,Apoyo a los Estudios Universitarios,1096442.0,ente,,,,2015,2021,7,False,False
+2018,EACEC_2015,EACEC_2015|323A,323A,Apoyo a los Estudios Universitarios,Apoyo a los Estudios Universitarios,1103775.0,ente,,,,2015,2021,7,False,False
+2019,EACEC_2015,EACEC_2015|323A,323A,Apoyo a los Estudios Universitarios,Apoyo a los Estudios Universitarios,1144213.0,ente,,,,2015,2021,7,False,False
+2020,EACEC_2015,EACEC_2015|323A,323A,Apoyo a los Estudios Universitarios,Apoyo a los Estudios Universitarios,1208980.0,ente,,,,2015,2021,7,False,False
+2021,EACEC_2015,EACEC_2015|323A,323A,Apoyo a los Estudios Universitarios,Apoyo a los Estudios Universitarios,1283617.0,ente,,,,2015,2021,7,False,False
+2015,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,69364.0,ente,,,,2015,2027,13,False,False
+2016,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,69975.0,ente,,,,2015,2027,13,False,False
+2017,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,64270.0,ente,,,,2015,2027,13,False,False
+2018,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,66715.0,ente,,,,2015,2027,13,False,False
+2019,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,67951.0,ente,,,,2015,2027,13,False,False
+2020,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,82195.0,ente,,,,2015,2027,13,False,False
+2021,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,77822.0,ente,,,,2015,2027,13,False,False
+2022,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,77822.0,ente,,,,2015,2027,13,False,False
+2023,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,82505.0,ente,,,,2015,2027,13,False,False
+2024,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,89824.0,ente,,,,2015,2027,13,False,False
+2025,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,92989.0,ente,,,,2015,2027,13,False,False
+2026,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,92678.0,ente,,,,2015,2027,13,False,False
+2027,EACEC_2015,EACEC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,101098.0,ente,,,,2015,2027,13,False,False
+2015,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,5207484.0,ente,,,,2015,2027,13,False,False
+2016,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,5435291.0,ente,,,,2015,2027,13,False,False
+2017,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,5435308.0,ente,,,,2015,2027,13,False,False
+2018,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,10248720.0,ente,,,,2015,2027,13,False,False
+2019,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,5882270.0,ente,,,,2015,2027,13,False,False
+2020,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,5987616.0,ente,,,,2015,2027,13,False,False
+2021,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,7619467.0,ente,,,,2015,2027,13,False,False
+2022,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,9665792.0,ente,,,,2015,2027,13,False,False
+2023,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,10618124.0,ente,,,,2015,2027,13,False,False
+2024,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,11097182.0,ente,,,,2015,2027,13,False,False
+2025,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,11188785.0,ente,,,,2015,2027,13,False,False
+2026,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,11605026.0,ente,,,,2015,2027,13,False,False
+2027,EAPMU_2015,EAPMU_2015|456A,456A,Disciplina Urbanística y Medioambiental,Disciplina Urbanística y Medioambiental,10145676.0,ente,,,,2015,2027,13,False,False
+2015,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,828092.0,ente,,,,2015,2027,13,False,False
+2016,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,699931.0,ente,,,,2015,2027,13,False,False
+2017,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,699931.0,ente,,,,2015,2027,13,False,False
+2018,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,699931.0,ente,,,,2015,2027,13,False,False
+2019,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,700231.0,ente,,,,2015,2027,13,False,False
+2020,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,699931.0,ente,,,,2015,2027,13,False,False
+2021,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,664931.0,ente,,,,2015,2027,13,False,False
+2022,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,664931.0,ente,,,,2015,2027,13,False,False
+2023,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,842729.0,ente,,,,2015,2027,13,False,False
+2024,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,842729.0,ente,,,,2015,2027,13,False,False
+2025,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,915229.0,ente,,,,2015,2027,13,False,False
+2026,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,646430.0,ente,,,,2015,2027,13,False,False
+2027,EAPMU_2015,EAPMU_2015|456K,456K,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,1058910.0,ente,,,,2015,2027,13,False,False
+2015,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,464834.0,ente,,,,2015,2027,13,False,False
+2016,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,413358.0,ente,,,,2015,2027,13,False,False
+2017,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,485681.0,ente,,,,2015,2027,13,False,False
+2018,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,495529.0,ente,,,,2015,2027,13,False,False
+2019,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,318443.0,ente,,,,2015,2027,13,False,False
+2020,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,319804.0,ente,,,,2015,2027,13,False,False
+2021,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,283950.0,ente,,,,2015,2027,13,False,False
+2022,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,353772.0,ente,,,,2015,2027,13,False,False
+2023,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,309416.0,ente,,,,2015,2027,13,False,False
+2024,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,395863.0,ente,,,,2015,2027,13,False,False
+2025,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,424322.0,ente,,,,2015,2027,13,False,False
+2026,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,422950.0,ente,,,,2015,2027,13,False,False
+2027,EATC_2015,EATC_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,391557.0,ente,,,,2015,2027,13,False,False
+2017,EATC_2015,EATC_2015|923C,923C,Gestión del Tesoro y Política Financiera,Gestión del Tesoro y Política Financiera,30772.0,ente,,,,2017,2017,1,False,False
+2015,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,40192819.0,ente,,,,2015,2027,13,False,False
+2016,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,35034151.0,ente,,,,2015,2027,13,False,False
+2017,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,39498893.0,ente,,,,2015,2027,13,False,False
+2018,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,43829085.0,ente,,,,2015,2027,13,False,False
+2019,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,46819432.0,ente,,,,2015,2027,13,False,False
+2020,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,50853842.0,ente,,,,2015,2027,13,False,False
+2021,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,54691401.0,ente,,,,2015,2027,13,False,False
+2022,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,60141219.0,ente,,,,2015,2027,13,False,False
+2023,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,64091724.0,ente,,,,2015,2027,13,False,False
+2024,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,62891038.0,ente,,,,2015,2027,13,False,False
+2025,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,62220628.0,ente,,,,2015,2027,13,False,False
+2026,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,63804759.0,ente,,,,2015,2027,13,False,False
+2027,EATC_2015,EATC_2015|932A,932A,Gestion Tributaria,Gestion Tributaria,63852049.0,ente,,,,2015,2027,13,False,False
+2015,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,557721.0,ente,,,,2015,2027,13,False,False
+2016,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,539182.0,ente,,,,2015,2027,13,False,False
+2017,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,539587.0,ente,,,,2015,2027,13,False,False
+2018,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,761506.0,ente,,,,2015,2027,13,False,False
+2019,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,791037.0,ente,,,,2015,2027,13,False,False
+2020,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,796901.0,ente,,,,2015,2027,13,False,False
+2021,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,863569.0,ente,,,,2015,2027,13,False,False
+2022,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,877033.0,ente,,,,2015,2027,13,False,False
+2023,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,1028959.0,ente,,,,2015,2027,13,False,False
+2024,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,1937293.0,ente,,,,2015,2027,13,False,False
+2025,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,1937302.0,ente,,,,2015,2027,13,False,False
+2026,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,2445958.0,ente,,,,2015,2027,13,False,False
+2027,ECES_2015,ECES_2015|911J,911J,Consejo Económico y Social,Consejo Económico y Social,2454620.0,ente,,,,2015,2027,13,False,False
+2017,EICAP_2015,EICAP_2015|912G,912G,Relaciones con el Parlamento,Relaciones con el Parlamento,382.0,ente,,,,2017,2017,1,False,False
+2015,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,2367859.0,ente,,,,2015,2027,13,False,False
+2016,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,2379781.0,ente,,,,2015,2027,13,False,False
+2017,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,2409112.0,ente,,,,2015,2027,13,False,False
+2018,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,2645398.0,ente,,,,2015,2027,13,False,False
+2019,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,2671223.0,ente,,,,2015,2027,13,False,False
+2020,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,2740955.0,ente,,,,2015,2027,13,False,False
+2021,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,2794829.0,ente,,,,2015,2027,13,False,False
+2022,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,2810468.0,ente,,,,2015,2027,13,False,False
+2023,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,3139816.0,ente,,,,2015,2027,13,False,False
+2024,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,3251425.0,ente,,,,2015,2027,13,False,False
+2025,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,3272069.0,ente,,,,2015,2027,13,False,False
+2026,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,3303070.0,ente,,,,2015,2027,13,False,False
+2027,EICAP_2015,EICAP_2015|921G,921G,Formación y Perfeccionamiento Personal de AA.PP.,Formación y Perfeccionamiento Personal de AA.PP.,3303584.0,ente,,,,2015,2027,13,False,False
+2015,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,3365804.0,ente,,,,2015,2027,13,False,False
+2016,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,3452529.0,ente,,,,2015,2027,13,False,False
+2017,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,4284073.0,ente,,,,2015,2027,13,False,False
+2018,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,4570738.0,ente,,,,2015,2027,13,False,False
+2019,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,4581197.0,ente,,,,2015,2027,13,False,False
+2020,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,5017185.0,ente,,,,2015,2027,13,False,False
+2021,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,6670387.0,ente,,,,2015,2027,13,False,False
+2022,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,7081286.0,ente,,,,2015,2027,13,False,False
+2023,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,7435113.0,ente,,,,2015,2027,13,False,False
+2024,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,7667612.0,ente,,,,2015,2027,13,False,False
+2025,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,7664964.0,ente,,,,2015,2027,13,False,False
+2026,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,7813858.0,ente,,,,2015,2027,13,False,False
+2027,EICCA_2015,EICCA_2015|413A,413A,Calidad Agroalimentaria,Calidad Agroalimentaria,7837354.0,ente,,,,2015,2027,13,False,False
+2015,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2692025.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2016,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2288970.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2017,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2642848.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2018,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2814602.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2019,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2862697.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2020,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2871096.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2021,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3068270.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2022,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3086795.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2023,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3316805.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2024,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3287904.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2025,EICHH_2015,EICHH_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3296515.0,ente,,,Pasa al Servicio Canario de la Salud (SCS) en 2026,2015,2025,11,False,False
+2015,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,7091066.0,ente,,,,2015,2027,13,False,False
+2016,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,6292845.0,ente,,,,2015,2027,13,False,False
+2017,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,6417248.0,ente,,,,2015,2027,13,False,False
+2018,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,6962585.0,ente,,,,2015,2027,13,False,False
+2019,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,7283454.0,ente,,,,2015,2027,13,False,False
+2020,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,8337911.0,ente,,,,2015,2027,13,False,False
+2021,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,10055247.0,ente,,,,2015,2027,13,False,False
+2022,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,10778735.0,ente,,,,2015,2027,13,False,False
+2023,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,11381171.0,ente,,,,2015,2027,13,False,False
+2024,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,10862503.0,ente,,,,2015,2027,13,False,False
+2025,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,10862534.0,ente,,,,2015,2027,13,False,False
+2026,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,10880655.0,ente,,,,2015,2027,13,False,False
+2027,EICIA_2015,EICIA_2015|467A,467A,Investigación y Desarrollo Tecnológico Agrario,Investigación y Desarrollo Tecnológico Agrario,10922256.0,ente,,,,2015,2027,13,False,False
+2015,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,7497267.0,Instituto Canario de la Mujer (ICM),cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2016,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,7757096.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2017,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,8257105.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2018,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,9312753.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2019,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,9991994.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2020,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,11001090.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2021,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,12044316.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2022,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,12934338.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2023,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,14449013.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2024,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,13685129.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2025,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,13718447.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2026,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,14750321.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2027,EICI_2016,EICI_2016|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,14750237.0,ente,cambio_ente,"El Instituto Canario de la Mujer pasa a ser el Instituto Canario de Igualdad en 2016; en 2015, importe del ICM.",,2015,2027,13,False,False
+2015,EICM_2015,EICM_2015|232B,232B,Promoción Igualdad de Oportunidades para Mujeres,Promoción Igualdad de Oportunidades para Mujeres,7497267.0,ente,,,Pasa al Instituto Canario de Igualdad (ICI) en 2016,2015,2015,1,False,False
+2015,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",10936635.0,ente,,,,2015,2027,13,False,False
+2016,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",9595888.0,ente,,,,2015,2027,13,False,False
+2017,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",8845065.0,ente,,,,2015,2027,13,False,False
+2018,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",9591120.0,ente,,,,2015,2027,13,False,False
+2019,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",12194936.0,ente,,,,2015,2027,13,False,False
+2020,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",14456149.0,ente,,,,2015,2027,13,False,False
+2021,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",13007877.0,ente,,,,2015,2027,13,False,False
+2022,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",14784974.0,ente,,,,2015,2027,13,False,False
+2023,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",19603095.0,ente,,,,2015,2027,13,False,False
+2024,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",22009346.0,ente,,,,2015,2027,13,False,False
+2025,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",19297108.0,ente,,,,2015,2027,13,False,False
+2026,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",18366286.0,ente,,,,2015,2027,13,False,False
+2027,EICV_2015,EICV_2015|261A,261A,"Dirección, Promoción y Gestión en mat. de Vivienda","Dirección, Promoción y Gestión en mat. de Vivienda",22788526.0,ente,,,,2015,2027,13,False,False
+2015,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,1300006.0,ente,,,,2015,2027,13,False,False
+2016,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,2311959.0,ente,,,,2015,2027,13,False,False
+2017,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,5134503.0,ente,,,,2015,2027,13,False,False
+2018,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,9631084.0,ente,,,,2015,2027,13,False,False
+2019,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,11085825.0,ente,,,,2015,2027,13,False,False
+2020,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,14047781.0,ente,,,,2015,2027,13,False,False
+2021,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,25100006.0,ente,,,,2015,2027,13,False,False
+2022,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,33912994.0,ente,,,,2015,2027,13,False,False
+2023,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,36021969.0,ente,,,,2015,2027,13,False,False
+2024,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,62010838.0,ente,,,,2015,2027,13,False,False
+2025,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,93417591.0,ente,,,,2015,2027,13,False,False
+2026,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,138296598.0,ente,,,,2015,2027,13,False,False
+2027,EICV_2015,EICV_2015|261B,261B,Promoción y Rehabilit. Parque Públ. de Viviendas,Promoción y Rehabilit. Parque Públ. de Viviendas,144387172.0,ente,,,,2015,2027,13,False,False
+2015,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,18060000.0,ente,,,,2015,2027,13,False,False
+2016,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,17116800.0,ente,,,,2015,2027,13,False,False
+2017,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,18416400.0,ente,,,,2015,2027,13,False,False
+2018,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,15840000.0,ente,,,,2015,2027,13,False,False
+2019,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,18416400.0,ente,,,,2015,2027,13,False,False
+2020,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,18416400.0,ente,,,,2015,2027,13,False,False
+2021,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,15940000.0,ente,,,,2015,2027,13,False,False
+2022,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,15000000.0,ente,,,,2015,2027,13,False,False
+2023,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,15000000.0,ente,,,,2015,2027,13,False,False
+2024,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,15000000.0,ente,,,,2015,2027,13,False,False
+2025,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,15000000.0,ente,,,,2015,2027,13,False,False
+2026,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,15000000.0,ente,,,,2015,2027,13,False,False
+2027,EICV_2015,EICV_2015|261C,261C,Gestión de Viviendas de Promoción Pública,Gestión de Viviendas de Promoción Pública,15000000.0,ente,,,,2015,2027,13,False,False
+2015,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,28089862.0,ente,,,,2015,2027,13,False,False
+2016,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,35085857.0,ente,,,,2015,2027,13,False,False
+2017,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,31820244.0,ente,,,,2015,2027,13,False,False
+2018,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,41570244.0,ente,,,,2015,2027,13,False,False
+2019,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,37627310.0,ente,,,,2015,2027,13,False,False
+2020,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,47879600.0,ente,,,,2015,2027,13,False,False
+2021,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,67360496.0,ente,,,,2015,2027,13,False,False
+2022,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,67601891.0,ente,,,,2015,2027,13,False,False
+2023,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,80485748.0,ente,,,,2015,2027,13,False,False
+2024,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,55523437.0,ente,,,,2015,2027,13,False,False
+2025,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,44062300.0,ente,,,,2015,2027,13,False,False
+2026,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,25706112.0,ente,,,,2015,2027,13,False,False
+2027,EICV_2015,EICV_2015|261D,261D,Fomento de Viviendas Protegidas,Fomento de Viviendas Protegidas,66771105.0,ente,,,,2015,2027,13,False,False
+2015,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,73591.0,ente,,,,2015,2027,13,False,False
+2016,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,72976.0,ente,,,,2015,2027,13,False,False
+2017,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,70084.0,ente,,,,2015,2027,13,False,False
+2018,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,77003.0,ente,,,,2015,2027,13,False,False
+2019,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,87410.0,ente,,,,2015,2027,13,False,False
+2020,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,81502.0,ente,,,,2015,2027,13,False,False
+2021,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,80944.0,ente,,,,2015,2027,13,False,False
+2022,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,81114.0,ente,,,,2015,2027,13,False,False
+2023,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,81846.0,ente,,,,2015,2027,13,False,False
+2024,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,79572.0,ente,,,,2015,2027,13,False,False
+2025,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,86686.0,ente,,,,2015,2027,13,False,False
+2026,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,88238.0,ente,,,,2015,2027,13,False,False
+2027,EICV_2015,EICV_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,106135.0,ente,,,,2015,2027,13,False,False
+2015,EISTA_2015,EISTA_2015|462A,462A,Estadística y Documentación,"Estadística, analítica de datos e intelig. de gob.",2568366.0,ente,,,,2015,2027,13,True,False
+2016,EISTA_2015,EISTA_2015|462A,462A,Estadística y Documentación,"Estadística, analítica de datos e intelig. de gob.",2212282.0,ente,,,,2015,2027,13,True,False
+2017,EISTA_2015,EISTA_2015|462A,462A,Estadística y Documentación,"Estadística, analítica de datos e intelig. de gob.",2224550.0,ente,,,,2015,2027,13,True,False
+2018,EISTA_2015,EISTA_2015|462A,462A,Estadística y Documentación,"Estadística, analítica de datos e intelig. de gob.",2415691.0,ente,,,,2015,2027,13,True,False
+2019,EISTA_2015,EISTA_2015|462A,462A,Estadística y Documentación,"Estadística, analítica de datos e intelig. de gob.",2607949.0,ente,,,,2015,2027,13,True,False
+2020,EISTA_2015,EISTA_2015|462A,462A,Estadística y Documentación,"Estadística, analítica de datos e intelig. de gob.",3296657.0,ente,,,,2015,2027,13,True,False
+2021,EISTA_2015,EISTA_2015|462A,462A,Estadística y Documentación,"Estadística, analítica de datos e intelig. de gob.",3950596.0,ente,,,,2015,2027,13,True,False
+2022,EISTA_2015,EISTA_2015|462A,462A,"Estadística, analítica de datos e intelig. de gob","Estadística, analítica de datos e intelig. de gob.",5034375.0,ente,,,,2015,2027,13,True,False
+2023,EISTA_2015,EISTA_2015|462A,462A,"Estadística, analítica de datos e intelig. de gob","Estadística, analítica de datos e intelig. de gob.",6248638.0,ente,,,,2015,2027,13,True,False
+2024,EISTA_2015,EISTA_2015|462A,462A,"Estadística, analítica de datos e intelig. de gob","Estadística, analítica de datos e intelig. de gob.",6083687.0,ente,,,,2015,2027,13,True,False
+2025,EISTA_2015,EISTA_2015|462A,462A,"Estadística, analítica de datos e intelig. de gob","Estadística, analítica de datos e intelig. de gob.",5893784.0,ente,,,,2015,2027,13,True,False
+2026,EISTA_2015,EISTA_2015|462A,462A,"Estadística, analítica de datos e intelig. de gob","Estadística, analítica de datos e intelig. de gob.",6402982.0,ente,,,,2015,2027,13,True,False
+2027,EISTA_2015,EISTA_2015|462A,462A,"Estadística, analítica de datos e intelig. de gob.","Estadística, analítica de datos e intelig. de gob.",6966667.0,ente,,,,2015,2027,13,True,False
+2015,EISTA_2015,EISTA_2015|462B,462B,Estudios Socioeconómicos,Estudios Socioeconómicos,1.0,ente,,,,2015,2022,8,False,False
+2016,EISTA_2015,EISTA_2015|462B,462B,Estudios Socioeconómicos,Estudios Socioeconómicos,825.0,ente,,,,2015,2022,8,False,False
+2017,EISTA_2015,EISTA_2015|462B,462B,Estudios Socioeconómicos,Estudios Socioeconómicos,753.0,ente,,,,2015,2022,8,False,False
+2018,EISTA_2015,EISTA_2015|462B,462B,Estudios Socioeconómicos,Estudios Socioeconómicos,3283.0,ente,,,,2015,2022,8,False,False
+2019,EISTA_2015,EISTA_2015|462B,462B,Estudios Socioeconómicos,Estudios Socioeconómicos,3183.0,ente,,,,2015,2022,8,False,False
+2020,EISTA_2015,EISTA_2015|462B,462B,Estudios Socioeconómicos,Estudios Socioeconómicos,3807.0,ente,,,,2015,2022,8,False,False
+2021,EISTA_2015,EISTA_2015|462B,462B,Estudios Socioeconómicos,Estudios Socioeconómicos,3672.0,ente,,,,2015,2022,8,False,False
+2022,EISTA_2015,EISTA_2015|462B,462B,Estudios Socioeconómicos,Estudios Socioeconómicos,3853.0,ente,,,,2015,2022,8,False,False
+2015,EISTA_2015,EISTA_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,72133.0,ente,,,,2015,2027,9,False,False
+2016,EISTA_2015,EISTA_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,59070.0,ente,,,,2015,2027,9,False,False
+2017,EISTA_2015,EISTA_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,59070.0,ente,,,,2015,2027,9,False,False
+2018,EISTA_2015,EISTA_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,59661.0,ente,,,,2015,2027,9,False,False
+2019,EISTA_2015,EISTA_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,60706.0,ente,,,,2015,2027,9,False,False
+2020,EISTA_2015,EISTA_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,62223.0,ente,,,,2015,2027,9,False,False
+2025,EISTA_2015,EISTA_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,69351.0,ente,,,,2015,2027,9,False,False
+2026,EISTA_2015,EISTA_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,73059.0,ente,,,,2015,2027,9,False,False
+2027,EISTA_2015,EISTA_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,80292.0,ente,,,,2015,2027,9,False,False
+2015,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,15376954.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2016,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,15947700.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2017,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,15947700.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2018,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,16222930.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2019,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,20230814.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2020,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,19777966.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2021,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,22539357.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2022,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,22539359.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2023,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,22406524.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2024,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,23506524.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2025,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,24118320.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2026,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,24458702.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2027,EPC01_2022,EPC01_2022|911A,911A,Actuación Legislativa y de Control,Actuación Legislativa y de Control,28329950.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2015,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,2528948.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2016,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,2549142.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2017,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,2549142.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2018,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,2584146.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2019,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,2879667.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2020,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,3221920.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2021,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,3227343.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2022,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,3692454.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2023,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,4153134.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2024,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,3938210.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2025,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,4028139.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2026,EPC01_2022,EPC01_2022|911B,911B,Diputado del Común,Diputación del Común,4165488.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2027,EPC01_2022,EPC01_2022|911B,911B,Diputación del Común,Diputación del Común,4966186.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,True,False
+2015,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,43849.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2016,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,2000.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2017,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,2000.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2018,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,2000.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2019,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,19000.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2020,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,2000.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2021,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,2000.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2022,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,2000.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2023,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,28500.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2024,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,6000.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2025,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,6000.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2026,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,6000.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2027,EPC01_2022,EPC01_2022|911E,911E,Junta Electoral de Canarias,Junta Electoral de Canarias,38000.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2015,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,2424742.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2016,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,2586686.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2017,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,2586686.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2018,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,2707716.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2019,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,2824060.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2020,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,2929748.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2021,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,3022047.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2022,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,3113157.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2023,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,3193512.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2024,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,3404095.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2025,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,3470206.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2026,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,3809608.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2027,EPC01_2022,EPC01_2022|911F,911F,Acción Consultiva,Acción Consultiva,5039040.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2015,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,4414446.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2016,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,4484858.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2017,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,4484858.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2018,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,4615077.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2019,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,4803880.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2020,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,5295281.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2021,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,5331596.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2022,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,5478888.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2023,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,5959626.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2024,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,6478277.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2025,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,7117016.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2026,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,7332205.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2027,EPC01_2022,EPC01_2022|911O,911O,Control externo del Sector Público,Control externo del Sector Público,8642265.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2015,2027,13,False,False
+2016,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,477702.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2017,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,477702.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2018,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,550468.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2019,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,707352.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2020,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,809379.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2021,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,879980.0,Sección 01 de la CAC,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2022,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,955861.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2023,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,1038677.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2024,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,1113275.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2025,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,1179275.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2026,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,1331375.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2027,EPC01_2022,EPC01_2022|911P,911P,Comisionado de la Transparencia,Comisionado de la Transparencia,1493375.0,ente,trasvase,"Trasvase: hasta 2021 el Parlamento se presupuestaba como sección 01 de la CAC; desde 2022 es un ente con presupuesto propio (Tomo 2), financiado por la transferencia de la sección 08 (programa 912L). No es gasto nuevo ni se suma al de la CAC.",,2016,2027,12,False,False
+2016,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,50000.0,ente,,,,2016,2027,12,False,False
+2017,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,100000.0,ente,,,,2016,2027,12,False,False
+2018,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,150000.0,ente,,,,2016,2027,12,False,False
+2019,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,150000.0,ente,,,,2016,2027,12,False,False
+2020,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,175000.0,ente,,,,2016,2027,12,False,False
+2021,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,175000.0,ente,,,,2016,2027,12,False,False
+2022,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,175000.0,ente,,,,2016,2027,12,False,False
+2023,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,175000.0,ente,,,,2016,2027,12,False,False
+2024,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,175000.0,ente,,,,2016,2027,12,False,False
+2025,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,175000.0,ente,,,,2016,2027,12,False,False
+2026,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,175000.0,ente,,,,2016,2027,12,False,False
+2027,ERINC_2016,ERINC_2016|261E,261E,Ordenación del territorio,Ordenación del territorio,175000.0,ente,,,,2016,2027,12,False,False
+2015,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,38184530.0,ente,,,,2015,2027,13,False,False
+2016,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,34734344.0,ente,,,,2015,2027,13,False,False
+2017,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,40300003.0,ente,,,,2015,2027,13,False,False
+2018,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,45378929.0,ente,,,,2015,2027,13,False,False
+2019,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,50391505.0,ente,,,,2015,2027,13,False,False
+2020,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,50430706.0,ente,,,,2015,2027,13,False,False
+2021,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,54925391.0,ente,,,,2015,2027,13,False,False
+2022,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,58607440.0,ente,,,,2015,2027,13,False,False
+2023,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,60864493.0,ente,,,,2015,2027,13,False,False
+2024,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,60891427.0,ente,,,,2015,2027,13,False,False
+2025,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,60900422.0,ente,,,,2015,2027,13,False,False
+2026,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,60906807.0,ente,,,,2015,2027,13,False,False
+2027,ERTPC_2015,ERTPC_2015|921J,921J,Medios de Comunic. Social y Relaciones Informativ.,Medios de Comunic. Social y Relaciones Informativ.,60908852.0,ente,,,,2015,2027,13,False,False
+2015,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,29795436.0,ente,,,,2015,2027,13,False,False
+2016,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,26061945.0,ente,,,,2015,2027,13,False,False
+2017,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,25159644.0,ente,,,,2015,2027,13,False,False
+2018,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,26266548.0,ente,,,,2015,2027,13,False,False
+2019,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,26746846.0,ente,,,,2015,2027,13,False,False
+2020,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,27895813.0,ente,,,,2015,2027,13,False,False
+2021,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,27247743.0,ente,,,,2015,2027,13,False,False
+2022,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,28317039.0,ente,,,,2015,2027,13,False,False
+2023,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,29331496.0,ente,,,,2015,2027,13,False,False
+2024,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,31840777.0,ente,,,,2015,2027,13,False,False
+2025,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,32182454.0,ente,,,,2015,2027,13,False,False
+2026,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,54183195.0,ente,,,,2015,2027,13,False,False
+2027,ESCE_2015,ESCE_2015|241E,241E,Dirección y Gestión Administrativa del SCE,Dirección y Gestión Administrativa del SCE,53773736.0,ente,,,,2015,2027,13,False,False
+2015,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,90936240.0,ente,,,,2015,2027,13,False,False
+2016,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,116160490.0,ente,,,,2015,2027,13,False,False
+2017,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,145244293.0,ente,,,,2015,2027,13,False,False
+2018,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,163286917.0,ente,,,,2015,2027,13,False,False
+2019,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,158801978.0,ente,,,,2015,2027,13,False,False
+2020,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,188730230.0,ente,,,,2015,2027,13,False,False
+2021,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,174603235.0,ente,,,,2015,2027,13,False,False
+2022,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,239485776.0,ente,,,,2015,2027,13,False,False
+2023,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,236618725.0,ente,,,,2015,2027,13,False,False
+2024,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,234074908.0,ente,,,,2015,2027,13,False,False
+2025,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,233777197.0,ente,,,,2015,2027,13,False,False
+2026,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,234614624.0,ente,,,,2015,2027,13,False,False
+2027,ESCE_2015,ESCE_2015|241H,241H,Inserción y Reinserción Ocupac. de Desempleados,Inserción y Reinserción Ocupac. de Desempleados,226829259.0,ente,,,,2015,2027,13,False,False
+2015,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,6816632.0,ente,,,,2015,2027,13,False,False
+2016,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,7174523.0,ente,,,,2015,2027,13,False,False
+2017,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,7373750.0,ente,,,,2015,2027,13,False,False
+2018,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,7767721.0,ente,,,,2015,2027,13,False,False
+2019,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,9359755.0,ente,,,,2015,2027,13,False,False
+2020,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,10101742.0,ente,,,,2015,2027,13,False,False
+2021,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,12238812.0,ente,,,,2015,2027,13,False,False
+2022,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,14407360.0,ente,,,,2015,2027,13,False,False
+2023,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,14407360.0,ente,,,,2015,2027,13,False,False
+2024,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,15647891.0,ente,,,,2015,2027,13,False,False
+2025,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,15647891.0,ente,,,,2015,2027,13,False,False
+2026,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,15684634.0,ente,,,,2015,2027,13,False,False
+2027,ESCE_2015,ESCE_2015|241J,241J,Refuerzo de Estabilidad en Empleo y Adaptabilidad,Refuerzo de Estabilidad en Empleo y Adaptabilidad,15729635.0,ente,,,,2015,2027,13,False,False
+2015,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,28294917.0,ente,,,,2015,2027,13,False,False
+2016,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,5872557.0,ente,,,,2015,2027,13,False,False
+2017,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,8313848.0,ente,,,,2015,2027,13,False,False
+2018,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,8588553.0,ente,,,,2015,2027,13,False,False
+2019,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,7376919.0,ente,,,,2015,2027,13,False,False
+2020,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,13454291.0,ente,,,,2015,2027,13,False,False
+2021,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,27625663.0,ente,,,,2015,2027,13,False,False
+2022,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,24220170.0,ente,,,,2015,2027,13,False,False
+2023,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,25747534.0,ente,,,,2015,2027,13,False,False
+2024,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,22836001.0,ente,,,,2015,2027,13,False,False
+2025,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,21947312.0,ente,,,,2015,2027,13,False,False
+2026,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,21637330.0,ente,,,,2015,2027,13,False,False
+2027,ESCE_2015,ESCE_2015|241K,241K,Refuerzo de la Capacidad Empresarial,Refuerzo de la Capacidad Empresarial,22837330.0,ente,,,,2015,2027,13,False,False
+2015,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,10199957.0,ente,,,,2015,2027,13,False,False
+2016,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,16904398.0,ente,,,,2015,2027,13,False,False
+2017,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,16008472.0,ente,,,,2015,2027,13,False,False
+2018,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,15029472.0,ente,,,,2015,2027,13,False,False
+2019,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,19036235.0,ente,,,,2015,2027,13,False,False
+2020,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,19566042.0,ente,,,,2015,2027,13,False,False
+2021,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,21068818.0,ente,,,,2015,2027,13,False,False
+2022,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,10357998.0,ente,,,,2015,2027,13,False,False
+2023,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,25881022.0,ente,,,,2015,2027,13,False,False
+2024,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,20357998.0,ente,,,,2015,2027,13,False,False
+2025,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,23357998.0,ente,,,,2015,2027,13,False,False
+2026,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,20357998.0,ente,,,,2015,2027,13,False,False
+2027,ESCE_2015,ESCE_2015|241L,241L,Integración Lab. Pers. con Especiales Dificultades,Integración Lab. Pers. con Especiales Dificultades,27356295.0,ente,,,,2015,2027,13,False,False
+2015,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,15020652.0,ente,,,,2015,2027,13,False,False
+2016,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,12670021.0,ente,,,,2015,2027,13,False,False
+2017,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,13332332.0,ente,,,,2015,2027,13,False,False
+2018,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,13109274.0,ente,,,,2015,2027,13,False,False
+2019,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,13415984.0,ente,,,,2015,2027,13,False,False
+2020,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,13705054.0,ente,,,,2015,2027,13,False,False
+2021,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,13837006.0,ente,,,,2015,2027,13,False,False
+2022,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,16029405.0,ente,,,,2015,2027,13,False,False
+2023,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,16197888.0,ente,,,,2015,2027,13,False,False
+2024,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,14247207.0,ente,,,,2015,2027,13,False,False
+2025,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,15137983.0,ente,,,,2015,2027,13,False,False
+2026,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,4938660.0,ente,,,,2015,2027,13,False,False
+2027,ESCE_2015,ESCE_2015|241M,241M,Modernización del Servicio Canario de Empleo,Modernización del Servicio Canario de Empleo,4975327.0,ente,,,,2015,2027,13,False,False
+2015,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,11477155.0,ente,,,,2015,2027,13,False,False
+2016,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,11367230.0,ente,,,,2015,2027,13,False,False
+2017,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,11136938.0,ente,,,,2015,2027,13,False,False
+2018,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,11872610.0,ente,,,,2015,2027,13,False,False
+2019,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,12858087.0,ente,,,,2015,2027,13,False,False
+2020,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,12167630.0,ente,,,,2015,2027,13,False,False
+2021,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,13147832.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,13109578.0,ente,,,,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,13958569.0,ente,,,,2015,2027,13,False,False
+2024,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,14423885.0,ente,,,,2015,2027,13,False,False
+2025,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,15247200.0,ente,,,,2015,2027,13,False,False
+2026,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,15563542.0,ente,,,,2015,2027,13,False,False
+2027,ESCS_2015,ESCS_2015|231A,231A,Atención a las Drogodependencias,Atención a las Drogodependencias,15672512.0,ente,,,,2015,2027,13,False,False
+2015,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,46810439.0,ente,,,,2015,2027,13,False,False
+2016,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,40923438.0,ente,,,,2015,2027,13,False,False
+2017,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,42479477.0,ente,,,,2015,2027,13,False,False
+2018,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,47915427.0,ente,,,,2015,2027,13,False,False
+2019,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,43339700.0,ente,,,,2015,2027,13,False,False
+2020,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,49232285.0,ente,,,,2015,2027,13,False,False
+2021,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,47275449.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,40729190.0,ente,,,,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,47303784.0,ente,,,,2015,2027,13,False,False
+2024,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,52647777.0,ente,,,,2015,2027,13,False,False
+2025,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,62390356.0,ente,,,,2015,2027,13,False,False
+2026,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,65458917.0,ente,,,,2015,2027,13,False,False
+2027,ESCS_2015,ESCS_2015|311A,311A,Dirección Administrativa y Servicios Generales,Dirección Administrativa y Servicios Generales,62991028.0,ente,,,,2015,2027,13,False,False
+2015,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,43837345.0,ente,,,,2015,2027,13,False,False
+2016,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,44215379.0,ente,,,,2015,2027,13,False,False
+2017,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,44215604.0,ente,,,,2015,2027,13,False,False
+2018,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,44751776.0,ente,,,,2015,2027,13,False,False
+2019,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,45407336.0,ente,,,,2015,2027,13,False,False
+2020,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,46530047.0,ente,,,,2015,2027,13,False,False
+2021,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,51543678.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,52411056.0,ente,,,,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,54739148.0,ente,,,,2015,2027,13,False,False
+2024,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,55844724.0,ente,,,,2015,2027,13,False,False
+2025,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,56423479.0,ente,,,,2015,2027,13,False,False
+2026,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,90682583.0,ente,,,,2015,2027,13,False,False
+2027,ESCS_2015,ESCS_2015|311C,311C,Formación del Personal Sanitario,Formación del Personal Sanitario,95410231.0,ente,,,,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|311E,311E,Dirección Administrativa y Servicios Generales MRR,Dirección Administrativa y Servicios Generales MRR,55075.0,ente,,,,2023,2027,5,False,True
+2024,ESCS_2015,ESCS_2015|311E,311E,Dirección Administrativa y Servicios Generales MRR,Dirección Administrativa y Servicios Generales MRR,3795449.0,ente,,,,2023,2027,5,False,True
+2025,ESCS_2015,ESCS_2015|311E,311E,Dirección Administrativa y Servicios Generales MRR,Dirección Administrativa y Servicios Generales MRR,17786747.0,ente,,,,2023,2027,5,False,True
+2026,ESCS_2015,ESCS_2015|311E,311E,Dirección Administrativa y Servicios Generales MRR,Dirección Administrativa y Servicios Generales MRR,9236688.0,ente,,,,2023,2027,5,False,True
+2027,ESCS_2015,ESCS_2015|311E,311E,Dirección Administrativa y Servicios Generales MRR,Dirección Administrativa y Servicios Generales MRR,48862.0,ente,,,,2023,2027,5,False,True
+2022,ESCS_2015,ESCS_2015|311F,311F,Dirección Adm. y Servicios Generales REACT-EU,Dirección Adm. y Servicios Generales REACT-EU,3228543.0,ente,,,,2022,2024,3,False,True
+2023,ESCS_2015,ESCS_2015|311F,311F,Dirección Adm. y Servicios Generales REACT-EU,Dirección Adm. y Servicios Generales REACT-EU,14444377.0,ente,,,,2022,2024,3,False,True
+2024,ESCS_2015,ESCS_2015|311F,311F,Dirección Adm. y Servicios Generales REACT-EU,Dirección Adm. y Servicios Generales REACT-EU,4026309.0,ente,,,,2022,2024,3,False,True
+2015,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2692025.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2016,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2288970.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2017,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2642848.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2018,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2814602.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2019,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2862697.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2020,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,2871096.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2021,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3068270.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3086795.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3316805.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2024,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3287904.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2025,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,3296515.0,Instituto Canario de Hemodonación y Hemoterapia (ICHH),traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2026,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,23451349.0,ente,traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2027,ESCS_2015,ESCS_2015|312B,312B,Hemodonación y Hemoterapia,Hemodonación y Hemoterapia,22735312.0,ente,traspaso,"El Instituto Canario de Hemodonación y Hemoterapia se integra en el SCS en 2026; hasta 2025, importes del ICHH.",,2015,2027,13,False,False
+2015,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,1654173006.0,ente,,,,2015,2027,13,False,False
+2016,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,1665548483.0,ente,,,,2015,2027,13,False,False
+2017,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,1722640663.0,ente,,,,2015,2027,13,False,False
+2018,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,1865042692.0,ente,,,,2015,2027,13,False,False
+2019,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,1918721654.0,ente,,,,2015,2027,13,False,False
+2020,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,2020127590.0,ente,,,,2015,2027,13,False,False
+2021,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,2093039520.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,2186216761.0,ente,,,,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,2385496681.0,ente,,,,2015,2027,13,False,False
+2024,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,2839322584.0,ente,,,,2015,2027,13,False,False
+2025,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,2960998755.0,ente,,,,2015,2027,13,False,False
+2026,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,3101004706.0,ente,,,,2015,2027,13,False,False
+2027,ESCS_2015,ESCS_2015|312C,312C,Atención Especializada,Atención Especializada,3344696858.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|312D,312D,Atención Especializada MRR,Atención Especializada MRR,17800071.0,ente,,,,2022,2026,5,False,True
+2023,ESCS_2015,ESCS_2015|312D,312D,Atención Especializada MRR,Atención Especializada MRR,10000000.0,ente,,,,2022,2026,5,False,True
+2024,ESCS_2015,ESCS_2015|312D,312D,Atención Especializada MRR,Atención Especializada MRR,3615002.0,ente,,,,2022,2026,5,False,True
+2025,ESCS_2015,ESCS_2015|312D,312D,Atención Especializada MRR,Atención Especializada MRR,5769251.0,ente,,,,2022,2026,5,False,True
+2026,ESCS_2015,ESCS_2015|312D,312D,Atención Especializada MRR,Atención Especializada MRR,7069511.0,ente,,,,2022,2026,5,False,True
+2022,ESCS_2015,ESCS_2015|312E,312E,Atención Especializada REACT EU,Atención Especializada REACT EU,28071798.0,ente,,,,2022,2023,2,False,True
+2023,ESCS_2015,ESCS_2015|312E,312E,Atención Especializada REACT EU,Atención Especializada REACT EU,47737396.0,ente,,,,2022,2023,2,False,True
+2015,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,845861482.0,ente,,,,2015,2027,13,False,False
+2016,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,850027938.0,ente,,,,2015,2027,13,False,False
+2017,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,864487258.0,ente,,,,2015,2027,13,False,False
+2018,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,933773626.0,ente,,,,2015,2027,13,False,False
+2019,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,959625884.0,ente,,,,2015,2027,13,False,False
+2020,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,980912040.0,ente,,,,2015,2027,13,False,False
+2021,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,1056939022.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,1081488192.0,ente,,,,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,1168701329.0,ente,,,,2015,2027,13,False,False
+2024,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,1346322683.0,ente,,,,2015,2027,13,False,False
+2025,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,1428106493.0,ente,,,,2015,2027,13,False,False
+2026,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,1473577422.0,ente,,,,2015,2027,13,False,False
+2027,ESCS_2015,ESCS_2015|312F,312F,Atención Primaria,Atención Primaria,1655473815.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|312G,312G,Atención Primaria MRR,Atención Primaria MRR,3224.0,ente,,,,2022,2025,2,False,True
+2025,ESCS_2015,ESCS_2015|312G,312G,Atención Primaria MRR,Atención Primaria MRR,471659.0,ente,,,,2022,2025,2,False,True
+2023,ESCS_2015,ESCS_2015|312H,312H,Atención Primaria REACT EU,Atención Primaria REACT EU,10585123.0,ente,,,,2023,2023,1,False,True
+2015,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,23423447.0,ente,,,,2015,2027,13,False,False
+2016,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,23479939.0,ente,,,,2015,2027,13,False,False
+2017,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,25147823.0,ente,,,,2015,2027,13,False,False
+2018,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,23766653.0,ente,,,,2015,2027,13,False,False
+2019,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,24200404.0,ente,,,,2015,2027,13,False,False
+2020,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,28550761.0,ente,,,,2015,2027,13,False,False
+2021,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,35560427.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,34681047.0,ente,,,,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,36857543.0,ente,,,,2015,2027,13,False,False
+2024,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,36390743.0,ente,,,,2015,2027,13,False,False
+2025,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,38981135.0,ente,,,,2015,2027,13,False,False
+2026,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,42133341.0,ente,,,,2015,2027,13,False,False
+2027,ESCS_2015,ESCS_2015|313A,313A,Salud Pública,Salud Pública,43659077.0,ente,,,,2015,2027,13,False,False
+2015,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,839046.0,ente,,,,2015,2027,13,False,False
+2016,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,839046.0,ente,,,,2015,2027,13,False,False
+2017,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,1467046.0,ente,,,,2015,2027,13,False,False
+2018,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,1767046.0,ente,,,,2015,2027,13,False,False
+2019,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,2039573.0,ente,,,,2015,2027,13,False,False
+2020,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,1900823.0,ente,,,,2015,2027,13,False,False
+2021,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,2188566.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,2588566.0,ente,,,,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,2300823.0,ente,,,,2015,2027,13,False,False
+2024,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,11800823.0,ente,,,,2015,2027,13,False,False
+2025,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,2300823.0,ente,,,,2015,2027,13,False,False
+2026,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,3767477.0,ente,,,,2015,2027,13,False,False
+2027,ESCS_2015,ESCS_2015|465A,465A,Investigación Sanitaria,Investigación Sanitaria,3205220.0,ente,,,,2015,2027,13,False,False
+2015,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,868631.0,ente,,,,2015,2027,13,False,False
+2016,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,855610.0,ente,,,,2015,2027,13,False,False
+2017,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,850462.0,ente,,,,2015,2027,13,False,False
+2018,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,913084.0,ente,,,,2015,2027,13,False,False
+2019,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,930681.0,ente,,,,2015,2027,13,False,False
+2020,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,938717.0,ente,,,,2015,2027,13,False,False
+2021,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,999221.0,ente,,,,2015,2027,13,False,False
+2022,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,980241.0,ente,,,,2015,2027,13,False,False
+2023,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,984556.0,ente,,,,2015,2027,13,False,False
+2024,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,1255848.0,ente,,,,2015,2027,13,False,False
+2025,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,1367944.0,ente,,,,2015,2027,13,False,False
+2026,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,1569521.0,ente,,,,2015,2027,13,False,False
+2027,ESCS_2015,ESCS_2015|912A,912A,Dirección Política y Gobierno,Dirección Política y Gobierno,1716680.0,ente,,,,2015,2027,13,False,False

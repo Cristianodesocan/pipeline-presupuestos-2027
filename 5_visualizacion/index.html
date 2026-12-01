@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/odesocan.css?v=afa5f28274">
+  <link rel="stylesheet" href="css/odesocan.css?v=e00d168dee">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 </head>
 <body>
@@ -212,11 +212,36 @@
         <div class="lienzo" id="ranking"></div>
         <figcaption id="pie-ranking"></figcaption>
       </figure>
+
+      <figure class="chart-card" id="card-programas-ente" style="margin-left:0;margin-right:0" hidden>
+        <div class="chart-head">
+          <div>
+            <span class="badge">Gráfico 6</span>
+            <h2 id="titulo-programas-6">¿Qué ha cambiado en los programas del ente?</h2>
+            <p class="subtitulo" id="sub-programas-6"></p>
+          </div>
+          <div class="acciones">
+            <label class="mini-campo">Ente <select id="ente-6" aria-label="Ente cuyos programas se desglosan"></select></label>
+            <button class="btn" type="button" id="ver-tabla-programas-6" aria-expanded="false">Ver tabla</button>
+            <button class="btn" type="button" id="csv-programas-6">Descargar CSV</button>
+          </div>
+        </div>
+        <div class="lienzo" id="programas-6"></div>
+        <div class="tabla-wrap" id="tabla-programas-6" hidden></div>
+        <figcaption><span id="pie-programas-6"></span> Etiquetas: <b>nuevo</b> (no existía en el año inicial), <b>desaparece</b>
+          (no existe en el final), <b>viene de</b> otro organismo o <b>trasvase</b> (se compara con su importe allí: el programa es
+          trazable), <b>fondos UE</b> (MRR / REACT-EU), <b>cambia de nombre</b> e <b>intermitente</b> (le faltan años en el periodo).
+          Elige el ente aquí o con un clic en el gráfico 5.</figcaption>
+      </figure>
     </section>
 
     <aside class="notas" id="notas">
       <b>Cómo leer estos datos</b>
       <ul>
+        <li><strong>Entes, pestaña Evolución (gráfico 6)</strong>: los programas del ente elegido en el gráfico 5 (o en su selector), entre los mismos dos años.
+          Un programa que cambia de organismo se compara con su importe en el anterior y se etiqueta («Viene del ICHH en 2026»; en el Parlamento,
+          «Trasvase: sección 01 de la CAC hasta 2021»). Los que no existían o dejan de existir se marcan como <strong>nuevo</strong> o <strong>desaparece</strong>,
+          y los financiados con fondos europeos (MRR, REACT-EU) llevan su etiqueta.</li>
         <li><strong>Funciones</strong>: para qué se gasta (sanidad, educación, servicios sociales…); clic en una función para ver sus subfunciones.
           <strong>Colores</strong>: cada sección y la función equivalente comparten color (Sanidad: sección 14 y función 31), y cada programa toma el de la sección que lo gestiona («varias secciones» si ninguna reúne el 75 % de su gasto).</li>
         <li><strong>Pesos</strong> sobre el total de la propia tabla: caps. 1-8 en funciones, secciones y programas; tabla «comparativo por entes»
@@ -252,10 +277,10 @@
   <div class="tooltip" id="tooltip" role="status" aria-live="polite" hidden></div>
   <!-- versiones:inicio -->
   <script type="importmap">
-  {"imports": {"./js/buscador.js": "./js/buscador.js?v=8fb521af54", "./js/comun.js": "./js/comun.js?v=1bdd3d17c8", "./js/donut.js": "./js/donut.js?v=6dba127fe9", "./js/entidades.js": "./js/entidades.js?v=32ad3b1e5f", "./js/estado.js": "./js/estado.js?v=ea482a4b3a", "./js/flujo.js": "./js/flujo.js?v=fd209c67b7", "./js/incrustar.js": "./js/incrustar.js?v=02a391780a", "./js/lineas.js": "./js/lineas.js?v=46febe93c5", "./js/ranking.js": "./js/ranking.js?v=77df24e638", "./js/recorrido.js": "./js/recorrido.js?v=069e4b0f4d", "./js/treemap.js": "./js/treemap.js?v=95cd04cb2a"}}
+  {"imports": {"./js/buscador.js": "./js/buscador.js?v=8fb521af54", "./js/comun.js": "./js/comun.js?v=8dc7e8d585", "./js/donut.js": "./js/donut.js?v=6dba127fe9", "./js/entidades.js": "./js/entidades.js?v=32ad3b1e5f", "./js/estado.js": "./js/estado.js?v=141c54fd9d", "./js/flujo.js": "./js/flujo.js?v=fd209c67b7", "./js/incrustar.js": "./js/incrustar.js?v=02a391780a", "./js/lineas.js": "./js/lineas.js?v=46febe93c5", "./js/programas_ente.js": "./js/programas_ente.js?v=21041fa2ac", "./js/ranking.js": "./js/ranking.js?v=685b387b71", "./js/recorrido.js": "./js/recorrido.js?v=069e4b0f4d", "./js/treemap.js": "./js/treemap.js?v=95cd04cb2a"}}
   </script>
   <!-- versiones:fin -->
-  <script type="module" src="js/app.js?v=dcf8f4dacf"></script>
+  <script type="module" src="js/app.js?v=01f33f4388"></script>
   <script>
     // Con doble clic (file://) el navegador no ejecuta módulos ni lee data/*.csv: avisar en vez de quedarse en blanco.
     if (!/^https?:$/.test(location.protocol)) {
