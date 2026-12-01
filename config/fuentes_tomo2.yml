@@ -1,0 +1,43 @@
+# Catálogo canónico de fuentes del Tomo 2 «Organismos autónomos y otros entes públicos»
+# (desde 2022 «Parlamento, organismos autónomos y otros entes públicos»).
+# Lo usa tomo2_entes/1_descargar.py. Los nombres de fichero no siguen una plantilla: no construir URLs a mano.
+# Rutas verificadas el 2026-12-01 sondeando la carpeta de cada Tomo 3 (config/fuentes.yml), el portal
+# de transparencia (presupuestos-entes/, que enlaza 2016-2022) y el portal de 2025.
+# sha256 = huella de la versión validada (se rellena tras la primera descarga).
+#
+# PENDIENTE 2015: el fichero no está en galeria/Presupuestos/2015/ con ningún nombre probado y la página
+# del archivo antiguo (dgplani/presupuestos/2015_2001/) da 404. Si se consigue el PDF, añadir aquí la entrada.
+
+base_url: https://www.gobiernodecanarias.org/cmsgob1/export/sites/hacienda/planificacionypresupuesto/galeria/Presupuestos/
+
+documentos:
+  - {anio: 2016, fase: ley, tomo: 2, ruta: 2016/tomos_ley/TOMO_2_-_2016_Organismos_Autxnomos_y_otros_Entes_Pxblicos.pdf,
+     sha256: 7efbc172bcabeccc5ad5b37899752df0fcb7409510e1a1335e6ccbdc1e998902, verificado: 2026-12-01}
+  - {anio: 2017, fase: ley, tomo: 2, ruta: 2017/ley/TOMO_2_2017_Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: cfe6bb202c37020ae4d76e7e5aaf4c3bce4fdd96081ce25340a9794c5ff24170, verificado: 2026-12-01}
+  - {anio: 2018, fase: ley, tomo: 2, ruta: 2018/ley/TOMO-2-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: b095f4b2f8871ceff461c87a31c8d27ee141e7b2f938956e8301d240efdadec4, verificado: 2026-12-01}
+  - {anio: 2019, fase: ley, tomo: 2, ruta: 2019/ley/TOMO-2-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: 26659296fbca04c75fb2136fc00171874a9dfbb749e03d25d45bbbc558a7c029, verificado: 2026-12-01}
+  - {anio: 2020, fase: ley, tomo: 2, ruta: 2020/ley/TOMO-2-Organismos-Autonomos.pdf,
+     sha256: 4788863ac97e696be9c2944e77e040eb7513a1cc0616d72132716e1d695a3132, verificado: 2026-12-01}
+  - {anio: 2021, fase: ley, tomo: 2, ruta: 2021/ley/TOMO-2-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: c1460f5d6d26bc0fffb228f5981cf933c0a084f422bde2568e8cd984e151e600, verificado: 2026-12-01}
+  - {anio: 2022, fase: ley, tomo: 2, ruta: 2022/ley/TOMO-2-Parlamento-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: 1fe5fa0a5a8ce276fe644f7ec331864dc51d7c22c8d79e5a608330a4b965bff9, verificado: 2026-12-01}
+  - {anio: 2023, fase: ley, tomo: 2, ruta: 2023/ley/TOMO-2-Parlamento-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: 6d2ae09091829ddb2f62bc02bb94ae2f887811b3d51095db9fb055bdf6e0522d, verificado: 2026-12-01}
+  - {anio: 2023, fase: proyecto, tomo: 2, ruta: 2023/proyecto_de_ley/TOMO-2-Parlamento-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: ed0e8b675597c5d318589029b710b4237ad2d9a6f70a3c96bc180f245a145751, verificado: 2026-12-01}
+  - {anio: 2024, fase: ley, tomo: 2, ruta: 2024/ley/TOMO-2-Parlamento-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: 557d179152013e1d266f979e731c6ccea3d43505ce18384576352e9f39484759, verificado: 2026-12-01}
+  - {anio: 2025, fase: ley, tomo: 2, ruta: 2025/ley/TOMO-2-Parlamento-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: cf13f3af23b918ba9c3aa480a1db4efbb3e43c0c3efd2f9409a7bd4bae2dbb24, verificado: 2026-12-01}
+  - {anio: 2025, fase: proyecto, tomo: 2, ruta: 2025/TOMO_2_Parlamento_Organismos-Autonomos_otros-Entes-Publicos.pdf,
+     sha256: e810a1755c335da02c38364334830a5e10424bfaa77093bec1a8f5b5e4724f81, verificado: 2026-12-01}
+  - {anio: 2026, fase: ley, tomo: 2, ruta: 2026/ley/TOMO-2-Parlamento-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: 64547dc7e9c6afbc5658c6161f5cfe34412125cd18f617b6cda2beb6b0ee1ee9, verificado: 2026-12-01}
+  - {anio: 2026, fase: proyecto, tomo: 2, ruta: 2026/TOMO-2-Parlamento-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: b1d5dca4f0852769527e8beb6a0b1aa6f87eb7237801042567cbb6d15659acd6, verificado: 2026-12-01}
+  - {anio: 2027, fase: proyecto, tomo: 2, ruta: 2027/TOMO-2-Parlamento-Organismos-Autonomos-y-otros-Entes-Publicos.pdf,
+     sha256: 323f0b2413d068215eec372cee446e94de017f717fa7310d6e66c0be1157b80f, verificado: 2026-12-01}

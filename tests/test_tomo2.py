@@ -1,0 +1,179 @@
+"""Tests del módulo Tomo 2 (tomo2_entes/).
+
+- Unitarios del parseo con palabras sintéticas (no necesitan PDF).
+- Cifras doradas leídas a mano en los Tomos 2 de 2018 (ley) y 2027 (proyecto): se omiten si el
+  PDF no está descargado (.venv/bin/python tomo2_entes/1_descargar.py).
+"""
+import sys
+from pathlib import Path
+
+import pdfplumber
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tomo2_entes"))
+
+from t2_comun import RAIZ, TOMO, manifest  # noqa: E402
+from t2_parseo import (Cabecera, leer_cabecera, lineas, parsear_anexo, parsear_estado_gastos,  # noqa: E402
+                       parsear_resumen, texto, tipo_pagina)
+
+R, B = "Helvetica", "Helvetica-Bold"
+
+
+def w(t, x0, top, fuente=R, ancho=None):
+    return {"text": t, "x0": x0, "x1": x0 + (ancho or 5 * len(t)), "top": top, "fontname": fuente}
+
+
+# ---------------------------------------------------------------- unitarios
+def test_lineas_tolera_desfase_vertical():
+    ls = lineas([w("2", 64, 207, B), w("GASTOS", 167, 206), w("514.950", 507, 207, B), w("22", 67, 217)])
+    assert [len(l) for l in ls] == [3, 1]
+
+
+def test_texto_suelda_guion_de_corte():
+    assert texto([w("PROV.SANTA", 0, 249), w("CRUZ", 0, 249), w("DE", 0, 249), w("TENE-", 0, 249), w("RIFE", 0, 261)]) \
+        == "PROV.SANTA CRUZ DE TENERIFE"
+    assert texto([w("PEAV", 0, 0), w("2022-2025", 0, 0)]) == "PEAV 2022-2025"
+    # guion dentro de la misma línea: no es un corte de palabra
+    assert texto([w("CANARIA-", 0, 300), w("RENOVACIÓN", 0, 300)]) == "CANARIA- RENOVACIÓN"
+
+
+def test_tipo_pagina_ignora_indice_y_portadillas():
+    portadilla = lineas([w("2.1.4.", 90, 470, B), w("Anexo", 130, 470, B), w("de", 160, 470, B),
+                         w("Transferencias", 180, 470, B), w("Corrientes", 260, 470, B)])
+    assert tipo_pagina(portadilla)[0] is None
+    titulo = lineas([w("ANEXO", 292, 58, B), w("DE", 338, 58, B), w("TRANSFERENCIAS", 358, 58, B),
+                     w("CORRIENTES", 472, 58, B)])
+    assert tipo_pagina(titulo)[0] == "transf_corr"
+
+
+def test_cabecera_distingue_ente_servicio_de_etiqueta_servicio():
+    ls = lineas([w("ESTRUCTURA", 181, 58, B), w("ECONÓMICA", 266, 58, B), w("DE", 344, 58, B), w("GASTOS", 364, 58, B),
+                 w("Servicio", 217, 98, B), w("Canario", 267, 98, B), w("de", 315, 98, B), w("la", 332, 98, B),
+                 w("Salud", 346, 98, B),
+                 w("Sección", 61, 123), w("39", 111, 123), w("SERVICIO", 147, 123),
+                 w("Servicio", 61, 139), w("3918", 111, 139), w("DIRECCIÓN", 147, 139),
+                 w("Programa", 61, 156), w("311A", 111, 156), w("Dirección", 147, 156),
+                 w("Código", 97, 204, B), w("Descripción", 294, 204, B), w("IMPORTE", 486, 204, B)])
+    cab = leer_cabecera(ls)
+    assert (cab.tipo, cab.ente, cab.seccion, cab.servicio, cab.programa) == \
+        ("estado_gastos", "Servicio Canario de la Salud", "39", "3918", "311A")
+    assert cab.y_tabla == 204
+
+
+def test_estado_gastos_niveles_y_total():
+    cab = Cabecera("estado_gastos", y_tabla=204)
+    ls = lineas([w("4", 66, 270, B), w("TRANSFERENCIAS", 167, 270), w("356.898", 507, 270, B),
+                 w("48", 67, 280), w("A", 167, 280), w("familias", 173, 280), w("356.898", 507, 280),
+                 w("48001", 78, 302), w("Transf.", 167, 302), w("356.898", 507, 302),
+                 w("Total", 413, 356, B), w("Programa", 437, 356, B), w("4.725.213", 501, 356, B)])
+    filas, totales, avisos = parsear_estado_gastos(ls, cab, 800)
+    assert [(f["codigo"], f["nivel"], f["importe"]) for f in filas] == \
+        [("4", "capitulo", 356898), ("48", "articulo", 356898), ("48001", "subconcepto", 356898)]
+    assert totales == [{"nivel_total": "Programa", "importe": 4725213}]
+    assert avisos == []
+
+
+def test_anexo_denominacion_e_isla_partidas():
+    """Proyecto con la denominación en dos líneas (la primera por encima del código) e isla partida."""
+    cab = Cabecera("transf_corr", y_tabla=204)
+    lim = {"municipio": 494, "isla": 582, "importe": 699, "n_importes": 1}
+    ls = lineas([
+        w("PROV.SANTA", 589, 249, B), w("CRUZ", 635, 249, B), w("DE", 657, 249, B), w("TENE-", 668, 249, B),
+        w("14458002", 30, 255, B), w("COLEGIO", 118, 255, B), w("OFICIAL", 152, 255, B),
+        w("SIN", 507, 255, B), w("ESPECIFICAR", 520, 255, B), w("148.449", 788, 255, B),
+        w("RIFE", 631, 261, B),
+        w("48001", 33, 272), w("Transf.", 121, 272), w("a", 144, 272), w("familias", 150, 272), w("148.449", 788, 272),
+        w("Total", 434, 338, B), w("Programa", 458, 338, B), w("148.449", 788, 338, B)])
+    filas, totales, avisos, abierto = parsear_anexo(ls, cab, lim, 560)
+    assert avisos == []
+    assert len(filas) == 1
+    f = filas[0]
+    assert (f["proyecto_cod"], f["proyecto_den"], f["municipio"], f["isla"], f["subconcepto"], f["importe"]) == \
+        ("14458002", "COLEGIO OFICIAL", "SIN ESPECIFICAR", "PROV.SANTA CRUZ DE TENERIFE", "48001", 148449)
+    assert totales[0]["importe"] == 148449
+    assert abierto["proyecto_cod"] == "14458002"
+
+
+def test_anexo_capital_dos_columnas_y_arrastre_de_pagina():
+    cab = Cabecera("transf_cap", y_tabla=204)
+    lim = {"municipio": 410, "isla": 507, "importe": 604, "n_importes": 2}
+    ls = lineas([w("78002", 33, 238), w("Subvenc.", 122, 238), w("3.000.000", 675, 238), w("3.500.000", 782, 238)])
+    previo = {"proyecto_cod": "197G0006", "proyecto_den": "FOMENTO", "municipio": "", "isla": "",
+              "proyecto_importe": 3500000, "proyecto_importe_anterior": 3000000}
+    filas, _, avisos, _ = parsear_anexo(ls, cab, lim, 560, previo)
+    assert avisos == []
+    assert (filas[0]["proyecto_cod"], filas[0]["importe_anterior"], filas[0]["importe"]) == ("197G0006", 3000000, 3500000)
+
+
+def test_resumen_columnas_de_la_cabecera():
+    cab = Cabecera("resumen")
+    cols = ["CAP.I", "CAP.II", "CAP.III", "CAP.IV", "CAP.VI", "CAP.VII", "CAP.VIII", "CAP.IX", "Total"]
+    cabecera = [w("Cód.", 41, 144, B), w("Programa", 153, 144, B)] + [w(c, 290 + 60 * i, 144, B) for i, c in enumerate(cols)]
+    cifras = ["709.172", "489.431", "0", "14.473.909", "0", "0", "0", "0", "15.672.512"]
+    fila = [w("231A", 30, 155, B), w("Atención", 87, 155, B)] + [w(c, 300 + 60 * i, 155, B) for i, c in enumerate(cifras)]
+    filas, _, avisos = parsear_resumen(lineas(cabecera + fila), cab, 560)
+    assert avisos == []
+    assert filas[0]["programa"] == "231A" and filas[0]["cap_4"] == 14473909 and filas[0]["total"] == 15672512
+    assert "cap_5" not in filas[0]
+
+
+# ---------------------------------------------------------------- doradas contra el PDF real
+@pytest.fixture(scope="module")
+def extraido():
+    """Extrae (una vez por sesión de tests) los Tomos 2 de 2018 y 2027."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("extraer_t2", RAIZ / "tomo2_entes" / "2_extraer.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    cache = {}
+
+    def _get(anio, fase):
+        if (anio, fase) not in cache:
+            reg = manifest.vigente(anio, fase, TOMO)
+            if reg is None:
+                pytest.skip(f"Tomo 2 {anio} {fase} no descargado: python tomo2_entes/1_descargar.py")
+            cache[(anio, fase)] = mod.extraer_pdf(RAIZ / reg["fichero"], anio, fase)
+        return cache[(anio, fase)]
+    return _get
+
+
+DORADAS = [  # (año, fase, tabla, filtro, esperado) — leídas a mano en el PDF
+    (2027, "proyecto", "estado_gastos", dict(ente="Servicio Canario de la Salud", programa="311A", codigo="4"), 356_898),
+    (2027, "proyecto", "transf_corr", dict(proyecto_cod="14457902"), 148_449),
+    (2027, "proyecto", "transf_cap", dict(servicio="4901", programa="261D"), 30_676_105),
+    (2027, "proyecto", "transf_cap", dict(servicio="4970", programa="261D"), 5_000_000),
+    (2018, "ley", "estado_gastos", dict(servicio="3918", programa="312C", codigo="4"), 37_892_105),
+    (2018, "ley", "estado_gastos", dict(servicio="3918", programa="312C", codigo="7"), 300_000),
+    (2018, "ley", "transf_corr", dict(proyecto_cod="14498302", subconcepto="44300"), 35_178_434),
+]
+
+
+@pytest.mark.parametrize("anio, fase, tabla, filtro, esperado", DORADAS)
+def test_cifras_doradas(extraido, anio, fase, tabla, filtro, esperado):
+    df = extraido(anio, fase)[0][tabla]
+    for k, v in filtro.items():
+        df = df[df[k] == v]
+    assert df.importe.sum() == esperado
+
+
+@pytest.mark.parametrize("anio, fase", [(2018, "ley"), (2027, "proyecto")])
+def test_sin_avisos_y_resumen_scs(extraido, anio, fase):
+    dfs, informe = extraido(anio, fase)
+    assert informe["avisos"] == []
+    assert dfs["resumen"].ente.notna().all() and dfs["estado_gastos"].ente.notna().all()
+
+
+def test_resumen_scs_2027(extraido):
+    rs = extraido(2027, "proyecto")[0]["resumen"]
+    scs = rs[rs.ente == "Servicio Canario de la Salud"]
+    assert scs.total.sum() == 5_245_609_595 and scs.cap_4.sum() == 770_117_618
+
+
+def test_portada_tomo2_2027():
+    reg = manifest.vigente(2027, "proyecto", TOMO)
+    if reg is None:
+        pytest.skip("Tomo 2 2027 no descargado")
+    from _comun.portada import leer_portada
+    with pdfplumber.open(RAIZ / reg["fichero"]) as pdf:
+        p = leer_portada(pdf)
+    assert (p["anio"], p["fase"], p["tomo"]) == (2027, "proyecto", 2)
