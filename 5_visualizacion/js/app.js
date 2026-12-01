@@ -11,7 +11,10 @@ import { pintarComposicion, pintarDonut, sumarCapitulos } from "./donut.js";
 import { escribirEstado, estadoBase, leerEstado } from "./estado.js";
 import { desplazarElemento, iniciarIncrustacion } from "./incrustar.js";
 import { calcularFlujo, pintarFlujo } from "./flujo.js";
-import { calcularEntidades, esperarProyectos, pintarEntidades, pintarListaProyectos, proyectosDe } from "./entidades.js";
+import {
+  calcularEntidades, calcularProgramasEnte, esperarProyectos, pintarEntidades, pintarListaProyectos, pintarProgramasEnte,
+  programaFiltrado, proyectosDe,
+} from "./entidades.js";
 import { candidatas, filasSeries, FORMATO_MEDIDA, MAX_SERIES, pintarLineas } from "./lineas.js";
 import { calcularRanking, pintarRanking } from "./ranking.js";
 import { construirPasos, pintarRecorrido } from "./recorrido.js";
@@ -109,7 +112,7 @@ function prepararControles() {
 
 $("filtros").addEventListener("change", (e) => {
   const { name, value, checked } = e.target;
-  if (name === "dim") { estado.dim = value; estado.zoom = []; estado.sel = null; estado.foco = null; estado.seccion = null; }
+  if (name === "dim") { estado.dim = value; estado.zoom = []; estado.sel = null; estado.foco = null; estado.seccion = null; estado.prog = ""; }
   else if (name === "vista") { estado.vista = value; estado.zoom = []; estado.sel = null; estado.foco = null; }
   else if (e.target.id === "anio") estado.anio = value;
   else if (e.target.id === "social") { estado.social = checked ? "1" : "0"; estado.zoom = []; estado.sel = null; estado.foco = null; }
@@ -174,7 +177,7 @@ function pintarPeso() {
   pintarTreemap({ contenedor: $("treemap"), leyenda: $("leyenda-peso"), migas: $("migas"), datos, cfg, estado,
     alZoom: (z) => { estado.zoom = z; senalado = null; actualizar(); },
     alSenalar: (d) => { senalado = d; pintarCapitulos(); },
-    alFijar: (id) => { estado.foco = estado.foco === id ? null : id; senalado = null; pintar(); },
+    alFijar: (id) => { estado.foco = estado.foco === id ? null : id; estado.prog = ""; senalado = null; pintar(); },
     alFiltrar: filtrarSeccion });
   pintarBarraFoco();
   const filas = filasVisibles(datos, cfg, estado).sort((a, b) => b.importe - a.importe);
@@ -251,7 +254,7 @@ function pintarBarraFoco() {
   crearBuscador({ contenedor: cont, opciones: opcionesPeso(filas),
     placeholder: cfg.nombre === "programas" ? "Buscar programa o sección…" : `Buscar ${cfg.singular}…`,
     etiqueta: `Buscar ${cfg.singular} y fijarlo en el gráfico de capítulos`,
-    alElegir: (o) => { estado.zoom = rutaHasta(cfg, o.fila); estado.foco = o.id; senalado = null; actualizar(); } });
+    alElegir: (o) => { estado.zoom = rutaHasta(cfg, o.fila); estado.foco = o.id; estado.prog = ""; senalado = null; actualizar(); } });
   // filtro de sección activo: chip con su color y × para quitarlo (visible también con el color «Δ peso», sin leyenda de secciones)
   const sec = filtroSeccion(cfg, estado);
   if (sec) {
@@ -271,7 +274,7 @@ function pintarBarraFoco() {
     const t = document.createElement("span"); t.className = "t"; t.textContent = `Fijado: ${fijada.etiqueta}`;
     const x = document.createElement("button"); x.type = "button"; x.textContent = "×";
     x.setAttribute("aria-label", `Quitar ${fijada.etiqueta} del gráfico de capítulos`);
-    x.addEventListener("click", () => { estado.foco = null; pintar(); });
+    x.addEventListener("click", () => { estado.foco = null; estado.prog = ""; pintar(); });
     chip.append(t, x);
     cont.append(chip);
   } else {
@@ -347,8 +350,10 @@ function pintarCapitulos() {
   pintarTransferencias(filas, nombre, caps);
 }
 
-/* ---------- gráfico 3: ¿a quién se transfiere? (Tomos 7 y 8; misma selección que el donut) */
+/* ---------- gráfico 3: ¿a quién se transfiere? (Tomos 7 y 8; en Entes, Tomo 2; misma selección que el donut) */
 let turnoEntidades = 0;
+const COL_IMPORTE = { titulo: "Importe (M€)", valor: (p) => p.valor, fmt: (v) => fmt.meur(v).replace(" M€", ""), numero: true,
+  completo: (v) => `${fmt.entero(v)} €` };
 const COLS_PROYECTOS = (tipos) => [
   { titulo: "Proyecto", valor: (p) => p.proyecto_den },
   { titulo: "Código", valor: (p) => p.proyecto_cod },
@@ -360,18 +365,43 @@ const COLS_PROYECTOS = (tipos) => [
   { titulo: "Programa", valor: (p) => p.programa },
   { titulo: "Municipio", valor: (p) => p.municipio },
   { titulo: "Isla", valor: (p) => p.isla },
-  { titulo: "Importe (M€)", valor: (p) => p.valor, fmt: (v) => fmt.meur(v).replace(" M€", ""), numero: true,
-    completo: (v) => `${fmt.entero(v)} €` },
+  COL_IMPORTE,
 ];
+// Entes (Tomo 2): en lugar de la sección, el ente y su servicio; y el subconcepto, que dice el tipo de receptor
+const COLS_PROYECTOS_ENTES = (tipos) => [
+  ...COLS_PROYECTOS(tipos).slice(0, 6),
+  { titulo: "Ente", valor: (p) => sinCodigo(datos.nombreEnte(p.id_estable)) },
+  { titulo: "Servicio", valor: (p) => p.servicio },
+  { titulo: "Programa", valor: (p) => p.programa },
+  { titulo: "Subconcepto", valor: (p) => `${p.subconcepto} · ${p.subconcepto_den}` },
+  { titulo: "Municipio", valor: (p) => p.municipio },
+  { titulo: "Isla", valor: (p) => p.isla },
+  COL_IMPORTE,
+];
+const ID_SCS = "ESCS_2015";
+
 function pintarTransferencias(filas, nombre, caps) {
   const card = $("card-entidades");
-  card.hidden = !datos.hayTransferencias || cfg.nombre === "entes";
+  const enEntes = cfg.nombre === "entes";
+  card.hidden = enEntes ? !datos.hayTransferenciasEntes : !datos.hayTransferencias;
   if (card.hidden) return;
   const turno = ++turnoEntidades;
   const anio = +estado.anio;
-  $("titulo-entidades").textContent = `¿A quién se transfiere? ${mayuscula(nombre)}`;
+
+  // Entes: con un ente fijado, sus programas (qué parte de cada uno se transfiere) y el filtro a uno de ellos
+  const ente = enEntes && filas.length === 1 ? filas[0] : null;
+  const fijado = !!(ente && ente.id_estable === estado.foco);
+  const programas = fijado ? calcularProgramasEnte(datos, estado, ente.id_estable) : [];
+  if (estado.prog && fijado && !programas.some((p) => p.programa === estado.prog && p.c4 + p.c7 > 0)) {
+    estado.prog = ""; escribirEstado(estado);                      // el programa no existe (o no transfiere) este año
+  }
+  const prog = enEntes ? programaFiltrado(estado, filas) : null;
+  const progFila = prog && programas.find((p) => p.programa === prog);
+  pintarBloqueProgramas(enEntes, ente, fijado, programas, prog);
+
+  $("titulo-entidades").textContent = `¿A quién se transfiere? ${mayuscula(nombre)}${prog ? ` · programa ${prog}` : ""}`;
   $("sub-entidades").textContent = `${anio}${datos.fases.get(anio) === "proyecto" ? " (Proyecto)" : ""} · ${preciosTxt()} · `
-    + "caps. 4 y 7 por tipo de entidad receptora";
+    + "caps. 4 y 7 por tipo de entidad receptora" + (enEntes ? " · Tomo 2" : "");
   const res = calcularEntidades(datos, cfg, estado, filas);
   const lienzo = $("entidades"), tablaProy = $("tabla-entidades");
   if (!res) {        // secciones en vista estructura: los programas se reparten entre consejerías y no se siguen
@@ -385,27 +415,80 @@ function pintarTransferencias(filas, nombre, caps) {
     return;
   }
   pintarEntidades({ contenedor: lienzo, leyenda: $("leyenda-entidades"), nota: $("nota-entidades"),
-    lista: $("lista-proyectos"), tituloLista: $("titulo-proyectos"), res, capsDonut: caps, nombre: mayuscula(nombre) });
+    lista: $("lista-proyectos"), tituloLista: $("titulo-proyectos"), res, nombre: mayuscula(nombre),
+    capsDonut: progFila ? { 4: progFila.c4, 7: progFila.c7 } : caps,
+    refCuadre: progFila ? `los caps. 4 y 7 del programa ${prog}` : "las porciones 4 y 7 del gráfico 2" });
+  if (enEntes) {
+    const extra = [" Fuente en Entes: anexos de transferencias corrientes y de capital del Tomo 2 de cada organismo."];
+    for (const f of filas) for (const n of datos.notasEnte(f.id_estable, anio)) extra.push(` ${n.nota}`);
+    $("nota-entidades").textContent += extra.join("");
+  }
   if (!res.tipos.length) { tablaProy.replaceChildren(); $("csv-entidades").onclick = null; return; }
-  const tipos = new Map(datos.transferenciasDe(anio).map((t) => [t.tipo_entidad_id, { tipo: t.tipo_entidad, sector: t.sector }]));
+  const fuente = enEntes ? datos.transferenciasEnteDe(anio) : datos.transferenciasDe(anio);
+  const tipos = new Map(fuente.map((t) => [t.tipo_entidad_id, { tipo: t.tipo_entidad, sector: t.sector }]));
   const nombresTipo = new Map([...tipos].map(([k, v]) => [k, v.tipo]));
   const pintarProyectos = () => {
     if (turno !== turnoEntidades) return true;          // la selección ha cambiado mientras se cargaban
     const proys = proyectosDe(datos, cfg, estado, filas);
     pintarListaProyectos({ lista: $("lista-proyectos"), titulo: $("titulo-proyectos"), filas: proys, nombresTipo, total: res.total });
     if (!proys) return false;
-    const cols = COLS_PROYECTOS(tipos);
+    const cols = (enEntes ? COLS_PROYECTOS_ENTES : COLS_PROYECTOS)(tipos);
     pintarTabla(tablaProy, cols, proys);
-    const sufijo = filtroSeccion(cfg, estado) ? `_seccion_${estado.seccion}` : "";
+    // SCS: las recetas farmacéuticas son casi todo «familias e ISFL» (se dejan ahí, como en la clasificación económica)
+    const recetas = enEntes && filas.some((f) => f.id_estable === ID_SCS)
+      ? d3.sum(proys.filter((p) => p.id_estable === ID_SCS && /RECETAS/i.test(p.proyecto_den)), (p) => p.valor) : 0;
+    if (recetas > 0) {
+      const famisfl = (res.tipos.find((o) => o.id === "FAMISFL") || {}).total || 0;
+      const casiTodo = famisfl > 0 && recetas / famisfl > 0.995;
+      $("nota-entidades").textContent += ` En el Servicio Canario de la Salud, ${fmt.meur(recetas)}`
+        + (casiTodo ? " (todo lo que va a familias e instituciones sin fines de lucro)"
+          : famisfl > 0 ? ` de los ${fmt.meur(famisfl)} que van a familias e instituciones sin fines de lucro` : "")
+        + " son recetas farmacéuticas: la clasificación económica las cuenta como transferencias a familias.";
+    }
+    const sufijo = enEntes ? `_${ente ? ente.id_estable : "todos"}${prog ? `_${prog}` : ""}`
+      : filtroSeccion(cfg, estado) ? `_seccion_${estado.seccion}` : "";
     $("csv-entidades").onclick = () => descargarCSV(`transferencias_${estado.dim}${sufijo}_${anio}_${estado.precios}.csv`,
       [...cols.slice(0, -1).map((c) => ({ titulo: c.titulo, valor: c.valor })), { titulo: "Importe (€)", valor: (p) => Math.round(p.valor) }], proys);
     return true;
   };
-  if (!pintarProyectos()) esperarProyectos(datos).then(pintarProyectos);   // 1.ª vez: se piden los proyectos (1,2 MB)
+  if (!pintarProyectos()) esperarProyectos(datos, cfg).then(pintarProyectos);   // 1.ª vez: se piden los proyectos
+}
+
+/** Entes: tabla de programas del ente fijado (qué parte de cada uno se transfiere); clic = filtrar el gráfico 3. */
+function pintarBloqueProgramas(enEntes, ente, fijado, programas, prog) {
+  const bloque = $("bloque-programas-ente");
+  bloque.hidden = !enEntes;
+  if (!enEntes) return;
+  const chip = $("filtro-programa"), cont = $("programas-ente"), pista = $("pista-programas-ente");
+  chip.replaceChildren();
+  chip.hidden = !prog;
+  if (!fijado) {
+    $("titulo-programas-ente").textContent = "Programas del ente";
+    pista.textContent = ente ? "Fija este ente (clic en el gráfico 1) para ver qué parte de cada uno de sus programas se transfiere."
+      : "Fija un ente (clic en el gráfico 1 o búsqueda) para ver qué parte de cada uno de sus programas se transfiere y filtrar este gráfico a uno de ellos.";
+    cont.replaceChildren();
+    return;
+  }
+  $("titulo-programas-ente").textContent = `Programas de ${sinCodigo(ente.etiqueta)}: qué parte se transfiere`;
+  pista.textContent = `${programas.length} programas en ${estado.anio}. Total = caps. 1-8 de cada programa; la barra es la parte que va a `
+    + "transferencias corrientes (cap. 4) y de capital (cap. 7). Clic en un programa para ver solo sus transferencias.";
+  if (prog) {
+    const t = document.createElement("span"); t.textContent = `Filtrado al programa ${prog}`;
+    const b = Object.assign(document.createElement("button"), { type: "button", className: "btn", textContent: "Quitar filtro ×" });
+    b.addEventListener("click", () => elegirPrograma(null));
+    chip.append(t, b);
+  }
+  pintarProgramasEnte({ contenedor: cont, filas: programas, activo: prog, alElegir: elegirPrograma });
+}
+function elegirPrograma(prog) {
+  estado.prog = prog || "";
+  escribirEstado(estado);
+  pintarCapitulos();
+  if (prog) desplazarA("card-entidades");
 }
 
 function irAEnte(id) {
-  Object.assign(estado, { dim: "entes", zoom: [], sel: null, foco: id || null });
+  Object.assign(estado, { dim: "entes", zoom: [], sel: null, foco: id || null, prog: "" });
   senalado = null; actualizar(); desplazarA("card-capitulos");
 }
 

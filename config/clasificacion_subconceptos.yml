@@ -1,0 +1,51 @@
+# Clasificación de los subconceptos de los caps. 4 y 7 de los entes (tomo2_entes/4_clasificar.py).
+#
+# El tipo de entidad receptora lo da el CONCEPTO económico (3 primeros dígitos del subconcepto), según la
+# clasificación económica de la CAC. Los tipos, sectores y su orden son los mismos de
+# 5_visualizacion/data/viz_transferencias.csv (pipeline de los Tomos 7 y 8), para que la web los pinte igual.
+# Revisión humana: tomo2_entes/revision_clasificacion.md (todos los subconceptos 2015-2027 con su importe).
+
+tipos:
+  EST:     {tipo: "Estado y sus organismos", sector: "Administración del Estado", sector_orden: 1}
+  ACAC:    {tipo: "Administración de la CAC", sector: "Sector público autonómico", sector_orden: 2}   # NUEVO (decisión del usuario, 2026-12-01): no existe en los Tomos 7 y 8 (la CAC no se transfiere a sí misma)
+  SMCAC:   {tipo: "Sociedades mercantiles públicas de la CAC", sector: "Sector público autonómico", sector_orden: 2}
+  FPCAC:   {tipo: "Fundaciones públicas de la CAC", sector: "Sector público autonómico", sector_orden: 2}
+  OEPCAC:  {tipo: "Otras entidades públicas de la CAC", sector: "Sector público autonómico", sector_orden: 2}
+  UNIV:    {tipo: "Universidades públicas canarias", sector: "Universidades públicas", sector_orden: 3}
+  CAB:     {tipo: "Cabildos insulares y sus entes", sector: "Corporaciones locales", sector_orden: 4}
+  AYTO:    {tipo: "Ayuntamientos y sus entes", sector: "Corporaciones locales", sector_orden: 4}
+  EMP:     {tipo: "Empresas privadas", sector: "Empresas privadas", sector_orden: 5}
+  FAMISFL: {tipo: "Familias e instituciones sin fines de lucro", sector: "Familias e instituciones sin fines de lucro", sector_orden: 6}
+  FUND:    {tipo: "Fundaciones (no públicas de la CAC)", sector: "Familias e instituciones sin fines de lucro", sector_orden: 6}
+
+# concepto (3 dígitos) → tipo. Un concepto que no esté aquí BLOQUEA la clasificación.
+conceptos:
+  "400": EST       # Al Estado, sus OOAA, S.S., sociedades mercantiles, entidades empresariales y otros
+  "410": ACAC      # A la Administración de la Comunidad Autónoma (devoluciones del ente a la CAC)
+  "443": SMCAC     # A sociedades mercantiles públicas de la CAC
+  "446": UNIV      # A universidades (de la CAC)
+  "447": OEPCAC    # A otras entidades públicas de la CAC
+  "448": FPCAC     # A fundaciones públicas de la CAC
+  "450": AYTO      # A ayuntamientos y sus entes públicos
+  "460": CAB       # A cabildos insulares y sus entes públicos
+  "470": EMP       # A empresas privadas
+  "480": FAMISFL   # A familias e instituciones sin fines de lucro. Incluye las recetas farmacéuticas del SCS
+                   # (≈ 7.000 M€ en 2015-2027): se dejan aquí, junto al resto de partidas, para reflejar la
+                   # realidad de la clasificación económica (decisión del usuario, 2026-12-01)
+  "482": FUND      # A fundaciones (las públicas de la CAC van al 448)
+  "743": SMCAC
+  "748": FPCAC
+  "750": AYTO
+  "760": CAB
+  "770": EMP
+  "780": FAMISFL
+
+# Naturaleza (subvención o transferencia): la clasificación económica solo la distingue desde 2019.
+naturaleza:
+  desde: 2019
+  antes: "Sin distinguir"
+  # 1.º por la descripción del subconcepto…
+  por_descripcion: {"Transf": "Transferencia", "Subv": "Subvención"}
+  # 2.º …y si no, por el último dígito (45007 transfer., 45008 subvenc., 40005 transferencias al Estado)
+  por_ultimo_digito: {"1": "Transferencia", "3": "Transferencia", "5": "Transferencia", "7": "Transferencia",
+                      "2": "Subvención", "4": "Subvención", "8": "Subvención"}

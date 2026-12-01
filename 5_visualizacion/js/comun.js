@@ -56,7 +56,7 @@ export const codigoFuncion = (id) => {
 export const sinCodigo = (t) => (t || "").replace(/\s*\([^()]*\)\s*$/, "");
 
 export async function cargarDatos() {
-  const [treemap, series, meta, capitulos, aniosInfo, transferencias] = await Promise.all([
+  const [treemap, series, meta, capitulos, aniosInfo, transferencias, transfEntes, programasEntes, notasEntes] = await Promise.all([
     d3.csv("data/viz_treemap.csv", tipar(NUM_TREEMAP)),
     d3.csv("data/viz_series.csv", tipar(NUM_SERIES)),
     d3.csv("data/viz_meta.csv", tipar(["inicio", "fin"])),
@@ -64,6 +64,10 @@ export async function cargarDatos() {
     d3.csv("data/viz_anios.csv", tipar(["anio", "deflactor", "poblacion", "pib_nominal"])).catch(() => []),
     // opcional: transferencias por tipo de entidad (Tomos 7 y 8, pipeline «transferencias a entidades»); sin él no hay gráfico 3
     d3.csv("data/viz_transferencias.csv", tipar(["anio", "capitulo", "sector_orden", "importe"])).catch(() => []),
+    // opcionales: transferencias de los entes (Tomo 2, módulo tomo2_entes/); sin ellos no hay gráfico 3 en Entes
+    d3.csv("data/viz_transferencias_entes.csv", tipar(["anio", "capitulo", "sector_orden", "importe"])).catch(() => []),
+    d3.csv("data/viz_entes_programas.csv", tipar(["anio"])).catch(() => []),
+    d3.csv("data/viz_entes_notas.csv", tipar(["desde", "hasta"])).catch(() => []),
   ]);
   const infoAnio = new Map(aniosInfo.map((d) => [d.anio, d]));
   const vistaEstructura = [...new Set(treemap.map((d) => d.vista))].find((v) => v && v.startsWith("estructura_")) || "estructura";
@@ -122,6 +126,8 @@ export async function cargarDatos() {
   const idsPrograma = (anio, seccion, programa) => idsPar.get(`${anio}|${seccion}|${programa}`) || { id_estable: null, id_grupo: null };
   for (const t of transferencias) t.id_grupo = idsPrograma(t.anio, t.seccion, t.programa).id_grupo;
   const transfAnio = d3.group(transferencias, (d) => d.anio);
+  const transfEntesAnio = d3.group(transfEntes, (d) => d.anio);
+  const nombreProgramaEnte = new Map(programasEntes.map((d) => [`${d.anio}|${d.id_estable}|${d.programa}`, d.programa_den]));
 
   return {
     treemap, series, meta, anios, ultimo, fases, ventanas, actual, vistaEstructura,
@@ -131,6 +137,16 @@ export async function cargarDatos() {
     hayTransferencias: transferencias.length > 0,
     /** Transferencias del año por (sección, programa, capítulo, tipo de entidad, naturaleza), en euros corrientes. */
     transferenciasDe: (anio) => transfAnio.get(anio) || [],
+    hayTransferenciasEntes: transfEntes.length > 0,
+    /** Transferencias de los entes en el año por (ente, programa, servicio, capítulo, tipo de entidad, naturaleza), en € corrientes. */
+    transferenciasEnteDe: (anio) => transfEntesAnio.get(anio) || [],
+    /** Programas de un ente en el año: [{programa, programa_den, caps: {1: €, …}}] en euros corrientes (viz_capitulos). */
+    programasEnteDe: (anio, id) => (entesPrograma.get(anio) || []).filter((d) => d.id_estable === id).map((d) => ({
+      programa: d.programa, programa_den: nombreProgramaEnte.get(`${anio}|${id}|${d.programa}`) || "",
+      caps: Object.fromEntries([...CAPITULOS, CAPITULO_9].map((c) => [c.n, d[`cap_${c.n}`] || 0])), deflactor: d.deflactor })),
+    /** Notas de un ente que valen para ese año (p. ej. el trasvase del Parlamento desde 2022). */
+    notasEnte: (id, anio) => notasEntes.filter((n) => n.id_estable === id && (!n.desde || n.desde <= anio)
+      && (!n.hasta || anio <= n.hasta)),
     /** {id_estable, id_grupo} del programa en esa sección y año (los proyectos se siguen con ellos). */
     idsPrograma,
     /** Factor a euros constantes del año (el mismo que usan los capítulos). */
