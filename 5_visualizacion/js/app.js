@@ -27,6 +27,8 @@ import {
 const $ = (id) => document.getElementById(id);
 const estado = leerEstado();
 let datos, cfg, seriesPintadas = [], senalado = null, modoComp = "eur", pasos = [];
+let modoSuma = false;                          // gráfico 1: modo «Sumar varias» (no va en la URL; la suma sí, en «suma»)
+let avisoSuma = { texto: "", clave: "" };     // aviso de doble conteo; solo se muestra mientras la suma sea la misma
 const mayuscula = (t) => t[0].toUpperCase() + t.slice(1);
 const desplazarA = (id) => requestAnimationFrame(() => desplazarElemento($(id)));
 iniciarIncrustacion();
@@ -113,10 +115,10 @@ function prepararControles() {
 
 $("filtros").addEventListener("change", (e) => {
   const { name, value, checked } = e.target;
-  if (name === "dim") { estado.dim = value; estado.zoom = []; estado.sel = null; estado.foco = null; estado.seccion = null; estado.prog = ""; }
-  else if (name === "vista") { estado.vista = value; estado.zoom = []; estado.sel = null; estado.foco = null; }
+  if (name === "dim") { estado.dim = value; estado.zoom = []; estado.sel = null; estado.foco = null; estado.seccion = null; estado.prog = ""; estado.suma = []; modoSuma = false; }
+  else if (name === "vista") { estado.vista = value; estado.zoom = []; estado.sel = null; estado.foco = null; estado.suma = []; }
   else if (e.target.id === "anio") estado.anio = value;
-  else if (e.target.id === "social") { estado.social = checked ? "1" : "0"; estado.zoom = []; estado.sel = null; estado.foco = null; }
+  else if (e.target.id === "social") { estado.social = checked ? "1" : "0"; estado.zoom = []; estado.sel = null; estado.foco = null; estado.suma = []; }
   else if (name) estado[name] = value;
   actualizar();
 });
@@ -179,9 +181,10 @@ function pintarPeso() {
   pintarTreemap({ contenedor: $("treemap"), leyenda: $("leyenda-peso"), migas: $("migas"), datos, cfg, estado,
     alZoom: (z) => { estado.zoom = z; senalado = null; actualizar(); },
     alSenalar: (d) => { senalado = d; pintarCapitulos(); },
-    alFijar: (id) => { estado.foco = estado.foco === id ? null : id; estado.prog = ""; senalado = null; pintar(); },
-    alFiltrar: filtrarSeccion });
+    alFijar: (id) => { estado.foco = estado.foco === id ? null : id; estado.prog = ""; estado.suma = []; senalado = null; pintar(); },
+    alFiltrar: filtrarSeccion, seleccion: new Set(estado.suma), modoSuma, alSumar: sumarPartida });
   pintarBarraFoco();
+  pintarResumenSuma();
   const filas = filasVisibles(datos, cfg, estado).sort((a, b) => b.importe - a.importe);
   const cols = cfg.nombre === "programas" ? [...COLS_PESO.slice(0, 2), { titulo: "Sección", valor: nombreSeccionDe },
     ...COLS_PESO.slice(2, 4),
@@ -270,6 +273,34 @@ function pintarBarraFoco() {
     chip.append(sw, t, x);
     cont.append(chip);
   }
+  // «Sumar varias»: con el modo activado, cada clic en el gráfico añade o quita la partida de la suma
+  const bSuma = Object.assign(document.createElement("button"), { type: "button",
+    className: `btn btn-suma${modoSuma ? " activo" : ""}`, textContent: modoSuma ? "✓ Sumando: clic para terminar" : "Sumar varias" });
+  bSuma.setAttribute("aria-pressed", modoSuma);
+  bSuma.title = modoSuma ? "Termina el modo suma (la suma se mantiene)" : "Activa el modo suma: cada clic en el gráfico añade o quita una partida";
+  bSuma.addEventListener("click", () => {
+    modoSuma = !modoSuma;
+    if (modoSuma && estado.foco && !estado.suma.length) { estado.suma = [estado.foco]; estado.foco = null; }   // la fijada abre la suma
+    senalado = null; pintar();
+  });
+  cont.append(bSuma);
+  if (estado.suma.length) {
+    const porId = new Map(filas.map((d) => [d.id_estable, d]));
+    for (const id of estado.suma) {
+      const d = porId.get(id);
+      const chip = document.createElement("span"); chip.className = "chip foco suma";
+      const tx = document.createElement("span"); tx.className = "t"; tx.textContent = d ? d.etiqueta : `${id} (no está en ${estado.anio})`;
+      const x = document.createElement("button"); x.type = "button"; x.textContent = "×";
+      x.setAttribute("aria-label", `Quitar ${d ? d.etiqueta : id} de la suma`);
+      x.addEventListener("click", () => { estado.suma = estado.suma.filter((s) => s !== id); pintar(); });
+      chip.append(tx, x);
+      cont.append(chip);
+    }
+    const vaciar = Object.assign(document.createElement("button"), { type: "button", className: "btn btn-vaciar", textContent: "Vaciar suma" });
+    vaciar.addEventListener("click", () => { estado.suma = []; pintar(); });
+    cont.append(vaciar);
+    return;
+  }
   const fijada = estado.foco && filas.find((d) => d.id_estable === estado.foco);
   if (fijada) {
     const chip = document.createElement("span"); chip.className = "chip foco";
@@ -286,6 +317,100 @@ function pintarBarraFoco() {
   }
 }
 
+/* ---------- gráfico 1, «Sumar varias»: suma de partidas elegidas (absoluta y relativa) */
+/** Filas del año de las partidas de la suma, en su orden, y las que no están este año (o fuera del filtro). */
+function filasSuma() {
+  const porId = new Map(filasBuscables().map((d) => [d.id_estable, d]));
+  return { filas: estado.suma.map((id) => porId.get(id)).filter(Boolean), faltan: estado.suma.filter((id) => !porId.has(id)) };
+}
+
+/** Añade o quita una partida. En Funciones no se suma a la vez una función y una de sus subfunciones (doble conteo). */
+function sumarPartida(id) {
+  let aviso = "";
+  if (estado.suma.includes(id)) estado.suma = estado.suma.filter((s) => s !== id);
+  else {
+    const filas = filasBuscables();
+    const d = filas.find((x) => x.id_estable === id);
+    if (d && cfg.capas) {
+      const campo = cfg.capas[1].campo, esSub = d.dimension === cfg.capas[1].dim;
+      const choca = (x) => (esSub ? x.dimension === cfg.capas[0].dim && x.etiqueta === d[campo]
+        : x.dimension === cfg.capas[1].dim && x[campo] === d.etiqueta);
+      const fuera = filas.filter((x) => estado.suma.includes(x.id_estable) && choca(x));
+      if (fuera.length) {
+        estado.suma = estado.suma.filter((s) => !fuera.some((x) => x.id_estable === s));
+        aviso = `Se ha quitado ${fuera.map((x) => x.etiqueta).join(", ")}: ${esSub ? "es la función que contiene" : "está dentro de"} `
+          + `${d.etiqueta}, y sumar las dos contaría dos veces el mismo gasto.`;
+      }
+    }
+    estado.suma = [...estado.suma, id];
+  }
+  avisoSuma = { texto: aviso, clave: estado.suma.join("~") };
+  estado.foco = null; estado.prog = ""; senalado = null;
+  pintar();
+}
+
+function pintarResumenSuma() {
+  const cont = $("suma-peso");
+  cont.replaceChildren();
+  cont.hidden = !estado.suma.length;
+  if (cont.hidden) return;
+  const { filas, faltan } = filasSuma();
+  const total = d3.sum(filas, (d) => d.importe);
+  const conVar = filas.filter((d) => varAbs(d) != null);
+  const va = d3.sum(conVar, (d) => varAbs(d));
+  const baseVar = d3.sum(conVar, (d) => d.importe) - va;
+  const pesoTotal = d3.sum(filas, (d) => d.peso_total_pct || 0);
+  const visibles = filasVisibles(datos, cfg, estado);
+  const todasVisibles = filas.every((d) => visibles.some((v) => v.id_estable === d.id_estable));
+  const totalVisible = d3.sum(visibles, (d) => d.importe);
+  const h = document.createElement("h3");
+  if (!filas.length) {
+    h.textContent = `Ninguna de las partidas sumadas está en ${estado.anio}`;
+    const p = document.createElement("p"); p.className = "nota-caps";
+    p.textContent = `Las ${faltan.length} partida(s) de la suma no existen este año${filtroSeccion(cfg, estado) ? " o quedan fuera del filtro de sección" : ""}. `
+      + "Cambia de año para verlas o vacía la suma; la composición por años del gráfico 2 sí las sigue.";
+    cont.append(h, p);
+    return;
+  }
+  h.textContent = `Suma de ${filas.length} ${filas.length === 1 ? cfg.singular : cfg.unidad} en ${estado.anio}`;
+  const cifras = document.createElement("div"); cifras.className = "suma-cifras";
+  const dato = (k, v, signo) => {
+    const s = document.createElement("span");
+    const b = document.createElement("b"); b.textContent = v; if (signo) b.className = signo;
+    s.append(b, document.createTextNode(` ${k}`)); cifras.append(s);
+  };
+  dato(preciosTxt(), fmt.meur(total));
+  dato(`(${fmt.var(baseVar > 0 ? (100 * va) / baseVar : null)}) frente a ${+estado.anio - 1}`, fmt.meurSigno(va), tono(va));
+  dato(`del total de ${cfg.art} ${cfg.unidad}`, fmt.pct(pesoTotal, 2));
+  if (todasVisibles && totalVisible > 0 && filas.length) dato("de lo visible en el gráfico", fmt.pct((100 * total) / totalVisible, 2));
+  const tabla = document.createElement("table"); tabla.className = "tabla-suma";
+  const cab = tabla.createTHead().insertRow();
+  for (const [tt, n] of [["Partida", false], ["Importe", true], ["% del total", true], ["Parte de la suma", false]]) {
+    const th = document.createElement("th"); th.scope = "col"; th.textContent = tt; if (n) th.className = "n"; cab.append(th);
+  }
+  const tb = tabla.createTBody();
+  for (const d of [...filas].sort((a, b) => b.importe - a.importe)) {
+    const tr = tb.insertRow();
+    tr.insertCell().textContent = d.etiqueta;
+    for (const v of [fmt.meur(d.importe), fmt.pct(d.peso_total_pct, 2)]) { const td = tr.insertCell(); td.className = "n"; td.textContent = v; }
+    const td = tr.insertCell();
+    const parte = total > 0 ? (100 * d.importe) / total : 0;
+    const barra = document.createElement("span"); barra.className = "barra-prog"; barra.setAttribute("aria-hidden", "true");
+    const s = document.createElement("span"); s.style.width = `${Math.max(1, parte)}%`; s.style.background = paleta().series[0];
+    barra.append(s);
+    const txt = document.createElement("span"); txt.className = "pct-prog"; txt.textContent = fmt.pct(parte);
+    td.append(barra, txt);
+  }
+  const notas = [];
+  if (avisoSuma.texto && avisoSuma.clave === estado.suma.join("~")) notas.push(avisoSuma.texto);
+  if (conVar.length < filas.length) notas.push(`La variación interanual deja fuera ${filas.length - conVar.length} partida(s) sin dato comparable con ${+estado.anio - 1}.`);
+  if (faltan.length) notas.push(`${faltan.length} partida(s) de la suma no están en ${estado.anio}${filtroSeccion(cfg, estado) ? " o quedan fuera del filtro de sección" : ""}: no se suman.`);
+  if (estado.dim === "entes") notas.push("Los entes no se suman a la Administración general: se financian con sus transferencias.");
+  notas.push(modoSuma ? "Modo suma activado: clic en el gráfico para añadir o quitar partidas." : "Los gráficos 2 y 3 muestran esta suma.");
+  const nota = document.createElement("p"); nota.className = "nota-caps"; nota.textContent = notas.join(" ");
+  cont.append(h, cifras, tabla, nota);
+}
+
 /* ---------- donut de capítulos: lo señalado (ratón) › lo fijado (clic o buscador) › todo lo visible */
 function pintarCapitulos() {
   if (!datos || estado.tab !== "peso") return;
@@ -293,13 +418,16 @@ function pintarCapitulos() {
   card.hidden = !datos.hayCapitulos;
   if (!datos.hayCapitulos) return;
   const visibles = filasVisibles(datos, cfg, estado);
-  const fijada = estado.foco && filasBuscables().find((d) => d.id_estable === estado.foco);
-  const objeto = senalado || fijada || null;
-  const filas = objeto ? [objeto] : visibles;
+  const enSuma = estado.suma.length ? filasSuma().filas : [];
+  const suma = enSuma.length ? enSuma : null;          // «Sumar varias»: manda sobre lo señalado y lo fijado (si alguna existe este año)
+  const fijada = !suma && estado.foco && filasBuscables().find((d) => d.id_estable === estado.foco);
+  const objeto = suma ? null : senalado || fijada || null;
+  const filas = suma || (objeto ? [objeto] : visibles);
   const zoom = zoomEfectivo(cfg, estado);
   const sec = nombreFiltroSeccion(cfg, estado);
   const social = cfg.social && estado.social === "1";
-  const nombre = objeto ? objeto.etiqueta
+  const nombre = suma ? `la suma de ${suma.length} ${suma.length === 1 ? cfg.singular : cfg.unidad}`
+    : objeto ? objeto.etiqueta
     : zoom.length ? zoom[zoom.length - 1] + (sec ? ` (programas de ${sec})` : "")
       : sec ? `los programas${social ? " de gasto social" : ""} de ${sec}`
         : social ? "los programas de gasto social"
@@ -307,7 +435,8 @@ function pintarCapitulos() {
   $("titulo-donut").textContent = `¿En qué tipo de gasto? Capítulos de ${nombre}`;
   const anio = +estado.anio;
   $("sub-donut").textContent = `${anio}${datos.fases.get(anio) === "proyecto" ? " (Proyecto)" : ""} · ${preciosTxt()} · `
-    + (senalado ? "partida señalada" : fijada ? "partida fijada (× arriba para quitarla)" : `suma de ${visibles.length} partidas visibles`);
+    + (suma ? "partidas elegidas con «Sumar varias» (× arriba para quitarlas)"
+      : senalado ? "partida señalada" : fijada ? "partida fijada (× arriba para quitarla)" : `suma de ${visibles.length} partidas visibles`);
   const ficha = $("ficha-donut");
   ficha.replaceChildren();
   if (objeto) {
@@ -318,7 +447,7 @@ function pintarCapitulos() {
       s.append(b); ficha.append(s);
     }
   } else {
-    const total = d3.sum(visibles, (d) => d.importe), va = d3.sum(visibles, (d) => varAbs(d) || 0);
+    const total = d3.sum(filas, (d) => d.importe), va = d3.sum(filas, (d) => varAbs(d) || 0);
     for (const [k, v, signo] of [["Importe", fmt.meur(total)], ["Var. interanual de las partidas comparables", fmt.meurSigno(va), tono(va)]]) {
       const s = document.createElement("span"); s.append(document.createTextNode(`${k}: `));
       const b = document.createElement("b"); b.textContent = signo ? `${signo === "pos" ? "▲" : "▼"} ${v}` : v;
@@ -497,15 +626,25 @@ function irAEnte(id) {
 /** Composición por capítulos en cada año: de la partida señalada o fijada, o de lo visible con los mismos filtros. */
 function pintarComposicionAnual(objeto) {
   const vista = cfg.vistas ? estado.vista : cfg.vistaFija;
+  const suma = estado.suma.length ? new Set(estado.suma) : null;
   const serie = datos.anios.map((a) => {
     if (objeto) return { anio: a, caps: datos.capitulos(cfg.capDim(objeto), vista, a, objeto.id_estable, estado.precios) };
+    if (suma) {          // «Sumar varias»: las mismas partidas (id estable) en cada año
+      const e = { ...estado, anio: String(a), zoom: [] };
+      const base = cfg.capas ? [...filasTreemap(datos, cfg, e), ...datos.treemap.filter((d) => d.dimension === cfg.capas[1].dim
+        && d.vista === cfg.vistaFija && d.anio === a && d.precios === estado.precios && d.importe > 0)] : filasTreemap(datos, cfg, e);
+      const filas = base.filter((d) => suma.has(d.id_estable));
+      return { anio: a, caps: filas.length ? sumarCapitulos(datos, cfg, estado, filas).caps : null };
+    }
     const filas = filasVisibles(datos, cfg, { ...estado, anio: String(a) });
     return { anio: a, caps: filas.length ? sumarCapitulos(datos, cfg, estado, filas).caps : null };
   });
   pintarComposicion({ contenedor: $("composicion"), serie, anioSel: +estado.anio, modo: modoComp, fases: datos.fases,
     alElegirAnio: (a) => { estado.anio = String(a); senalado = null; actualizar(); } });
   $("nota-composicion").textContent = `${preciosTxt()[0].toUpperCase()}${preciosTxt().slice(1)} · caps. 1-8 · * Proyecto · `
-    + (objeto ? "misma partida en cada año (huecos: años sin ella)" : "suma de lo visible en cada año, con los mismos filtros"
+    + (objeto ? "misma partida en cada año (huecos: años sin ella)"
+      : estado.suma.length ? "las mismas partidas sumadas en cada año (huecos: años sin ninguna)"
+      : "suma de lo visible en cada año, con los mismos filtros"
       + (!objeto && filtroSeccion(cfg, estado) ? " (en cada año, los programas que esa sección gestiona ese año)" : ""))
     + " · clic en una columna para ver ese año.";
 }

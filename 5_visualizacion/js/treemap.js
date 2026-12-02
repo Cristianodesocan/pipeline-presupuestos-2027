@@ -2,7 +2,9 @@
    Área = importe. Color: categoría (función, sección, sección del programa, tipo de ente) o Δ peso en la ventana del
    gobierno actual (escala divergente centrada en 0). 2px de separación en el color de la superficie; etiquetas solo si caben.
    Señalar una celda (ratón o foco) avisa al donut de capítulos; clic la fija (o amplía, si es una función).
-   En programas, la leyenda filtra: clic en una sección deja solo sus programas (y el donut y su composición los siguen). */
+   En programas, la leyenda filtra: clic en una sección deja solo sus programas (y el donut y su composición los siguen).
+   Modo «Sumar varias»: cada clic añade o quita la partida de la suma (alSumar) en vez de fijarla o ampliar; las partidas
+   de la suma (seleccion) se resaltan como la fijada. */
 /* global d3 */
 import {
   anchoTexto, claveCategoria, fmt, mostrarTooltip, moverTooltip, ocultarTooltip, paleta, tintaSobre, tono, varAbs, VARIAS,
@@ -118,7 +120,10 @@ export function filasDetalle(d, datos, cfg, estado) {
   return filas;
 }
 
-export function pintarTreemap({ contenedor, leyenda, migas, datos, cfg, estado, alZoom, alSenalar, alFijar, alFiltrar }) {
+export function pintarTreemap({ contenedor, leyenda, migas, datos, cfg, estado, alZoom, alSenalar, alFijar, alFiltrar,
+  seleccion = null, modoSuma = false, alSumar = null }) {
+  // partidas resaltadas: las de la suma o, si no hay suma, la fijada
+  const marcados = seleccion && seleccion.size ? seleccion : new Set(estado.foco ? [estado.foco] : []);
   const pal = paleta();
   const zoom = zoomEfectivo(cfg, estado);
   const filas = filasVisibles(datos, cfg, estado);
@@ -157,12 +162,15 @@ export function pintarTreemap({ contenedor, leyenda, migas, datos, cfg, estado, 
     if (sec && enLeyenda.size) leyendaCompleta(); else leyenda.replaceChildren();
     return;
   }
-  const activar = (n) => (ampliaHoja ? alZoom([...zoom, n.data.etiqueta]) : alFijar(n.data.id_estable));
+  const activar = (n) => (modoSuma && alSumar ? alSumar(n.data.id_estable)
+    : ampliaHoja ? alZoom([...zoom, n.data.etiqueta]) : alFijar(n.data.id_estable));
+  const accion = modoSuma ? "añadir o quitar de la suma" : ampliaHoja ? "ver sus subfunciones" : "fijar en capítulos";
 
   // móvil (vertical): en un treemap estrecho la mayoría de celdas no tiene sitio para su nombre; se dibuja la misma
   // información como lista de barras ordenada, con nombre y peso en cada fila y los mismos toques (ampliar o fijar)
   if (contenedor.clientWidth < 640) {
-    pintarListaMovil({ contenedor, filas, escala, estado, zoom, nivel: nivelesRestantes[0], ampliaHoja, pal,
+    pintarListaMovil({ contenedor, filas, escala, estado, zoom, nivel: nivelesRestantes[0], ampliaHoja: ampliaHoja && !modoSuma,
+      pal, marcados,
       alGrupo: (g) => alZoom([...zoom, g]), alHoja: (d) => activar({ data: d }) });
     // la leyenda solo hace falta si el color no lo explica ya la propia fila: Δ peso, o programas (color = su sección,
     // y la leyenda sirve además de filtro); en secciones el color es el nombre de la fila y en entes, el encabezado de su grupo
@@ -207,12 +215,14 @@ export function pintarTreemap({ contenedor, leyenda, migas, datos, cfg, estado, 
       .on("keydown", (e, n) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); alZoom([...zoom, n.data.grupo]); } });
   }
 
-  const hayFoco = estado.foco && filas.some((d) => d.id_estable === estado.foco);
+  const hayFoco = filas.some((d) => marcados.has(d.id_estable));
   const hojas = svg.selectAll("g.hoja").data(jerarquia.leaves()).join("g").attr("class", "hoja")
     .attr("transform", (n) => `translate(${n.x0},${n.y0})`).attr("tabindex", 0).attr("role", "button")
     .attr("aria-label", (n) => `${n.data.etiqueta}: ${fmt.meur(n.data.importe)}, ${fmt.pct(n.data.peso_total_pct, 1)} del total. `
-      + (ampliaHoja ? "Intro para ver sus subfunciones." : "Intro para fijarla en el gráfico de capítulos."))
-    .style("cursor", "pointer").attr("opacity", (n) => (hayFoco && n.data.id_estable !== estado.foco ? 0.5 : 1));
+      + (modoSuma ? `Intro para ${marcados.has(n.data.id_estable) ? "quitarla de" : "añadirla a"} la suma.`
+        : ampliaHoja ? "Intro para ver sus subfunciones." : "Intro para fijarla en el gráfico de capítulos."))
+    .attr("aria-pressed", (n) => (modoSuma ? marcados.has(n.data.id_estable) : null))
+    .style("cursor", "pointer").attr("opacity", (n) => (hayFoco && !marcados.has(n.data.id_estable) ? 0.5 : 1));
   hojas.append("rect").attr("width", (n) => Math.max(0, n.x1 - n.x0)).attr("height", (n) => Math.max(0, n.y1 - n.y0))
     .attr("rx", 4).attr("fill", (n) => escala.color(n.data));
   hojas.each(function (n) {
@@ -225,9 +235,8 @@ export function pintarTreemap({ contenedor, leyenda, migas, datos, cfg, estado, 
     if (h >= 50) g.append("text").attr("x", 6).attr("y", 37).attr("fill", tinta).style("font", "400 13px Inter")
       .style("opacity", 0.9).text(fmt.pct(d.peso_total_pct, 1));
   });
-  // contorno de la partida fijada: anillo de superficie + trazo fuerte, encima de todo
-  if (hayFoco) {
-    const n = jerarquia.leaves().find((h) => h.data.id_estable === estado.foco);
+  // contorno de la partida fijada (o de las de la suma): anillo de superficie + trazo fuerte, encima de todo
+  for (const n of jerarquia.leaves().filter((h) => marcados.has(h.data.id_estable))) {
     const marco = svg.append("g").attr("pointer-events", "none").attr("transform", `translate(${n.x0},${n.y0})`);
     marco.append("rect").attr("x", -1).attr("y", -1).attr("width", n.x1 - n.x0 + 2).attr("height", n.y1 - n.y0 + 2).attr("rx", 5)
       .attr("fill", "none").attr("stroke", pal.surface).attr("stroke-width", 4);
@@ -240,7 +249,7 @@ export function pintarTreemap({ contenedor, leyenda, migas, datos, cfg, estado, 
     const d = n.data;
     const ruta = d.dimension === "funcion" ? "" : `${d.nivel_1 || ""}${d.nivel_2 ? " › " + d.nivel_2 : ""} · `;
     mostrarTooltip(e, d.etiqueta, filasDetalle(d, datos, cfg, estado),
-      `${ruta}comparabilidad: ${d.comparabilidad || "—"} · ${ampliaHoja ? "clic: ver sus subfunciones" : "clic: fijar en capítulos"}`);
+      `${ruta}comparabilidad: ${d.comparabilidad || "—"} · clic: ${accion}`);
     alSenalar(d);
   }).on("pointermove", moverTooltip)
     .on("pointerleave blur", function () { d3.select(this).select("rect").attr("stroke", null); ocultarTooltip(); alSenalar(null); })
@@ -313,12 +322,12 @@ let listaAbierta = "";      // clave de la lista que el usuario ha desplegado en
 
 /** Devuelve el modo pintado: «hojas» (partidas sueltas), «agrupada» (partidas bajo el encabezado de su grupo, como el
     treemap de escritorio) o «grupos» (una fila por grupo, si hay demasiadas partidas: p. ej. los 140 programas). */
-function pintarListaMovil({ contenedor, filas, escala, estado, zoom, nivel, ampliaHoja, pal, alGrupo, alHoja }) {
+function pintarListaMovil({ contenedor, filas, escala, estado, zoom, nivel, ampliaHoja, pal, marcados, alGrupo, alHoja }) {
   const clave = [estado.dim, estado.vista, estado.anio, estado.precios, estado.social, estado.seccion, ...zoom].join("|");
   const delta = escala.tipo === "delta";
   const colorDe = (l) => { const c = new Set(l.map((d) => escala.color(d))); return c.size === 1 ? [...c][0] : null; };
   const hoja = (d) => ({ nombre: d.etiqueta, importe: d.importe, peso: d.peso_total_pct, color: escala.color(d), d,
-    foco: estado.foco === d.id_estable, ir: ampliaHoja, sub: fmt.meur(d.importe), alTocar: () => alHoja(d),
+    foco: marcados.has(d.id_estable), ir: ampliaHoja, sub: fmt.meur(d.importe), alTocar: () => alHoja(d),
     aria: `${d.etiqueta}: ${fmt.meur(d.importe)}, ${fmt.pct(d.peso_total_pct, 1)} del total. `
       + (ampliaHoja ? "Toca para ver sus subfunciones." : "Toca para fijarla en el gráfico de capítulos.") });
   const grupos = nivel ? [...d3.group(filas, (d) => d[nivel] ?? "—")].map(([g, l]) => ({ g, l, importe: d3.sum(l, (d) => d.importe),

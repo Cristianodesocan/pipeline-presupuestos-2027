@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/odesocan.css?v=e00d168dee">
+  <link rel="stylesheet" href="css/odesocan.css?v=b34b118708">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 </head>
 <body>
@@ -104,6 +104,7 @@
         <nav class="migas" id="migas" aria-label="Nivel del treemap"></nav>
         <div class="lienzo" id="treemap"><div class="cargando">Cargando datos…</div></div>
         <div id="leyenda-peso"></div>
+        <div class="sub-bloque suma-peso" id="suma-peso" hidden aria-live="polite"></div>
         <div class="tabla-wrap" id="tabla-peso" hidden></div>
         <figcaption id="pie-peso">Fuente: Tomo 3 «Resúmenes» de los Presupuestos Generales de la CAC. Elaboración propia, ODESOCAN.</figcaption>
       </figure>
@@ -238,6 +239,9 @@
     <aside class="notas" id="notas">
       <b>Cómo leer estos datos</b>
       <ul>
+        <li><strong>Sumar varias (gráfico 1)</strong>: con el botón «Sumar varias», cada clic añade o quita una partida. Debajo del gráfico aparece
+          su suma (en euros, variación interanual, % del total y parte de cada partida), y los gráficos 2 y 3 pasan a esa suma. En Funciones no se
+          suman a la vez una función y una de sus subfunciones, para no contar dos veces el mismo gasto.</li>
         <li><strong>Entes, pestaña Evolución (gráfico 6)</strong>: los programas del ente elegido en el gráfico 5 (o en su selector), entre los mismos dos años.
           Un programa que cambia de organismo se compara con su importe en el anterior y se etiqueta («Viene del ICHH en 2026»; en el Parlamento,
           «Trasvase: sección 01 de la CAC hasta 2021»). Los que no existían o dejan de existir se marcan como <strong>nuevo</strong> o <strong>desaparece</strong>,
@@ -277,10 +281,10 @@
   <div class="tooltip" id="tooltip" role="status" aria-live="polite" hidden></div>
   <!-- versiones:inicio -->
   <script type="importmap">
-  {"imports": {"./js/buscador.js": "./js/buscador.js?v=8fb521af54", "./js/comun.js": "./js/comun.js?v=8dc7e8d585", "./js/donut.js": "./js/donut.js?v=6dba127fe9", "./js/entidades.js": "./js/entidades.js?v=32ad3b1e5f", "./js/estado.js": "./js/estado.js?v=141c54fd9d", "./js/flujo.js": "./js/flujo.js?v=fd209c67b7", "./js/incrustar.js": "./js/incrustar.js?v=02a391780a", "./js/lineas.js": "./js/lineas.js?v=46febe93c5", "./js/programas_ente.js": "./js/programas_ente.js?v=21041fa2ac", "./js/ranking.js": "./js/ranking.js?v=685b387b71", "./js/recorrido.js": "./js/recorrido.js?v=069e4b0f4d", "./js/treemap.js": "./js/treemap.js?v=95cd04cb2a"}}
+  {"imports": {"./js/buscador.js": "./js/buscador.js?v=8fb521af54", "./js/comun.js": "./js/comun.js?v=8dc7e8d585", "./js/donut.js": "./js/donut.js?v=6dba127fe9", "./js/entidades.js": "./js/entidades.js?v=32ad3b1e5f", "./js/estado.js": "./js/estado.js?v=a31dba3c52", "./js/flujo.js": "./js/flujo.js?v=fd209c67b7", "./js/incrustar.js": "./js/incrustar.js?v=02a391780a", "./js/lineas.js": "./js/lineas.js?v=46febe93c5", "./js/programas_ente.js": "./js/programas_ente.js?v=21041fa2ac", "./js/ranking.js": "./js/ranking.js?v=685b387b71", "./js/recorrido.js": "./js/recorrido.js?v=069e4b0f4d", "./js/treemap.js": "./js/treemap.js?v=7b0eeb119e"}}
   </script>
   <!-- versiones:fin -->
-  <script type="module" src="js/app.js?v=01f33f4388"></script>
+  <script type="module" src="js/app.js?v=f1e12bccdf"></script>
   <script>
     // Con doble clic (file://) el navegador no ejecuta módulos ni lee data/*.csv: avisar en vez de quedarse en blanco.
     if (!/^https?:$/.test(location.protocol)) {
