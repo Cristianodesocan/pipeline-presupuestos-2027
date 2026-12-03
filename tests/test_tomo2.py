@@ -445,3 +445,18 @@ def test_serie_programas_etiquetas(serie_prog):
     assert not meta.loc["ESCS_2015|312F", "fondos_ue"]
     assert meta.loc["EISTA_2015|462A", "renombrado"] and not meta.loc["ESCS_2015|312F", "renombrado"]
     assert meta.loc["EISTA_2015|912A", "anios"] < meta.loc["EISTA_2015|912A", "ultimo_anio"] - meta.loc["EISTA_2015|912A", "primer_anio"] + 1
+
+
+def test_documentos_vigentes_solo_tomo3_por_defecto(tmp_path, monkeypatch):
+    """El manifiesto es compartido: el extractor del Tomo 3 no debe recibir los Tomos 2 (KeyError al leer su índice)."""
+    import json
+    pdf = tmp_path / "x.pdf"
+    pdf.write_bytes(b"%PDF")
+    regs = [{"anio": 2027, "fase": "proyecto", "tomo": t, "evento": "nuevo", "fichero": str(pdf), "sha256": "ab"} for t in (2, 3)]
+    m = tmp_path / "manifest.jsonl"
+    m.write_text("\n".join(json.dumps(r) for r in regs), encoding="utf-8")
+    monkeypatch.setattr(manifest, "MANIFEST", m)
+    monkeypatch.setattr(manifest, "RAIZ", tmp_path)
+    assert [d["tomo"] for d in manifest.documentos_vigentes()] == [3]
+    assert [d["tomo"] for d in manifest.documentos_vigentes(2)] == [2]
+    assert sorted(d["tomo"] for d in manifest.documentos_vigentes(None)) == [2, 3]

@@ -39,6 +39,8 @@ def vigente(anio: int, fase: str, tomo: int = 3) -> dict | None:
     return None
 
 
-def documentos_vigentes() -> list[dict]:
-    claves = sorted({(r["anio"], r["fase"], r["tomo"]) for r in leer_manifest()})
+def documentos_vigentes(tomo: int | None = 3) -> list[dict]:
+    """Documentos vigentes de un tomo (por defecto el 3; None = todos). El manifiesto es compartido: el módulo
+    tomo2_entes/ registra en él los Tomos 2, que el extractor y el validador del Tomo 3 no deben leer."""
+    claves = sorted({(r["anio"], r["fase"], r["tomo"]) for r in leer_manifest() if tomo is None or r["tomo"] == tomo})
     return [d for d in (vigente(*k) for k in claves) if d]
