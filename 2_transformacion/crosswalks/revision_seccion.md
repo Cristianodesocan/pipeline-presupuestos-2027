@@ -1,6 +1,6 @@
 # Revisión del crosswalk · seccion
 
-Generado 2026-10-30T13:07:12+00:00 por `crosswalks.py`.
+Generado 2026-12-03T10:03:08+00:00 por `crosswalks.py`.
 
 ## Resumen
 
@@ -9,19 +9,19 @@ Generado 2026-10-30T13:07:12+00:00 por `crosswalks.py`.
 | auto | identico | 163 |
 | auto | renombrado | 4 |
 | pendiente | recodificado | 1 |
-| pendiente | renombrado | 10 |
+| pendiente | renombrado | 9 |
 | sin_enlace | extinguido | 2 |
 | sin_enlace | nuevo_sin_origen | 3 |
 | sin_enlace | reutilizado | 1 |
+| validado | renombrado | 1 |
 
-## Enlaces pendientes de revisión (11)
+## Enlaces pendientes de revisión (10)
 
 Para decidir, copia la fila de `xwalk_seccion_propuesto.csv` a `xwalk_seccion_validado.csv` con `decision=aceptar` o `rechazar`.
 
 | Año | Origen | → Destino | Tipo | Score | s_imp | s_nom | Inicial t-1 (M€) | Ajustado t (M€) |
 |---|---|---|---|---|---|---|---|---|
 | 2024 | `18` EDUCACIÓN, UNIVERSIDADES, CULTURA Y DEPORTES | `18` EDUCAC.,FORMAC.PROFESIONAL,ACTIVID.FÍSICA Y DEPORT | renombrado | 0.8133 | 0.861 | 0.6452 | 2.327,71 | 2.004,20 |
-| 2020 | `23` EMPLEO, POLÍTICAS SOCIALES Y VIVIENDA | `23` DERECHOS SOCIALES, IGUALDAD, DIVERSIDAD Y JUVENTUD | renombrado | 0.7484 | 0.7742 | 0.5714 | 609,33 | 471,73 |
 | 2024 | `08` ADMONES. PÚBLICAS, JUSTICIA Y SEGURIDAD | `17` UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA | recodificado | 0.6094 | 0.9739 | 0.4889 | 405,96 | 395,38 |
 | 2020 | `08` CONSEJERÍA DE PRESIDENCIA, JUSTICIA E IGUALDAD | `08` CONSEJ. ADMONES. PÚBLICAS, JUSTICIA Y SEGURIDAD | renombrado | 0.8273 | 0.9211 | 0.6078 | 257,00 | 277,27 |
 | 2024 | `08` ADMONES. PÚBLICAS, JUSTICIA Y SEGURIDAD | `08` CONSEJ. PRESIDENCIA, ADMONES. PÚBL.,JUSTICIA Y SEG | renombrado | 0.814 | 0.6815 | 0.878 | 405,96 | 276,64 |

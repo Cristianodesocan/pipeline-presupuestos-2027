@@ -1,6 +1,6 @@
 # ¿Qué suele pasar en los presupuestos preelectorales?
 
-Generado 2026-10-30T13:07:41+00:00 por `analisis_preelectoral.py`. Serie oficial 2015-2027 (Ley; 2027: Proyecto), euros constantes de 2025. Presupuestos electorales observables: 2019, 2023, 2027.
+Generado 2026-12-03T10:03:32+00:00 por `analisis_preelectoral.py`. Serie oficial 2015-2027 (Ley; 2027: Proyecto), euros constantes de 2025. Presupuestos electorales observables: 2019, 2023, 2027.
 
 ## Resumen
 
@@ -22,12 +22,12 @@ Partidas (consejerías y subfunciones) con el mismo signo de anomalía en todos 
 |---|---|---|---|---|---|
 | consejeria | TRANSFERENCIAS A CORPORACIONES LOCALES (20) | se acentúa | 145,5 | 8,1 | 0,02 |
 | subfuncion | Transferencias a Corporaciones Locales (942) | se acentúa | 145,5 | 8,1 | 0,02 |
-| consejeria | DEUDA PÚBLICA (05) | se acentúa | 52,4 | 49,3 | 0,08 |
 | subfuncion | Deuda Pública (951) | se acentúa | 52,4 | 49,3 | 0,08 |
+| consejeria | DEUDA PÚBLICA (05) | se acentúa | 52,4 | 49,3 | 0,08 |
 | subfuncion | Promoción del Empleo (241) | se acentúa | 23,6 | 19,0 | 0,02 |
 | subfuncion | Administración General de Economía y Hacienda (923) | se contrae | -53,4 | -35,0 | 0,01 |
-| consejeria | HACIENDA Y RELACIONES CON LA UNIÓN EUROPEA (10) | se contrae | -62,0 | -20,7 | 0,01 |
-| consejeria | TRANSICIÓN ECOLÓGICA Y ENERGÍA (12) | se contrae | -289,1 | -39,2 | 0,05 |
+| consejeria | HACIENDA Y RELACIONES CON LA UNIÓN EUROPEA (10) | se contrae | -62,9 | -21,0 | 0,01 |
+| consejeria | TRANSICIÓN ECOLÓGICA Y ENERGÍA (12) | se contrae | -289,3 | -39,3 | 0,05 |
 
 
 ## 1. El tamaño del presupuesto
@@ -103,20 +103,20 @@ Anomalía = diferencial del año electoral frente a la media de los tres presupu
 |---|---|---|---|---|---|---|---|---|---|
 | DEUDA PÚBLICA (05) | 10,8 | -9,7 | 127,6 | 23,6 | 9,5 | 38,4 | 1,20 | 0,08 / 0,44 | se acentúa |
 | TRANSFERENCIAS A CORPORACIONES LOCALES (20) | 10,5 | 84,0 | 12,3 | 43,5 | 1,3 | 18,1 | 8,42 | 0,02 / 0,29 | se acentúa |
-| BIENESTAR SOC,IGUALDAD,JUVENT.,INFANCIA Y FAMILIAS (23) | 4,4 | 57,4 | -1,4 | 14,5 | 17,8 | 144,0 | 8,25 | 0,07 / 0,44 | mixto |
-| TURISMO Y EMPLEO (16) | 29,2 | 34,2 | 6,5 | 19,6 | -20,6 | -67,1 | 1,64 | 0,29 / 0,78 | mixto |
-| UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA (17) | 4,1 | -10,1 | 0,3 | -5,1 | 2,9 | -8,4 | 3,49 | 0,14 / 0,56 | se acentúa |
-| AGRICULTURA,GANADERÍA,PESCA Y SOBERNÍA ALIMENTARIA (13) | 2,8 | 4,9 | -6,3 | 3,6 | 2,9 | -9,1 | 1,23 | 0,59 / 0,94 | mixto |
-| EDUCAC.,FORMAC.PROFESIONAL,ACTIV. FÍSICA Y DEPORT (18) | -0,4 | -49,4 | -6,3 | -69,6 | 6,0 | 89,5 | 20,19 | 0,55 / 0,94 | mixto |
-| SANIDAD (14) | -1,7 | -129,7 | -1,6 | -61,9 | 1,8 | 136,1 | 39,30 | 0,59 / 0,94 | mixto |
-| CONSEJ. PRESIDENCIA, ADMONES. PÚBL.,JUSTICIA Y SEG (08) | 2,4 | 4,6 | -6,4 | -8,5 | 0,3 | 21,9 | 3,43 | 0,55 / 0,94 | mixto |
-| ECONOMÍA, INDUSTRIA, COMERCIO Y AUTÓNOMOS (15) | 12,3 | 5,7 | -32,5 | -15,1 | -1,1 | -2,5 | 0,76 | 0,79 / 1,00 | mixto |
-| PRESIDENCIA DEL GOBIERNO (06) | -16,8 | -2,4 | -6,6 | -5,3 | -1,8 | -7,7 | 1,81 | 0,90 / 1,00 | se contrae |
-| OBRAS PÚBLICAS, VIVIENDA Y MOVILIDAD (11) | -24,7 | -1,1 | -8,4 | -33,5 | 7,3 | 0,4 | 4,39 | 0,67 / 0,98 | mixto |
-| POLÍTICA TERRITORIAL, COHESIÓN TERRITORIAL Y AGUAS (09) | -11,5 | -1,1 | -15,9 | 0,4 | -8,0 | -15,5 | 0,86 | 0,91 / 1,00 | se contrae |
-| HACIENDA Y RELACIONES CON LA UNIÓN EUROPEA (10) | -30,1 | -33,0 | -9,9 | -6,4 | -22,1 | -22,6 | 1,78 | 1,00 / 1,00 | se contrae |
-| TRANSICIÓN ECOLÓGICA Y ENERGÍA (12) | -15,2 | 0,7 | -4,1 | 20,6 | -98,4 | -310,4 | 1,16 | 0,95 / 1,00 | se contrae |
-| DIVERSAS CONSEJERÍAS (19) | -207,9 | 38,8 | 63,5 | 79,8 | 3,9 | -4,8 | 2,08 | 0,28 / 0,78 | mixto |
+| BIENESTAR SOC,IGUALDAD,JUVENT.,INFANCIA Y FAMILIAS (23) | 5,5 | 62,2 | -1,0 | 14,5 | 17,8 | 144,0 | 8,25 | 0,05 / 0,44 | mixto |
+| TURISMO Y EMPLEO (16) | 29,1 | 34,0 | 6,4 | 19,6 | -20,6 | -67,1 | 1,64 | 0,29 / 0,78 | mixto |
+| UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA (17) | 4,0 | -10,3 | 0,3 | -5,1 | 2,9 | -8,4 | 3,49 | 0,14 / 0,56 | se acentúa |
+| EDUCAC.,FORMAC.PROFESIONAL,ACTIV. FÍSICA Y DEPORT (18) | -0,4 | -49,8 | -6,3 | -69,6 | 6,0 | 89,5 | 20,19 | 0,55 / 0,95 | mixto |
+| AGRICULTURA,GANADERÍA,PESCA Y SOBERNÍA ALIMENTARIA (13) | 2,5 | 4,7 | -6,4 | 3,6 | 2,9 | -9,1 | 1,23 | 0,59 / 0,95 | mixto |
+| SANIDAD (14) | -1,7 | -129,8 | -1,6 | -61,9 | 1,8 | 136,1 | 39,30 | 0,59 / 0,95 | mixto |
+| CONSEJ. PRESIDENCIA, ADMONES. PÚBL.,JUSTICIA Y SEG (08) | 2,3 | 4,3 | -6,4 | -8,5 | 0,3 | 21,9 | 3,43 | 0,56 / 0,95 | mixto |
+| ECONOMÍA, INDUSTRIA, COMERCIO Y AUTÓNOMOS (15) | 11,4 | 5,3 | -32,8 | -15,1 | -1,1 | -2,5 | 0,76 | 0,81 / 1,00 | mixto |
+| PRESIDENCIA DEL GOBIERNO (06) | -16,9 | -2,6 | -6,7 | -5,3 | -1,8 | -7,7 | 1,81 | 0,90 / 1,00 | se contrae |
+| OBRAS PÚBLICAS, VIVIENDA Y MOVILIDAD (11) | -24,8 | -1,3 | -8,4 | -33,5 | 7,3 | 0,4 | 4,39 | 0,68 / 0,99 | mixto |
+| POLÍTICA TERRITORIAL, COHESIÓN TERRITORIAL Y AGUAS (09) | -12,1 | -1,5 | -16,2 | 0,4 | -8,0 | -15,5 | 0,86 | 0,91 / 1,00 | se contrae |
+| HACIENDA Y RELACIONES CON LA UNIÓN EUROPEA (10) | -30,8 | -33,9 | -10,2 | -6,4 | -22,1 | -22,6 | 1,78 | 1,00 / 1,00 | se contrae |
+| TRANSICIÓN ECOLÓGICA Y ENERGÍA (12) | -15,4 | 0,5 | -4,1 | 20,6 | -98,4 | -310,4 | 1,16 | 0,95 / 1,00 | se contrae |
+| DIVERSAS CONSEJERÍAS (19) | -210,5 | 37,6 | 63,4 | 79,8 | 3,9 | -4,8 | 2,08 | 0,28 / 0,78 | mixto |
 
 ## 5. Subfunciones con peso ≥ 0,5 % que repiten patrón
 

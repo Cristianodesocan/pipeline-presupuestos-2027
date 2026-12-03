@@ -1,6 +1,6 @@
 # Insights · Secciones presupuestarias
 
-Generado 2026-10-30T13:07:38+00:00 por `analisis_secciones.py`. Serie oficial 2015-2027; tabla 2.1 (caps. 1-8). Vista competencial: `estructura_2027`.
+Generado 2026-12-03T10:03:18+00:00 por `analisis_secciones.py`. Serie oficial 2015-2027; tabla 2.1 (caps. 1-8). Vista competencial: `estructura_2027`.
 
 ## 1. Prioridades de la ventana clavijo_ii: quién gana y quién pierde peso
 
@@ -93,24 +93,24 @@ TCAC real de `clavijo_ii` menos TCAC real de `torres`, en partidas con peso ≥ 
 |---|---|
 | DEUDA PÚBLICA (05) | 44,6 |
 | TRANSFERENCIAS A CORPORACIONES LOCALES (20) | 5,5 |
-| CONSEJ. PRESIDENCIA, ADMONES. PÚBL.,JUSTICIA Y SEG (08) | 4,8 |
+| CONSEJ. PRESIDENCIA, ADMONES. PÚBL.,JUSTICIA Y SEG (08) | 4,7 |
 | SANIDAD (14) | 3,3 |
-| HACIENDA Y RELACIONES CON LA UNIÓN EUROPEA (10) | 3,3 |
-| BIENESTAR SOC,IGUALDAD,JUVENT.,INFANCIA Y FAMILIAS (23) | 2,0 |
-| DIVERSAS CONSEJERÍAS (19) | 1,9 |
+| HACIENDA Y RELACIONES CON LA UNIÓN EUROPEA (10) | 3,0 |
+| BIENESTAR SOC,IGUALDAD,JUVENT.,INFANCIA Y FAMILIAS (23) | 2,3 |
+| DIVERSAS CONSEJERÍAS (19) | 1,8 |
 
 **Más frenan**
 
 | Partida | Δ TCAC (pp) |
 |---|---|
 | TRANSICIÓN ECOLÓGICA Y ENERGÍA (12) | -26,7 |
-| POLÍTICA TERRITORIAL, COHESIÓN TERRITORIAL Y AGUAS (09) | -18,9 |
-| AGRICULTURA,GANADERÍA,PESCA Y SOBERNÍA ALIMENTARIA (13) | -14,4 |
+| POLÍTICA TERRITORIAL, COHESIÓN TERRITORIAL Y AGUAS (09) | -19,1 |
+| AGRICULTURA,GANADERÍA,PESCA Y SOBERNÍA ALIMENTARIA (13) | -14,5 |
 | TURISMO Y EMPLEO (16) | -14,0 |
-| ECONOMÍA, INDUSTRIA, COMERCIO Y AUTÓNOMOS (15) | -7,2 |
+| ECONOMÍA, INDUSTRIA, COMERCIO Y AUTÓNOMOS (15) | -7,5 |
 | OBRAS PÚBLICAS, VIVIENDA Y MOVILIDAD (11) | -4,4 |
-| PRESIDENCIA DEL GOBIERNO (06) | -3,4 |
-| UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA (17) | -1,5 |
+| PRESIDENCIA DEL GOBIERNO (06) | -3,5 |
+| UNIVERSIDADES, CIENCIA E INNOVACIÓN Y CULTURA (17) | -1,6 |
 | EDUCAC.,FORMAC.PROFESIONAL,ACTIV. FÍSICA Y DEPORT (18) | -0,8 |
 
 ## 5. Crecimiento nominal frente a real

@@ -1,6 +1,6 @@
 # Hipótesis: ¿se acentúa el gasto social en los presupuestos de años electorales?
 
-Generado 2026-10-30T13:07:39+00:00 por `analisis_hipotesis_electoral.py`. Serie oficial 2015-2027 (Ley; 2027: Proyecto), euros constantes de 2025.
+Generado 2026-12-03T10:03:25+00:00 por `analisis_hipotesis_electoral.py`. Serie oficial 2015-2027 (Ley; 2027: Proyecto), euros constantes de 2025.
 
 ## Resumen
 
@@ -8,7 +8,7 @@ Generado 2026-10-30T13:07:39+00:00 por `analisis_hipotesis_electoral.py`. Serie 
 
 Con 3 presupuestos electorales observables (2019, 2023, 2027), 6 de 9 perímetros muestran una acentuación del gasto social distinguible del resto de años (p ≤ 0,10 en la permutación exacta).
 
-- Perímetro A (consejería de bienestar social, estructura actual): diferencial medio en años electorales 10,6 pp frente a 3,7 pp en el resto (p = 0,07).
+- Perímetro A (consejería de bienestar social, estructura actual): diferencial medio en años electorales 11,0 pp frente a 3,5 pp en el resto (p = 0,05).
 - Perímetro B (función 23): 10,6 pp frente a 3,7 pp (p = 0,06).
 
 **Lectura por año electoral** (diferencial real frente a los tres presupuestos previos de la misma legislatura):
@@ -31,8 +31,8 @@ Con 3 presupuestos electorales observables (2019, 2023, 2027), 6 de 9 perímetro
 
 | Perímetro | Dif. media años electorales (pp) | Dif. media resto (pp) | Diferencia (pp) | Rango 2019 / 2023 / 2027 (de 12) | p permutación | Lectura |
 |---|---|---|---|---|---|---|
-| A · Consejería de bienestar social (estructura actual) | 10,6 | 3,7 | 6,9 | 2 / 9 / 1 | 0,07 | a favor |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | 10,4 | 3,8 | 6,6 | 2 / 10 / 1 | 0,08 | a favor |
+| A · Consejería de bienestar social (estructura actual) | 11,0 | 3,5 | 7,4 | 2 / 9 / 1 | 0,05 | a favor |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | 10,8 | 3,7 | 7,1 | 2 / 10 / 1 | 0,07 | a favor |
 | B · Función 23: servicios sociales y promoción social | 10,6 | 3,7 | 7,0 | 2 / 9 / 1 | 0,06 | a favor |
 | C · Subfunción 231: acción social | 11,2 | 3,8 | 7,3 | 2 / 8 / 1 | 0,06 | a favor |
 | C · Dependencia y mayores | 18,5 | 7,3 | 11,3 | 3 / 11 / 1 | 0,10 | a favor |
@@ -47,11 +47,11 @@ Rango: posición del año entre los 12 presupuestos con variación calculable (1
 
 | Perímetro | Año | Dif. año electoral (pp) | Media de los 3 anteriores (pp) | Máximo de los 3 anteriores (pp) |
 |---|---|---|---|---|
-| A · Consejería de bienestar social (estructura actual) | 2019 | 12,0 | 7,6 | 10,3 |
-| A · Consejería de bienestar social (estructura actual) | 2023 | 2,2 | 3,6 | 8,4 |
+| A · Consejería de bienestar social (estructura actual) | 2019 | 13,0 | 7,5 | 10,2 |
+| A · Consejería de bienestar social (estructura actual) | 2023 | 2,2 | 3,2 | 7,2 |
 | A · Consejería de bienestar social (estructura actual) | 2027 | 17,7 | -0,1 | 4,8 |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | 2019 | 12,0 | 7,6 | 10,3 |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | 2023 | 0,1 | 2,3 | 8,4 |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | 2019 | 13,0 | 7,5 | 10,2 |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | 2023 | 0,1 | 1,9 | 7,2 |
 | A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | 2027 | 19,2 | 1,6 | 9,0 |
 | B · Función 23: servicios sociales y promoción social | 2019 | 11,9 | 7,5 | 10,2 |
 | B · Función 23: servicios sociales y promoción social | 2023 | 2,4 | 3,4 | 8,0 |
@@ -80,18 +80,18 @@ Rango: posición del año entre los 12 presupuestos con variación calculable (1
 
 | Perímetro | Precios | Medida | Electorales | Resto | p | Lectura |
 |---|---|---|---|---|---|---|
-| A · Consejería de bienestar social (estructura actual) | constantes | diferencial | 10,6 | 3,7 | 0,07 | a favor |
-| A · Consejería de bienestar social (estructura actual) | constantes | Δ peso | 0,7 | 0,2 | 0,06 | a favor |
-| A · Consejería de bienestar social (estructura actual) | constantes | variación | 16,3 | 7,2 | 0,04 | a favor |
-| A · Consejería de bienestar social (estructura actual) | corrientes | diferencial | 10,9 | 3,8 | 0,07 | a favor |
-| A · Consejería de bienestar social (estructura actual) | corrientes | Δ peso | 0,7 | 0,2 | 0,06 | a favor |
-| A · Consejería de bienestar social (estructura actual) | corrientes | variación | 19,3 | 9,7 | 0,02 | a favor |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | constantes | diferencial | 10,4 | 3,8 | 0,08 | a favor |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | constantes | Δ peso | 0,6 | 0,2 | 0,09 | a favor |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | constantes | variación | 16,1 | 7,3 | 0,05 | a favor |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | corrientes | diferencial | 10,7 | 3,8 | 0,08 | a favor |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | corrientes | Δ peso | 0,6 | 0,2 | 0,09 | a favor |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | corrientes | variación | 19,1 | 9,8 | 0,02 | a favor |
+| A · Consejería de bienestar social (estructura actual) | constantes | diferencial | 11,0 | 3,5 | 0,05 | a favor |
+| A · Consejería de bienestar social (estructura actual) | constantes | Δ peso | 0,7 | 0,2 | 0,05 | a favor |
+| A · Consejería de bienestar social (estructura actual) | constantes | variación | 16,6 | 7,0 | 0,02 | a favor |
+| A · Consejería de bienestar social (estructura actual) | corrientes | diferencial | 11,2 | 3,6 | 0,05 | a favor |
+| A · Consejería de bienestar social (estructura actual) | corrientes | Δ peso | 0,7 | 0,2 | 0,05 | a favor |
+| A · Consejería de bienestar social (estructura actual) | corrientes | variación | 19,6 | 9,5 | 0,01 | a favor |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | constantes | diferencial | 10,8 | 3,7 | 0,07 | a favor |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | constantes | Δ peso | 0,7 | 0,2 | 0,06 | a favor |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | constantes | variación | 16,4 | 7,2 | 0,05 | a favor |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | corrientes | diferencial | 11,0 | 3,7 | 0,07 | a favor |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | corrientes | Δ peso | 0,7 | 0,2 | 0,06 | a favor |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | corrientes | variación | 19,4 | 9,6 | 0,02 | a favor |
 | B · Función 23: servicios sociales y promoción social | constantes | diferencial | 10,6 | 3,7 | 0,06 | a favor |
 | B · Función 23: servicios sociales y promoción social | constantes | Δ peso | 0,7 | 0,2 | 0,07 | a favor |
 | B · Función 23: servicios sociales y promoción social | constantes | variación | 16,3 | 7,2 | 0,03 | a favor |
@@ -112,12 +112,12 @@ Rango: posición del año entre los 12 presupuestos con variación calculable (1
 
 | Año | Legislatura | Importe (M€ const.) | Var. real (%) | Var. real total (%) | Diferencial (pp) | Δ peso (pp) |
 |---|---|---|---|---|---|---|
-| 2015 | base | 337,2 | — | — | — | — |
-| 2016 | clavijo_i | 374,9 | 11,2 | 0,9 | 10,3 | 0,47 |
-| 2017 | clavijo_i | 401,1 | 7,0 | 4,3 | 2,7 | 0,13 |
-| 2018 | clavijo_i | 477,7 | 19,1 | 9,3 | 9,7 | 0,46 |
-| **2019** ⚑ | clavijo_i | 568,2 | 19,0 | 7,0 | 12,0 | 0,63 |
-| 2020 | torres | 626,7 | 10,3 | 1,9 | 8,4 | 0,51 |
+| 2015 | base | 338,6 | — | — | — | — |
+| 2016 | clavijo_i | 376,2 | 11,1 | 0,9 | 10,2 | 0,46 |
+| 2017 | clavijo_i | 402,5 | 7,0 | 4,3 | 2,7 | 0,13 |
+| 2018 | clavijo_i | 479,1 | 19,0 | 9,3 | 9,7 | 0,46 |
+| **2019** ⚑ | clavijo_i | 574,5 | 19,9 | 7,0 | 13,0 | 0,68 |
+| 2020 | torres | 626,7 | 9,1 | 1,9 | 7,2 | 0,44 |
 | 2021 | torres | 618,1 | -1,4 | 2,3 | -3,6 | -0,24 |
 | 2022 | torres | 652,8 | 5,6 | -0,5 | 6,1 | 0,40 |
 | **2023** ⚑ | torres | 717,8 | 10,0 | 7,7 | 2,2 | 0,14 |
@@ -131,12 +131,12 @@ Rango: posición del año entre los 12 presupuestos con variación calculable (1
 
 | Año | Legislatura | Importe (M€ const.) | Var. real (%) | Var. real total (%) | Diferencial (pp) | Δ peso (pp) |
 |---|---|---|---|---|---|---|
-| 2015 | base | 337,2 | — | — | — | — |
-| 2016 | clavijo_i | 374,9 | 11,2 | 0,9 | 10,3 | 0,47 |
-| 2017 | clavijo_i | 401,1 | 7,0 | 4,3 | 2,7 | 0,13 |
-| 2018 | clavijo_i | 477,7 | 19,1 | 9,3 | 9,7 | 0,46 |
-| **2019** ⚑ | clavijo_i | 568,2 | 19,0 | 7,0 | 12,0 | 0,63 |
-| 2020 | torres | 626,7 | 10,3 | 1,9 | 8,4 | 0,51 |
+| 2015 | base | 338,6 | — | — | — | — |
+| 2016 | clavijo_i | 376,2 | 11,1 | 0,9 | 10,2 | 0,46 |
+| 2017 | clavijo_i | 402,5 | 7,0 | 4,3 | 2,7 | 0,13 |
+| 2018 | clavijo_i | 479,1 | 19,0 | 9,3 | 9,7 | 0,46 |
+| **2019** ⚑ | clavijo_i | 574,5 | 19,9 | 7,0 | 13,0 | 0,68 |
+| 2020 | torres | 626,7 | 9,1 | 1,9 | 7,2 | 0,44 |
 | 2021 | torres | 618,1 | -1,4 | 2,3 | -3,6 | -0,24 |
 | 2022 | torres | 627,5 | 1,5 | -0,5 | 2,0 | 0,13 |
 | **2023** ⚑ | torres | 676,8 | 7,9 | 7,7 | 0,1 | 0,01 |
@@ -289,8 +289,8 @@ Valores de referencia para juzgar si 2027 rompe el patrón de los años no elect
 
 | Perímetro | Dif. 2024-2026 (pp) | Máximo no electoral 2016-2026 (pp) | Media + 1 DE no electoral (pp) |
 |---|---|---|---|
-| A · Consejería de bienestar social (estructura actual) | -6,0 · 4,8 · 1,0 | 10,3 | 9,5 |
-| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | -6,1 · 1,8 · 9,0 | 10,3 | 9,8 |
+| A · Consejería de bienestar social (estructura actual) | -6,0 · 4,8 · 1,0 | 10,2 | 9,2 |
+| A' · Consejería de bienestar social, sin fondos MRR/REACT-EU | -6,1 · 1,8 · 9,0 | 10,2 | 9,5 |
 | B · Función 23: servicios sociales y promoción social | -6,1 · 5,1 · 1,2 | 10,2 | 9,4 |
 | C · Subfunción 231: acción social | -6,2 · 5,6 · 1,2 | 11,4 | 9,9 |
 

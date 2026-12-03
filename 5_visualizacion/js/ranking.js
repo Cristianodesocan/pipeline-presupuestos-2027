@@ -11,13 +11,18 @@ const N = 10;
 
 export function calcularRanking(datos, cfg, estado, idsSociales, desde, hasta) {
   const porId = d3.group(filasSeries(datos, cfg, estado, idsSociales), (d) => d.id_estable);
+  const vista = cfg.vistas ? estado.vista : cfg.vistaFija;
   const comparables = [];
   let excluidas = 0;
   for (const [id, l] of porId) {
     const a = l.find((d) => d.anio === desde), b = l.find((d) => d.anio === hasta);
     const va = a ? a.importe : null, vb = b ? b.importe : null;
     if (va == null || vb == null) { if (va || vb) excluidas++; continue; }
-    comparables.push({ id, etiqueta: (b || a).etiqueta, v0: va, v1: vb, dif: vb - va, pct: va ? 100 * (vb / va - 1) : null });
+    const o = { id, etiqueta: (b || a).etiqueta, v0: va, v1: vb, dif: vb - va, pct: va ? 100 * (vb / va - 1) : null };
+    // si entre los dos años cambia el perímetro (entran o salen carteras), la diferencia no es solo gasto: se avisa
+    const cambios = datos.rupturas(cfg.lineasDim, vista, id).filter((r) => r.anio > desde && r.anio <= hasta);
+    if (cambios.length) o.tags = [{ texto: `Cambio de perímetro en ${cambios.map((r) => r.anio).join(" y ")}` }];
+    comparables.push(o);
   }
   return {
     suben: comparables.filter((d) => d.dif > 0).sort((x, y) => y.dif - x.dif).slice(0, N),

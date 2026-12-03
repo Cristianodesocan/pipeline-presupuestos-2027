@@ -696,7 +696,7 @@ function pintarEvolucion() {
   pintarTabla($("tabla-evo"), cols, seriesPintadas);
   const largas = filasSeries(datos, cfg, estado, soc).filter((d) => estado.sel.includes(d.id_estable));
   $("csv-evo").onclick = () => descargarCSV(`evolucion_${estado.dim}_${estado.precios}.csv`,
-    [...["id_estable", "etiqueta", "anio", "fase", "importe", "var_abs", "var_pct", "ventana", "comparabilidad"]
+    [...["id_estable", "etiqueta", "denominacion_anio", "anio", "fase", "importe", "var_abs", "var_pct", "ventana", "comparabilidad"]
       .map((k) => ({ titulo: k, valor: (d) => d[k] })),
     { titulo: "euros_por_habitante", valor: (d) => (d.importe != null && datos.poblacion(d.anio) ? d.importe / datos.poblacion(d.anio) : null) }],
     largas);
@@ -720,6 +720,7 @@ function pintarCambios(soc) {
   $("sub-ranking").textContent = `${mayuscula(cfg.unidadLineas)} que más suben y más bajan, en ${preciosTxt()}`
     + `${cfg.vistas ? ` · vista ${vistaNombre()}` : ""}${cfg.social && estado.social === "1" ? " · solo gasto social" : ""}`;
   pintarRanking({ contenedor: $("ranking"), res, desde, hasta, enLineas: new Set((estado.sel || []).filter(Boolean)),
+    conEtiquetas: [...res.suben, ...res.bajan].some((d) => d.tags && d.tags.length),
     alElegir: (id) => {
       const enEntes = cfg.nombre === "entes";
       if (enEntes) estado.ente6 = id;                      // Entes: el ente elegido se desglosa por programas (gráfico 6)
@@ -844,7 +845,11 @@ function seccionesRecientes(vista, id) {
 
 function opcionesEvolucion(cands) {
   const libres = cands.filter((c) => !estado.sel.includes(c.id));
-  if (cfg.nombre !== "programas") return libres.map((c) => ({ id: c.id, etiqueta: c.etiqueta }));
+  if (cfg.nombre !== "programas") {
+    const vista = cfg.vistas ? estado.vista : cfg.vistaFija;
+    // series con cambio de perímetro: sus nombres anteriores, visibles y buscables («empleo» encuentra la sección 23)
+    return libres.map((c) => ({ id: c.id, etiqueta: c.etiqueta, detalle: datos.nombresAnteriores(cfg.lineasDim, vista, c.id) }));
+  }
   const vista = cfg.vistas ? estado.vista : cfg.vistaFija;
   const out = [];
   for (const c of libres) {
@@ -871,6 +876,11 @@ function pintarSelector(cands, familias = new Set()) {
     const ln = document.createElement("span"); ln.className = "ln"; ln.style.background = pal.getPropertyValue(`--s${ranura + 1}`);
     const t = document.createElement("span"); t.className = "t";
     t.textContent = ((porId.get(id) || {}).etiqueta || id) + (familias.has(id) ? " ◆" : "");
+    const antes = datos.nombresAnteriores(cfg.lineasDim, cfg.vistas ? estado.vista : cfg.vistaFija, id);
+    if (antes) {
+      const s = document.createElement("small"); s.className = "det"; s.textContent = ` · ${antes}`;
+      t.append(s); t.classList.add("con-det"); chip.classList.add("con-det");
+    }
     const x = document.createElement("button"); x.type = "button"; x.textContent = "×";
     x.setAttribute("aria-label", `Quitar ${t.textContent}`);
     x.addEventListener("click", () => { estado.sel[ranura] = null; actualizar(); });   // la ranura queda libre: nadie cambia de color

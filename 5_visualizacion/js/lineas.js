@@ -1,6 +1,8 @@
 /* Pestaña «Evolución»: líneas con bandas de gobierno (§8.4 del diseño).
    Una sola escala Y. Medidas: euros, euros por habitante, % del PIB o variación % interanual. Huecos (line.defined) donde no hay
-   serie comparable; tramo discontinuo en los años en fase de Proyecto. Crosshair que se ajusta al año más cercano. */
+   serie comparable; tramo discontinuo en los años en fase de Proyecto. Crosshair que se ajusta al año más cercano.
+   Cambio de perímetro (viz_rupturas.csv, p. ej. la sección 23 en 2016 y 2020): el tramo que lo cruza va punteado, con una
+   marca vertical; el tooltip da el nombre de ese año y, en el año del cambio, la variación homogénea en vez de la bruta. */
 /* global d3 */
 import { anchoTexto, fmt, mostrarTooltip, ocultarTooltip, paleta } from "./comun.js";
 
@@ -52,12 +54,18 @@ export function pintarLineas({ contenedor, leyenda, datos, cfg, estado, idsSocia
   const filas = filasSeries(datos, cfg, medida === "pct_pib" ? { ...estado, precios: "corrientes" } : estado, idsSociales);
   const anios = datos.anios;
   const fm = FORMATO_MEDIDA[medida] || FORMATO_MEDIDA.importe;
+  const vista = cfg.vistas ? estado.vista : cfg.vistaFija;
   const series = seleccion.map((id, ranura) => {
     if (!id) return null;
     const puntos = new Map(filas.filter((d) => d.id_estable === id).map((d) => [d.anio, d]));
     const etiqueta = (puntos.values().next().value || {}).etiqueta || id;
-    return { id, ranura, etiqueta, color: pal.series[ranura], valores: anios.map((a) => ({ anio: a, fila: puntos.get(a) || null,
-      v: valorMedida(puntos.get(a), medida, datos), fase: datos.fases.get(a) })),
+    const rupturas = datos.rupturas(cfg.lineasDim, vista, id);
+    const enRuptura = new Set(rupturas.map((r) => r.anio));
+    // en el año del cambio de perímetro, la variación % es la homogénea (el año anterior reexpresado con la estructura nueva)
+    const valor = (a) => (medida === "var_pct" && enRuptura.has(a) ? (puntos.get(a) || {}).var_pct_homog ?? null
+      : valorMedida(puntos.get(a), medida, datos));
+    return { id, ranura, etiqueta, color: pal.series[ranura], rupturas, valores: anios.map((a) => ({ anio: a, fila: puntos.get(a) || null,
+      v: valor(a), fase: datos.fases.get(a), nombre: datos.nombreEnAnio(cfg.lineasDim, vista, id, a) })),
       familia: [...puntos.values()].some((d) => d.comparabilidad === "familia") };
   }).filter(Boolean);
 
@@ -69,7 +77,10 @@ export function pintarLineas({ contenedor, leyenda, datos, cfg, estado, idsSocia
   }
   // La leyenda son los chips del selector (clave de línea + nombre en tinta de texto, siempre visibles);
   // aquí solo se explica el símbolo de las series agregadas por familia, si hay alguna.
-  if (series.some((s) => s.familia)) leyenda.textContent = "◆ = serie agregada por familia de programas (incluye divisiones o fusiones)";
+  const notasLeyenda = [];
+  if (series.some((s) => s.familia)) notasLeyenda.push("◆ = serie agregada por familia de programas (incluye divisiones o fusiones)");
+  for (const s of series) for (const r of s.rupturas) notasLeyenda.push(`Tramo punteado ${r.anio - 1}-${r.anio} · ${r.nota}`);
+  leyenda.textContent = notasLeyenda.join(" · ");
 
   const ancho = Math.max(300, contenedor.clientWidth);
   const estrecho = ancho < 640;
@@ -123,13 +134,34 @@ export function pintarLineas({ contenedor, leyenda, datos, cfg, estado, idsSocia
   gx.selectAll("line").attr("stroke", pal.grid);
   gx.selectAll("text").attr("fill", pal.muted).style("font", "400 13px Inter");
 
-  // líneas: tramo Ley continuo; tramo Proyecto discontinuo desde el último año en Ley
+  // cambios de perímetro: una marca vertical por año (entre el año anterior y el del cambio)
+  const aniosRuptura = [...new Set(series.flatMap((s) => s.rupturas.map((r) => r.anio)))];
+  for (const a of aniosRuptura) {
+    const xr = x(a - 0.5);
+    svg.append("line").attr("x1", xr).attr("x2", xr).attr("y1", m.t).attr("y2", alto - m.b).attr("stroke", pal.muted)
+      .attr("stroke-width", 1).attr("stroke-dasharray", "2 3");
+    if (!estrecho) svg.append("text").attr("x", xr + 4).attr("y", alto - m.b - 8).attr("fill", pal.muted)
+      .style("font", "400 13px Inter").text("cambio de perímetro");
+  }
+
+  // líneas: tramo Ley continuo; tramo Proyecto discontinuo desde el último año en Ley; tramo punteado si cambia el perímetro
   const linea = d3.line().defined((p) => p.v != null).x((p) => x(p.anio)).y((p) => y(p.v)).curve(d3.curveMonotoneX);
   const capa = svg.append("g");
   for (const s of series) {
-    const ley = s.valores.map((p) => (p.fase === "proyecto" ? { ...p, v: null } : p));
+    const cortes = new Set(s.rupturas.map((r) => r.anio));
+    // un punto vacío entre el año anterior y el del cambio corta la línea continua en ese tramo
+    const ley = s.valores.flatMap((p) => {
+      const q = p.fase === "proyecto" ? { ...p, v: null } : p;
+      return cortes.has(p.anio) ? [{ anio: p.anio - 0.5, v: null }, q] : [q];
+    });
     capa.append("path").attr("d", linea(ley)).attr("fill", "none").attr("stroke", s.color).attr("stroke-width", 2)
       .attr("stroke-linejoin", "round").attr("stroke-linecap", "round");
+    for (const a of cortes) {
+      const par = s.valores.filter((p) => (p.anio === a - 1 || p.anio === a) && p.v != null);
+      if (par.length === 2) capa.append("path").attr("d", d3.line().x((p) => x(p.anio)).y((p) => y(p.v))(par))
+        .attr("fill", "none").attr("stroke", s.color).attr("stroke-width", 2).attr("stroke-dasharray", "1 5")
+        .attr("stroke-linecap", "round");
+    }
     const iProy = s.valores.findIndex((p) => p.fase === "proyecto");
     if (iProy > 0) capa.append("path").attr("d", linea(s.valores.slice(iProy - 1))).attr("fill", "none").attr("stroke", s.color)
       .attr("stroke-width", 2).attr("stroke-dasharray", "4 4");
@@ -158,13 +190,18 @@ export function pintarLineas({ contenedor, leyenda, datos, cfg, estado, idsSocia
       marcas.selectAll("circle").data(enAnio.filter((o) => o.p.v != null)).join("circle").attr("cx", x(anio))
         .attr("cy", (o) => y(o.p.v)).attr("r", 4.5).attr("fill", (o) => o.s.color).attr("stroke", pal.surface).attr("stroke-width", 2);
       const filasTt = enAnio.sort((a, b) => (b.p.v ?? -Infinity) - (a.p.v ?? -Infinity))
-        .map((o) => [corta(o.s.etiqueta, 34), o.p.v == null ? (medida === "pct_pib" && !datos.pib(anio) ? "sin PIB" : "no comparable")
+        .map((o) => [corta(o.p.nombre || o.s.etiqueta, 34), o.p.v == null ? (medida === "pct_pib" && !datos.pib(anio) ? "sin PIB" : "no comparable")
           : unidadV(o.p.v), o.s.color]);
       const fase = datos.fases.get(anio);
       const vent = (enAnio[0] && enAnio[0].p.fila && enAnio[0].p.fila.ventana) || "";
+      // año de un cambio de perímetro: la nota y la variación homogénea (la bruta mezcla carteras que entran o salen)
+      const cambios = enAnio.flatMap(({ s, p }) => s.rupturas.filter((r) => r.anio === anio).map((r) => {
+        const h = p.fila && p.fila.var_pct_homog;
+        return ` · Cambio de perímetro: ${r.nota}${h != null ? ` Variación homogénea: ${fmt.var(h)}.` : ""}`;
+      }));
       mostrarTooltip(e, `${anio}${fase === "proyecto" ? " · Proyecto" : ""}`, filasTt,
         `${ETIQUETA_VENTANA[vent] || vent}${estado.precios === "constantes" && medida !== "pct_pib" ? " · euros constantes 2025" : ""}`
-        + (medida === "por_habitante" && datos.poblacionEstimada(anio) ? " · población estimada" : ""));
+        + (medida === "por_habitante" && datos.poblacionEstimada(anio) ? " · población estimada" : "") + cambios.join(""));
     })
     .on("pointerleave", () => { guia.style("display", "none"); marcas.selectAll("*").remove(); ocultarTooltip(); });
   return series;

@@ -1,9 +1,9 @@
 perimetro,anio,precios,electoral,legislatura,posicion_ciclo,metrica,valor,estatus_dato
-A · Consejería de bienestar social (estructura actual),2015,constantes,False,base,1,importe,337198621.85458416,verificado
-A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,importe,374933279.0242184,verificado
-A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,importe,401146345.01890415,verificado
-A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,importe,477657680.16794544,verificado
-A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,importe,568226109.4510063,verificado
+A · Consejería de bienestar social (estructura actual),2015,constantes,False,base,1,importe,338644429.55098766,verificado
+A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,importe,376184393.0602628,verificado
+A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,importe,402516721.31570655,verificado
+A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,importe,479074711.79999626,verificado
+A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,importe,574536432.1359879,verificado
 A · Consejería de bienestar social (estructura actual),2020,constantes,False,torres,1,importe,626672303.5011907,verificado
 A · Consejería de bienestar social (estructura actual),2021,constantes,False,torres,2,importe,618074586.9696213,verificado
 A · Consejería de bienestar social (estructura actual),2022,constantes,False,torres,3,importe,652790079.7824024,verificado
@@ -12,11 +12,11 @@ A · Consejería de bienestar social (estructura actual),2024,constantes,False,c
 A · Consejería de bienestar social (estructura actual),2025,constantes,False,clavijo_ii,2,importe,774249465.0,verificado
 A · Consejería de bienestar social (estructura actual),2026,constantes,False,clavijo_ii,3,importe,814663297.0924011,estimacion
 A · Consejería de bienestar social (estructura actual),2027,constantes,True,clavijo_ii,4,importe,976210037.3333682,estimacion
-A · Consejería de bienestar social (estructura actual),2015,corrientes,False,base,1,importe,268671208.0355129,verificado
-A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,importe,298035777.35519934,verificado
-A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,importe,324603674.71140563,verificado
-A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,importe,392478649.2383888,verificado
-A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,importe,468431955.6622261,verificado
+A · Consejería de bienestar social (estructura actual),2015,corrientes,False,base,1,importe,269823190.50282943,verificado
+A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,importe,299030292.2866638,verificado
+A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,importe,325712569.7249163,verificado
+A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,importe,393642986.5535133,verificado
+A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,importe,473634034.10779685,verificado
 A · Consejería de bienestar social (estructura actual),2020,corrientes,False,torres,1,importe,519427872.66571254,verificado
 A · Consejería de bienestar social (estructura actual),2021,corrientes,False,torres,2,importe,523674588.7819488,verificado
 A · Consejería de bienestar social (estructura actual),2022,corrientes,False,torres,3,importe,594822369.0041507,verificado
@@ -25,11 +25,11 @@ A · Consejería de bienestar social (estructura actual),2024,corrientes,False,c
 A · Consejería de bienestar social (estructura actual),2025,corrientes,False,clavijo_ii,2,importe,774249465.0,verificado
 A · Consejería de bienestar social (estructura actual),2026,corrientes,False,clavijo_ii,3,importe,837741105.0,verificado
 A · Consejería de bienestar social (estructura actual),2027,corrientes,True,clavijo_ii,4,importe,1034983935.0,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2015,constantes,False,base,1,importe,337198621.85458416,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,importe,374933279.0242184,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,importe,401146345.01890415,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,importe,477657680.16794544,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,importe,568226109.4510063,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2015,constantes,False,base,1,importe,338644429.55098766,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,importe,376184393.0602628,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,importe,402516721.31570655,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,importe,479074711.79999626,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,importe,574536432.1359879,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,constantes,False,torres,1,importe,626672303.5011907,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,constantes,False,torres,2,importe,618074586.9696213,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,constantes,False,torres,3,importe,627508201.8970395,verificado
@@ -38,11 +38,11 @@ A · Consejería de bienestar social (estructura actual),2027,corrientes,True,cl
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2025,constantes,False,clavijo_ii,2,importe,709611171.0,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2026,constantes,False,clavijo_ii,3,importe,803565602.9272697,estimacion
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2027,constantes,True,clavijo_ii,4,importe,974978941.9117005,estimacion
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2015,corrientes,False,base,1,importe,268671208.0355129,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,importe,298035777.35519934,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,importe,324603674.71140563,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,importe,392478649.2383888,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,importe,468431955.6622261,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2015,corrientes,False,base,1,importe,269823190.50282943,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,importe,299030292.2866638,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,importe,325712569.7249163,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,importe,393642986.5535133,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,importe,473634034.10779685,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,corrientes,False,torres,1,importe,519427872.66571254,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,corrientes,False,torres,2,importe,523674588.7819488,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,corrientes,False,torres,3,importe,571785520.0041507,verificado
@@ -233,11 +233,11 @@ C · Planificación y coordinación,2024,corrientes,False,clavijo_ii,1,importe,8
 C · Planificación y coordinación,2025,corrientes,False,clavijo_ii,2,importe,90130031.0,verificado
 C · Planificación y coordinación,2026,corrientes,False,clavijo_ii,3,importe,78527123.0,verificado
 C · Planificación y coordinación,2027,corrientes,True,clavijo_ii,4,importe,76737966.0,verificado
-A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,g,11.19063208565163,verificado
-A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,g,6.991394859081734,verificado
-A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,g,19.073172695973504,verificado
-A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,g,18.96094903178711,verificado
-A · Consejería de bienestar social (estructura actual),2020,constantes,False,torres,1,g,10.28572835321706,verificado
+A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,g,11.085362767977536,verificado
+A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,g,6.999846017329436,verificado
+A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,g,19.019828600919887,verificado
+A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,g,19.926269950112683,verificado
+A · Consejería de bienestar social (estructura actual),2020,constantes,False,torres,1,g,9.074423909267892,verificado
 A · Consejería de bienestar social (estructura actual),2021,constantes,False,torres,2,g,-1.371963701528578,verificado
 A · Consejería de bienestar social (estructura actual),2022,constantes,False,torres,3,g,5.616715772604208,verificado
 A · Consejería de bienestar social (estructura actual),2023,constantes,True,torres,4,g,9.962008189214977,verificado
@@ -245,11 +245,11 @@ A · Consejería de bienestar social (estructura actual),2024,constantes,False,c
 A · Consejería de bienestar social (estructura actual),2025,constantes,False,clavijo_ii,2,g,6.0303754062580595,verificado
 A · Consejería de bienestar social (estructura actual),2026,constantes,False,clavijo_ii,3,g,5.219742979402797,estimacion
 A · Consejería de bienestar social (estructura actual),2027,constantes,True,clavijo_ii,4,g,19.829878284383295,estimacion
-A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,g,10.929555695378056,verificado
-A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,g,8.914331558436572,verificado
-A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,g,20.910106636139748,verificado
-A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,g,19.35221357167478,verificado
-A · Consejería de bienestar social (estructura actual),2020,corrientes,False,torres,1,g,10.886515402518416,verificado
+A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,g,10.824533550806148,verificado
+A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,g,8.922934607800093,verificado
+A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,g,20.855939605268638,verificado
+A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,g,20.32070944655564,verificado
+A · Consejería de bienestar social (estructura actual),2020,corrientes,False,torres,1,g,9.668612316718184,verificado
 A · Consejería de bienestar social (estructura actual),2021,corrientes,False,torres,2,g,0.8175757096826608,verificado
 A · Consejería de bienestar social (estructura actual),2022,corrientes,False,torres,3,g,13.58625790640129,verificado
 A · Consejería de bienestar social (estructura actual),2023,corrientes,True,torres,4,g,15.010678119392429,verificado
@@ -257,11 +257,11 @@ A · Consejería de bienestar social (estructura actual),2024,corrientes,False,c
 A · Consejería de bienestar social (estructura actual),2025,corrientes,False,clavijo_ii,2,g,8.257685208595777,verificado
 A · Consejería de bienestar social (estructura actual),2026,corrientes,False,clavijo_ii,3,g,8.200411220174363,verificado
 A · Consejería de bienestar social (estructura actual),2027,corrientes,True,clavijo_ii,4,g,23.544604511199196,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,g,11.19063208565163,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,g,6.991394859081734,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,g,19.073172695973504,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,g,18.96094903178711,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,constantes,False,torres,1,g,10.28572835321706,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,g,11.085362767977536,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,g,6.999846017329436,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,g,19.019828600919887,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,g,19.926269950112683,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,constantes,False,torres,1,g,9.074423909267892,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,constantes,False,torres,2,g,-1.371963701528578,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,constantes,False,torres,3,g,1.5262906979674806,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2023,constantes,True,torres,4,g,7.85997213279892,verificado
@@ -269,11 +269,11 @@ A · Consejería de bienestar social (estructura actual),2027,corrientes,True,cl
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2025,constantes,False,clavijo_ii,2,g,3.070549122511901,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2026,constantes,False,clavijo_ii,3,g,13.240269568314012,estimacion
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2027,constantes,True,clavijo_ii,4,g,21.331592387727593,estimacion
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,g,10.929555695378056,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,g,8.914331558436572,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,g,20.910106636139748,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,g,19.35221357167478,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,corrientes,False,torres,1,g,10.886515402518416,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,g,10.824533550806148,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,g,8.922934607800093,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,g,20.855939605268638,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,g,20.32070944655564,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,corrientes,False,torres,1,g,9.668612316718184,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,corrientes,False,torres,2,g,0.8175757096826608,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,corrientes,False,torres,3,g,9.187180789907433,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2023,corrientes,True,torres,4,g,12.812131582630126,verificado
@@ -847,11 +847,11 @@ C · Planificación y coordinación,2024,corrientes,False,clavijo_ii,1,g_tot,10.
 C · Planificación y coordinación,2025,corrientes,False,clavijo_ii,2,g_tot,3.3918373338665875,verificado
 C · Planificación y coordinación,2026,corrientes,False,clavijo_ii,3,g_tot,7.205115633454717,verificado
 C · Planificación y coordinación,2027,corrientes,True,clavijo_ii,4,g_tot,5.3160801395510715,verificado
-A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,dif,10.312055993126389,verificado
-A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,dif,2.6632625940012478,verificado
-A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,dif,9.72928213219879,verificado
-A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,dif,12.009162801086191,verificado
-A · Consejería de bienestar social (estructura actual),2020,constantes,False,torres,1,dif,8.391433055380592,verificado
+A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,dif,10.206786675452296,verificado
+A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,dif,2.67171375224895,verificado
+A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,dif,9.675938037145173,verificado
+A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,dif,12.974483719411765,verificado
+A · Consejería de bienestar social (estructura actual),2020,constantes,False,torres,1,dif,7.1801286114314244,verificado
 A · Consejería de bienestar social (estructura actual),2021,constantes,False,torres,2,dif,-3.6331140560741937,verificado
 A · Consejería de bienestar social (estructura actual),2022,constantes,False,torres,3,dif,6.107751930775185,verificado
 A · Consejería de bienestar social (estructura actual),2023,constantes,True,torres,4,dif,2.222144035882878,verificado
@@ -859,11 +859,11 @@ A · Consejería de bienestar social (estructura actual),2024,constantes,False,c
 A · Consejería de bienestar social (estructura actual),2025,constantes,False,clavijo_ii,2,dif,4.765737193005437,verificado
 A · Consejería de bienestar social (estructura actual),2026,constantes,False,clavijo_ii,3,dif,0.9678775213716406,estimacion
 A · Consejería de bienestar social (estructura actual),2027,constantes,True,clavijo_ii,4,dif,17.680431010327943,estimacion
-A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,dif,10.287843212746584,verificado
-A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,dif,2.7111289237071734,verificado
-A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,dif,9.879375122562962,verificado
-A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,dif,12.048661137271699,verificado
-A · Consejería de bienestar social (estructura actual),2020,corrientes,False,torres,1,dif,8.437145808789694,verificado
+A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,dif,10.182821068174675,verificado
+A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,dif,2.7197319730706937,verificado
+A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,dif,9.825208091691852,verificado
+A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,dif,13.017157012152557,verificado
+A · Consejería de bienestar social (estructura actual),2020,corrientes,False,torres,1,dif,7.219242722989461,verificado
 A · Consejería de bienestar social (estructura actual),2021,corrientes,False,torres,2,dif,-3.713769077807827,verificado
 A · Consejería de bienestar social (estructura actual),2022,corrientes,False,torres,3,dif,6.568625818009989,verificado
 A · Consejería de bienestar social (estructura actual),2023,corrientes,True,torres,4,dif,2.3241690166851736,verificado
@@ -871,11 +871,11 @@ A · Consejería de bienestar social (estructura actual),2024,corrientes,False,c
 A · Consejería de bienestar social (estructura actual),2025,corrientes,False,clavijo_ii,2,dif,4.86584787472919,verificado
 A · Consejería de bienestar social (estructura actual),2026,corrientes,False,clavijo_ii,3,dif,0.9952955867196458,verificado
 A · Consejería de bienestar social (estructura actual),2027,corrientes,True,clavijo_ii,4,dif,18.228524371648124,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,dif,10.312055993126389,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,dif,2.6632625940012478,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,dif,9.72928213219879,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,dif,12.009162801086191,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,constantes,False,torres,1,dif,8.391433055380592,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,dif,10.206786675452296,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,dif,2.67171375224895,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,dif,9.675938037145173,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,dif,12.974483719411765,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,constantes,False,torres,1,dif,7.1801286114314244,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,constantes,False,torres,2,dif,-3.6331140560741937,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,constantes,False,torres,3,dif,2.017326856138457,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2023,constantes,True,torres,4,dif,0.12010797946682139,verificado
@@ -883,11 +883,11 @@ A · Consejería de bienestar social (estructura actual),2027,corrientes,True,cl
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2025,constantes,False,clavijo_ii,2,dif,1.8059109092592784,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2026,constantes,False,clavijo_ii,3,dif,8.988404110282856,estimacion
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2027,constantes,True,clavijo_ii,4,dif,19.18214511367224,estimacion
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,dif,10.287843212746584,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,dif,2.7111289237071734,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,dif,9.879375122562962,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,dif,12.048661137271699,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,corrientes,False,torres,1,dif,8.437145808789694,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,dif,10.182821068174675,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,dif,2.7197319730706937,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,dif,9.825208091691852,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,dif,13.017157012152557,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,corrientes,False,torres,1,dif,7.219242722989461,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,corrientes,False,torres,2,dif,-3.713769077807827,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,corrientes,False,torres,3,dif,2.169548701516132,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2023,corrientes,True,torres,4,dif,0.12562247992287112,verificado
@@ -1063,11 +1063,11 @@ C · Planificación y coordinación,2024,corrientes,False,clavijo_ii,1,dif,-20.9
 C · Planificación y coordinación,2025,corrientes,False,clavijo_ii,2,dif,3.24660389543463,verificado
 C · Planificación y coordinación,2026,corrientes,False,clavijo_ii,3,dif,-20.07863611410339,verificado
 C · Planificación y coordinación,2027,corrientes,True,clavijo_ii,4,dif,-7.594473809977531,verificado
-A · Consejería de bienestar social (estructura actual),2015,constantes,False,base,1,peso,4.554696109701003,verificado
-A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,peso,5.020288340818864,verificado
-A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,peso,5.148445012072515,verificado
-A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,peso,5.606547186837825,verificado
-A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,peso,6.236082609214717,verificado
+A · Consejería de bienestar social (estructura actual),2015,constantes,False,base,1,peso,4.574225295953207,verificado
+A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,peso,5.037040529967118,verificado
+A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,peso,5.166032875199132,verificado
+A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,peso,5.6231797147761196,verificado
+A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,peso,6.305336191371239,verificado
 A · Consejería de bienestar social (estructura actual),2020,constantes,False,torres,1,peso,6.7496508083969085,verificado
 A · Consejería de bienestar social (estructura actual),2021,constantes,False,torres,2,peso,6.509850540743365,verificado
 A · Consejería de bienestar social (estructura actual),2022,constantes,False,torres,3,peso,6.909418083949656,verificado
@@ -1076,11 +1076,11 @@ A · Consejería de bienestar social (estructura actual),2024,constantes,False,c
 A · Consejería de bienestar social (estructura actual),2025,constantes,False,clavijo_ii,2,peso,6.969741011021721,verificado
 A · Consejería de bienestar social (estructura actual),2026,constantes,False,clavijo_ii,3,peso,7.0344483006679255,estimacion
 A · Consejería de bienestar social (estructura actual),2027,constantes,True,clavijo_ii,4,peso,8.251998480278804,estimacion
-A · Consejería de bienestar social (estructura actual),2015,corrientes,False,base,1,peso,4.554696109701003,verificado
-A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,peso,5.0202883408188645,verificado
-A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,peso,5.148445012072516,verificado
-A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,peso,5.606547186837824,verificado
-A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,peso,6.236082609214717,verificado
+A · Consejería de bienestar social (estructura actual),2015,corrientes,False,base,1,peso,4.574225295953208,verificado
+A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,peso,5.037040529967118,verificado
+A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,peso,5.166032875199132,verificado
+A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,peso,5.623179714776119,verificado
+A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,peso,6.305336191371239,verificado
 A · Consejería de bienestar social (estructura actual),2020,corrientes,False,torres,1,peso,6.7496508083969085,verificado
 A · Consejería de bienestar social (estructura actual),2021,corrientes,False,torres,2,peso,6.509850540743365,verificado
 A · Consejería de bienestar social (estructura actual),2022,corrientes,False,torres,3,peso,6.909418083949656,verificado
@@ -1089,11 +1089,11 @@ A · Consejería de bienestar social (estructura actual),2024,corrientes,False,c
 A · Consejería de bienestar social (estructura actual),2025,corrientes,False,clavijo_ii,2,peso,6.969741011021721,verificado
 A · Consejería de bienestar social (estructura actual),2026,corrientes,False,clavijo_ii,3,peso,7.0344483006679255,verificado
 A · Consejería de bienestar social (estructura actual),2027,corrientes,True,clavijo_ii,4,peso,8.251998480278804,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2015,constantes,False,base,1,peso,4.554696109701003,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,peso,5.020288340818864,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,peso,5.148445012072515,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,peso,5.606547186837825,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,peso,6.236082609214717,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2015,constantes,False,base,1,peso,4.574225295953207,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,peso,5.037040529967118,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,peso,5.166032875199132,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,peso,5.6231797147761196,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,peso,6.305336191371239,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,constantes,False,torres,1,peso,6.7496508083969085,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,constantes,False,torres,2,peso,6.509850540743365,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,constantes,False,torres,3,peso,6.641823539137393,verificado
@@ -1102,11 +1102,11 @@ A · Consejería de bienestar social (estructura actual),2027,corrientes,True,cl
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2025,constantes,False,clavijo_ii,2,peso,6.387871485836735,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2026,constantes,False,clavijo_ii,3,peso,6.938622017417084,estimacion
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2027,constantes,True,clavijo_ii,4,peso,8.241591910831483,estimacion
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2015,corrientes,False,base,1,peso,4.554696109701003,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,peso,5.0202883408188645,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,peso,5.148445012072516,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,peso,5.606547186837824,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,peso,6.236082609214717,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2015,corrientes,False,base,1,peso,4.574225295953208,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,peso,5.037040529967118,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,peso,5.166032875199132,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,peso,5.623179714776119,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,peso,6.305336191371239,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,corrientes,False,torres,1,peso,6.7496508083969085,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,corrientes,False,torres,2,peso,6.509850540743365,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,corrientes,False,torres,3,peso,6.641823539137393,verificado
@@ -1297,11 +1297,11 @@ C · Planificación y coordinación,2024,corrientes,False,clavijo_ii,1,peso,0.78
 C · Planificación y coordinación,2025,corrientes,False,clavijo_ii,2,peso,0.811344407432505,verificado
 C · Planificación y coordinación,2026,corrientes,False,clavijo_ii,3,peso,0.6593862753621135,verificado
 C · Planificación y coordinación,2027,corrientes,True,clavijo_ii,4,peso,0.6118371091544397,verificado
-A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,dpeso,0.46559223111786086,verificado
-A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,dpeso,0.1281566712536515,verificado
-A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,dpeso,0.4581021747653091,verificado
-A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,dpeso,0.6295354223768923,verificado
-A · Consejería de bienestar social (estructura actual),2020,constantes,False,torres,1,dpeso,0.5135681991821928,verificado
+A · Consejería de bienestar social (estructura actual),2016,constantes,False,clavijo_i,1,dpeso,0.46281523401391045,verificado
+A · Consejería de bienestar social (estructura actual),2017,constantes,False,clavijo_i,2,dpeso,0.12899234523201475,verificado
+A · Consejería de bienestar social (estructura actual),2018,constantes,False,clavijo_i,3,dpeso,0.4571468395769882,verificado
+A · Consejería de bienestar social (estructura actual),2019,constantes,True,clavijo_i,4,dpeso,0.6821564765951198,verificado
+A · Consejería de bienestar social (estructura actual),2020,constantes,False,torres,1,dpeso,0.44431461702567,verificado
 A · Consejería de bienestar social (estructura actual),2021,constantes,False,torres,2,dpeso,-0.23980026765354445,verificado
 A · Consejería de bienestar social (estructura actual),2022,constantes,False,torres,3,dpeso,0.39956754320629173,verificado
 A · Consejería de bienestar social (estructura actual),2023,constantes,True,torres,4,dpeso,0.14250734681472288,verificado
@@ -1309,11 +1309,11 @@ A · Consejería de bienestar social (estructura actual),2024,constantes,False,c
 A · Consejería de bienestar social (estructura actual),2025,constantes,False,clavijo_ii,2,dpeso,0.3132682859470588,verificado
 A · Consejería de bienestar social (estructura actual),2026,constantes,False,clavijo_ii,3,dpeso,0.0647072896462042,estimacion
 A · Consejería de bienestar social (estructura actual),2027,constantes,True,clavijo_ii,4,dpeso,1.2175501796108783,estimacion
-A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,dpeso,0.46559223111786174,verificado
-A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,dpeso,0.1281566712536515,verificado
-A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,dpeso,0.45810217476530823,verificado
-A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,dpeso,0.6295354223768914,verificado
-A · Consejería de bienestar social (estructura actual),2020,corrientes,False,torres,1,dpeso,0.5135681991821928,verificado
+A · Consejería de bienestar social (estructura actual),2016,corrientes,False,clavijo_i,1,dpeso,0.46281523401391045,verificado
+A · Consejería de bienestar social (estructura actual),2017,corrientes,False,clavijo_i,2,dpeso,0.12899234523201386,verificado
+A · Consejería de bienestar social (estructura actual),2018,corrientes,False,clavijo_i,3,dpeso,0.45714683957698554,verificado
+A · Consejería de bienestar social (estructura actual),2019,corrientes,True,clavijo_i,4,dpeso,0.6821564765951198,verificado
+A · Consejería de bienestar social (estructura actual),2020,corrientes,False,torres,1,dpeso,0.44431461702567,verificado
 A · Consejería de bienestar social (estructura actual),2021,corrientes,False,torres,2,dpeso,-0.23980026765354445,verificado
 A · Consejería de bienestar social (estructura actual),2022,corrientes,False,torres,3,dpeso,0.39956754320628995,verificado
 A · Consejería de bienestar social (estructura actual),2023,corrientes,True,torres,4,dpeso,0.14250734681472288,verificado
@@ -1321,11 +1321,11 @@ A · Consejería de bienestar social (estructura actual),2024,corrientes,False,c
 A · Consejería de bienestar social (estructura actual),2025,corrientes,False,clavijo_ii,2,dpeso,0.3132682859470579,verificado
 A · Consejería de bienestar social (estructura actual),2026,corrientes,False,clavijo_ii,3,dpeso,0.0647072896462042,verificado
 A · Consejería de bienestar social (estructura actual),2027,corrientes,True,clavijo_ii,4,dpeso,1.2175501796108783,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,dpeso,0.46559223111786086,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,dpeso,0.1281566712536515,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,dpeso,0.4581021747653091,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,dpeso,0.6295354223768923,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,constantes,False,torres,1,dpeso,0.5135681991821928,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,constantes,False,clavijo_i,1,dpeso,0.46281523401391045,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,constantes,False,clavijo_i,2,dpeso,0.12899234523201475,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,constantes,False,clavijo_i,3,dpeso,0.4571468395769882,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,constantes,True,clavijo_i,4,dpeso,0.6821564765951198,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,constantes,False,torres,1,dpeso,0.44431461702567,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,constantes,False,torres,2,dpeso,-0.23980026765354445,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,constantes,False,torres,3,dpeso,0.13197299839402898,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2023,constantes,True,torres,4,dpeso,0.007404278922475527,verificado
@@ -1333,11 +1333,11 @@ A · Consejería de bienestar social (estructura actual),2027,corrientes,True,cl
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2025,constantes,False,clavijo_ii,2,dpeso,0.11192262873759429,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2026,constantes,False,clavijo_ii,3,dpeso,0.5507505315803494,estimacion
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2027,constantes,True,clavijo_ii,4,dpeso,1.3029698934143985,estimacion
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,dpeso,0.46559223111786174,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,dpeso,0.1281566712536515,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,dpeso,0.45810217476530823,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,dpeso,0.6295354223768914,verificado
-"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,corrientes,False,torres,1,dpeso,0.5135681991821928,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2016,corrientes,False,clavijo_i,1,dpeso,0.46281523401391045,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2017,corrientes,False,clavijo_i,2,dpeso,0.12899234523201386,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2018,corrientes,False,clavijo_i,3,dpeso,0.45714683957698554,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2019,corrientes,True,clavijo_i,4,dpeso,0.6821564765951198,verificado
+"A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2020,corrientes,False,torres,1,dpeso,0.44431461702567,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2021,corrientes,False,torres,2,dpeso,-0.23980026765354445,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2022,corrientes,False,torres,3,dpeso,0.1319729983940272,verificado
 "A' · Consejería de bienestar social, sin fondos MRR/REACT-EU",2023,corrientes,True,torres,4,dpeso,0.007404278922475527,verificado

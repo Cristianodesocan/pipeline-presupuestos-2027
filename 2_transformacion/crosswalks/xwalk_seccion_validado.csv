@@ -1,1 +1,2 @@
 anio_origen,codigo_origen,anio_destino,codigo_destino,decision,tipo_enlace,validado_por,validado_en,nota
+2019,23,2020,23,aceptar,renombrado,ODESOCAN (petición en sesión de Claude Code),2026-12-03,"Misma consejería (código 23, asuntos sociales) con cambio de perímetro: en 2020 Empleo pasa a la sección 15 y Vivienda a la 11. Se encadena para que la serie de Bienestar Social empiece en 2015; el cambio se marca en config/rupturas_perimetro.yml."

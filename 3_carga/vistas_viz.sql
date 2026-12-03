@@ -36,15 +36,28 @@ FROM anual a
 LEFT JOIN ventana_actual v
   ON v.dimension = a.dimension AND v.vista = a.vista AND v.precios = a.precios AND v.id_estable = a.id_estable;
 
+-- denominacion_anio: el nombre que tenía la unidad ese año (la etiqueta es la del último año de su id_estable);
+-- var_*_homog: variación frente al año anterior reexpresado con la estructura del año (columna «ajustado» del Tomo 3).
+-- La web los usa en las series con cambio de perímetro (viz_rupturas.csv, config/rupturas_perimetro.yml).
 CREATE OR REPLACE VIEW {esquema}.v_viz_series AS
+WITH den AS (
+  SELECT id_estable, anio_presupuesto AS anio, MAX(denominacion_raw) AS denominacion_anio
+  FROM {esquema}.fact_presupuesto
+  WHERE serie_oficial AND version_importe = 'inicial' AND capitulo = 'TOTAL' AND id_estable IS NOT NULL
+  GROUP BY id_estable, anio_presupuesto
+)
 SELECT m.dimension, m.vista, m.id_estable, m.etiqueta, m.padre_etiqueta, m.anio, m.fase, m.precios,
-       MAX(CASE WHEN m.metrica = 'importe' THEN m.valor END)     AS importe,
-       MAX(CASE WHEN m.metrica = 'var_abs' THEN m.valor END)     AS var_abs,
-       MAX(CASE WHEN m.metrica = 'var_pct' THEN m.valor END)     AS var_pct,
-       MAX(CASE WHEN m.metrica = 'indice_2015' THEN m.valor END) AS indice_2015,
-       d.ventana, m.comparabilidad
+       MAX(CASE WHEN m.metrica = 'importe' THEN m.valor END)       AS importe,
+       MAX(CASE WHEN m.metrica = 'var_abs' THEN m.valor END)       AS var_abs,
+       MAX(CASE WHEN m.metrica = 'var_pct' THEN m.valor END)       AS var_pct,
+       MAX(CASE WHEN m.metrica = 'indice_2015' THEN m.valor END)   AS indice_2015,
+       d.ventana, m.comparabilidad,
+       MAX(CASE WHEN m.metrica = 'var_abs_homog' THEN m.valor END) AS var_abs_homog,
+       MAX(CASE WHEN m.metrica = 'var_pct_homog' THEN m.valor END) AS var_pct_homog,
+       MAX(n.denominacion_anio)                                    AS denominacion_anio
 FROM {esquema}.ana_metricas m
 LEFT JOIN {esquema}.dim_anio d ON d.anio = m.anio
+LEFT JOIN den n ON n.id_estable = m.id_estable AND n.anio = m.anio
 WHERE m.ventana = 'anual' AND m.incluye_mrr = 'si'
 GROUP BY m.dimension, m.vista, m.id_estable, m.etiqueta, m.padre_etiqueta, m.anio, m.fase, m.precios,
          d.ventana, m.comparabilidad;

@@ -164,6 +164,10 @@ figcaption { font-size: .875rem; line-height: 1.5; color: var(--text-muted); mar
 .chip { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--border); border-radius: 99px; min-height: 36px;
         padding: 4px 6px 4px 12px; font-size: 14px; background: var(--surface); color: var(--text); max-width: 100%; }
 .chip .ln { width: 16px; height: 3px; border-radius: 2px; flex: none; }
+.chip.con-det { border-radius: 14px; }
+.chip span.t.con-det { white-space: normal; max-width: min(560px, 100%); }
+.det { color: var(--text-muted); font: 400 13px/1.35 Inter; }
+.sugerencias .opc .det { flex-basis: 100%; }
 .chip span.t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 300px; }
 .chip button { border: 0; background: none; color: var(--text-muted); cursor: pointer; font-size: 20px; line-height: 1;
                min-width: 28px; min-height: 28px; padding: 0 2px; }
@@ -173,7 +177,7 @@ figcaption { font-size: .875rem; line-height: 1.5; color: var(--text-muted); mar
                   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%234F6D86' stroke-width='2'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='M11 11l4 4'/%3E%3C/svg%3E"); }
 .sugerencias { position: absolute; z-index: 5; top: 100%; left: 0; margin-top: 4px; background: var(--surface); border: 1px solid var(--border);
                border-radius: 12px; box-shadow: var(--shadow); max-height: 360px; overflow: auto; width: min(460px, calc(100vw - 32px)); padding: 4px; }
-.sugerencias .opc { display: flex; gap: 8px; align-items: baseline; width: 100%; text-align: left; padding: 9px 10px; border-radius: 8px;
+.sugerencias .opc { display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: baseline; width: 100%; text-align: left; padding: 9px 10px; border-radius: 8px;
                     font: 400 15px/1.35 Inter; color: var(--text); cursor: pointer; }
 .sugerencias .opc .cod { flex: none; font: 600 13px Inter; color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .sugerencias .opc:hover, .sugerencias .opc.activa { background: var(--accent-bg); }

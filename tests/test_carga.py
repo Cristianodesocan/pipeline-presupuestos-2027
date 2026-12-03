@@ -165,3 +165,28 @@ def test_postgres_rls_solo_vistas():
         with pytest.raises(psycopg.errors.InsufficientPrivilege):
             c.execute(f"SELECT COUNT(*) FROM {ESQUEMA}.fact_presupuesto")
         c.rollback()
+
+
+def test_vista_series_nombre_del_anio_y_variacion_homogenea(bd):
+    """v_viz_series: denominacion_anio es el nombre de ese año (fact_presupuesto) y var_*_homog sale de ana_metricas."""
+    def fp(anio, nombre):
+        return {"anio": anio, "anio_presupuesto": anio, "fase": "ley", "serie_oficial": True, "dimension": "seccion",
+                "tabla": "secciones", "codigo": "23", "codigo_unidad": "23", "capitulo": "TOTAL",
+                "version_importe": "inicial", "perimetro": "cac_cap_1_8", "importe_corriente": 1.0,
+                "id_estable": "S23_2015", "denominacion_raw": nombre}
+    filas = pd.DataFrame([fp(2019, "EMPLEO, POLÍTICAS SOCIALES Y VIVIENDA"), fp(2020, "DERECHOS SOCIALES, IGUALDAD")])
+    sincronizar(bd, "duckdb", "fact_presupuesto", filas.reindex(columns=list(TABLAS["fact_presupuesto"]["columnas"])),
+                "r1", AHORA)
+    base = {"dimension": "seccion", "vista": "organica", "id_estable": "S23_2015", "etiqueta": "BIENESTAR SOCIAL (23)",
+            "nivel": 1, "fase": "ley", "precios": "corrientes", "ventana": "anual", "comparabilidad": "continua",
+            "incluye_mrr": "si"}
+    am = [{**base, "anio": a, "metrica": m, "valor": v} for a, m, v in
+          ((2019, "importe", 609.3), (2020, "importe", 517.2), (2020, "var_pct", -15.1), (2020, "var_pct_homog", 9.6),
+           (2020, "var_abs_homog", 45.4))]
+    sincronizar(bd, "duckdb", "ana_metricas", pd.DataFrame(am).reindex(columns=list(TABLAS["ana_metricas"]["columnas"])),
+                "r1", AHORA)
+    s = bd.execute(f"SELECT * FROM {ESQUEMA}.v_viz_series ORDER BY anio").df().set_index("anio")
+    assert s.loc[2019, "denominacion_anio"] == "EMPLEO, POLÍTICAS SOCIALES Y VIVIENDA"
+    assert s.loc[2020, "denominacion_anio"] == "DERECHOS SOCIALES, IGUALDAD"
+    assert (s.loc[2020, "var_pct"], s.loc[2020, "var_pct_homog"], s.loc[2020, "var_abs_homog"]) == (-15.1, 9.6, 45.4)
+    assert pd.isna(s.loc[2019, "var_pct_homog"])

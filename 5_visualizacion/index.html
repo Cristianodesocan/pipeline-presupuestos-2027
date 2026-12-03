@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/odesocan.css?v=b34b118708">
+  <link rel="stylesheet" href="css/odesocan.css?v=75c74efaea">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 </head>
 <body>
@@ -239,6 +239,10 @@
     <aside class="notas" id="notas">
       <b>Cómo leer estos datos</b>
       <ul>
+        <li><strong>Cambios de perímetro (vista orgánica)</strong>: una consejería puede seguir siendo la misma serie aunque cambien sus carteras.
+          La sección 23, hoy Bienestar Social, fue «Cultura, Deportes, Políticas Sociales y Vivienda» en 2015 y «Empleo, Políticas Sociales y
+          Vivienda» de 2016 a 2019. El tramo que cruza cada cambio (2016 y 2020) va punteado, el tooltip y el treemap dan el nombre de cada año,
+          y en el año del cambio se muestra la variación homogénea (el año anterior reexpresado con las carteras nuevas), no la bruta.</li>
         <li><strong>Sumar varias (gráfico 1)</strong>: con el botón «Sumar varias», cada clic añade o quita una partida. Debajo del gráfico aparece
           su suma (en euros, variación interanual, % del total y parte de cada partida), y los gráficos 2 y 3 pasan a esa suma. En Funciones no se
           suman a la vez una función y una de sus subfunciones, para no contar dos veces el mismo gasto.</li>
@@ -281,10 +285,10 @@
   <div class="tooltip" id="tooltip" role="status" aria-live="polite" hidden></div>
   <!-- versiones:inicio -->
   <script type="importmap">
-  {"imports": {"./js/buscador.js": "./js/buscador.js?v=8fb521af54", "./js/comun.js": "./js/comun.js?v=8dc7e8d585", "./js/donut.js": "./js/donut.js?v=6dba127fe9", "./js/entidades.js": "./js/entidades.js?v=32ad3b1e5f", "./js/estado.js": "./js/estado.js?v=a31dba3c52", "./js/flujo.js": "./js/flujo.js?v=fd209c67b7", "./js/incrustar.js": "./js/incrustar.js?v=02a391780a", "./js/lineas.js": "./js/lineas.js?v=46febe93c5", "./js/programas_ente.js": "./js/programas_ente.js?v=21041fa2ac", "./js/ranking.js": "./js/ranking.js?v=685b387b71", "./js/recorrido.js": "./js/recorrido.js?v=069e4b0f4d", "./js/treemap.js": "./js/treemap.js?v=7b0eeb119e"}}
+  {"imports": {"./js/buscador.js": "./js/buscador.js?v=25405948d4", "./js/comun.js": "./js/comun.js?v=152ea37c5d", "./js/donut.js": "./js/donut.js?v=6dba127fe9", "./js/entidades.js": "./js/entidades.js?v=32ad3b1e5f", "./js/estado.js": "./js/estado.js?v=a31dba3c52", "./js/flujo.js": "./js/flujo.js?v=fd209c67b7", "./js/incrustar.js": "./js/incrustar.js?v=02a391780a", "./js/lineas.js": "./js/lineas.js?v=de1120c612", "./js/programas_ente.js": "./js/programas_ente.js?v=21041fa2ac", "./js/ranking.js": "./js/ranking.js?v=d62914e22a", "./js/recorrido.js": "./js/recorrido.js?v=069e4b0f4d", "./js/treemap.js": "./js/treemap.js?v=7b0eeb119e"}}
   </script>
   <!-- versiones:fin -->
-  <script type="module" src="js/app.js?v=f1e12bccdf"></script>
+  <script type="module" src="js/app.js?v=3fcbf63313"></script>
   <script>
     // Con doble clic (file://) el navegador no ejecuta módulos ni lee data/*.csv: avisar en vez de quedarse en blanco.
     if (!/^https?:$/.test(location.protocol)) {

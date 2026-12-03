@@ -4,7 +4,7 @@
 
 const NUM_TREEMAP = ["anio", "importe", "peso_total_pct", "peso_padre_pct", "var_pct_interanual",
   "delta_peso_pp_clavijo_ii", "var_pct_clavijo_ii"];
-const NUM_SERIES = ["anio", "importe", "var_abs", "var_pct", "indice_2015"];
+const NUM_SERIES = ["anio", "importe", "var_abs", "var_pct", "indice_2015", "var_abs_homog", "var_pct_homog"];
 /** Capítulos de gasto (clasificación económica). El 5 no existe en los presupuestos de la CAC. */
 export const CAPITULOS = [
   { n: 1, nombre: "Gastos de personal",
@@ -56,7 +56,8 @@ export const codigoFuncion = (id) => {
 export const sinCodigo = (t) => (t || "").replace(/\s*\([^()]*\)\s*$/, "");
 
 export async function cargarDatos() {
-  const [treemap, series, meta, capitulos, aniosInfo, transferencias, transfEntes, programasEntes, notasEntes, serieProgEntes] =
+  const [treemap, series, meta, capitulos, aniosInfo, transferencias, transfEntes, programasEntes, notasEntes, serieProgEntes,
+    rupturas] =
     await Promise.all([
     d3.csv("data/viz_treemap.csv", tipar(NUM_TREEMAP)),
     d3.csv("data/viz_series.csv", tipar(NUM_SERIES)),
@@ -72,7 +73,32 @@ export async function cargarDatos() {
     // opcional: evolución de los programas de cada ente, con su trazabilidad (gráfico 6)
     d3.csv("data/viz_entes_programas_serie.csv", (d) => ({ ...tipar(["anio", "importe", "primer_anio", "ultimo_anio", "anios"])(d),
       renombrado: d.renombrado === "True", fondos_ue: d.fondos_ue === "True" })).catch(() => []),
+    // opcional: cambios de perímetro de una serie (config/rupturas_perimetro.yml), p. ej. la sección 23 en 2016 y 2020
+    d3.csv("data/viz_rupturas.csv", tipar(["anio"])).catch(() => []),
   ]);
+  // Series con cambio de perímetro: en cada año se muestra el nombre de ese año (la etiqueta de la serie es la del último),
+  // también en el treemap, para que se vea qué carteras agrupaba entonces la consejería.
+  const clave3 = (d) => `${d.dimension}|${d.vista}|${d.id_estable}`;
+  const rupturasPorSerie = d3.group(rupturas.sort((a, b) => a.anio - b.anio), clave3);
+  const nombreAnio = new Map();
+  for (const d of series) if (d.denominacion_anio && rupturasPorSerie.has(clave3(d))) nombreAnio.set(`${clave3(d)}|${d.anio}`, d.denominacion_anio);
+  const conCodigo = (nombre, etiqueta) => `${nombre} (${(/\(([^()]+)\)\s*$/.exec(etiqueta || "") || [])[1] || ""})`.replace(/ \(\)$/, "");
+  for (const d of treemap) {
+    const n = nombreAnio.get(`${clave3(d)}|${d.anio}`);
+    if (n) d.etiqueta = conCodigo(n, d.etiqueta);
+  }
+  /** Etapas de nombre de una serie con cambio de perímetro: [{nombre, desde, hasta}], de la más antigua a la actual. */
+  const etapasNombre = (dimension, vista, id) => {
+    const filas = series.filter((d) => d.dimension === dimension && d.vista === vista && d.id_estable === id
+      && d.precios === "corrientes" && d.denominacion_anio).sort((a, b) => a.anio - b.anio);
+    const out = [];
+    for (const d of filas) {
+      const u = out[out.length - 1];
+      if (u && u.nombre === d.denominacion_anio && u.hasta === d.anio - 1) u.hasta = d.anio;
+      else out.push({ nombre: d.denominacion_anio, desde: d.anio, hasta: d.anio });
+    }
+    return out;
+  };
   const infoAnio = new Map(aniosInfo.map((d) => [d.anio, d]));
   const vistaEstructura = [...new Set(treemap.map((d) => d.vista))].find((v) => v && v.startsWith("estructura_")) || "estructura";
   const anios = [...new Set(series.map((d) => d.anio))].sort((a, b) => a - b);
@@ -136,6 +162,18 @@ export async function cargarDatos() {
 
   return {
     treemap, series, meta, anios, ultimo, fases, ventanas, actual, vistaEstructura,
+    /** Cambios de perímetro de una serie: [{anio, nota}] (el año es el primero con el perímetro nuevo). */
+    rupturas: (dimension, vista, id) => rupturasPorSerie.get(`${dimension}|${vista}|${id}`) || [],
+    /** Nombre que tenía en ese año una serie con cambio de perímetro (null si no tiene cambios o no hay dato). */
+    nombreEnAnio: (dimension, vista, id, anio) => nombreAnio.get(`${dimension}|${vista}|${id}|${anio}`) || null,
+    /** «antes: NOMBRE (2016-2019) · NOMBRE (2015)» de una serie con cambio de perímetro; "" si no tiene. */
+    nombresAnteriores(dimension, vista, id) {
+      if (!rupturasPorSerie.has(`${dimension}|${vista}|${id}`)) return "";
+      const e = etapasNombre(dimension, vista, id);
+      const previas = e.slice(0, -1).reverse()
+        .map((x) => `${x.nombre} (${x.desde === x.hasta ? x.desde : `${x.desde}-${x.hasta}`})`);
+      return previas.length ? `antes: ${previas.join(" · ")}` : "";
+    },
     ventanaActual: { base: actual ? actual.inicio - 1 : ultimo - 3, fin: Math.min(actual ? actual.fin : ultimo, ultimo) },
     ultimaCarga: (meta.find((d) => d.id === "ultima_carga") || {}).valor,
     hayCapitulos: capitulos.length > 0,

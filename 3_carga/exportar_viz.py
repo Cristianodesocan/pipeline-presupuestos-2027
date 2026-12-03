@@ -5,6 +5,7 @@
 
 Ambas fuentes usan las mismas vistas (vistas_viz.sql), así que el CSV es idéntico salvo diferencias de carga.
 Orden estable de filas para que los cambios se puedan revisar con git diff.
+Además escribe viz_rupturas.csv (cambios de perímetro de config/rupturas_perimetro.yml, con su id_estable).
 """
 import argparse
 import os
@@ -12,6 +13,7 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -46,6 +48,28 @@ def leer_vistas(fuente: str, confirmar: bool) -> dict[str, pd.DataFrame]:
     return out
 
 
+def rupturas(series: pd.DataFrame, ruta: Path = RAIZ / "config" / "rupturas_perimetro.yml") -> pd.DataFrame:
+    """config/rupturas_perimetro.yml → filas (dimension, vista, id_estable, anio, nota). El id_estable es el de la
+    serie que en ese año lleva el código (sale de viz_series: etiqueta «… (código)»). Falla si no se encuentra."""
+    conf = yaml.safe_load(ruta.read_text(encoding="utf-8")) if ruta.exists() else None
+    regla = (conf or {}).get("rupturas") or []
+    filas = []
+    for r in regla:
+        s = series[(series.dimension == r["dimension"]) & (series.vista == r["vista"]) & (series.anio == r["anio"])
+                   & series.etiqueta.str.endswith(f"({r['codigo']})")]
+        ids = s.id_estable.unique()
+        if len(ids) != 1:
+            raise SystemExit(f"rupturas_perimetro.yml: {r['dimension']}/{r['vista']} {r['codigo']} {r['anio']}: "
+                             f"{len(ids)} series con ese código (se esperaba 1)")
+        anterior = series[(series.id_estable == ids[0]) & (series.vista == r["vista"]) & (series.anio == r["anio"] - 1)]
+        if anterior.empty:
+            raise SystemExit(f"rupturas_perimetro.yml: {ids[0]} no tiene {r['anio'] - 1}: la serie no es continua "
+                             "(¿falta validar el enlace en el crosswalk?)")
+        filas.append({"dimension": r["dimension"], "vista": r["vista"], "id_estable": ids[0], "anio": int(r["anio"]),
+                      "nota": " ".join(str(r["nota"]).split())})
+    return pd.DataFrame(filas, columns=["dimension", "vista", "id_estable", "anio", "nota"])
+
+
 def normalizar_tipos(df: pd.DataFrame) -> pd.DataFrame:
     """Mismo CSV desde DuckDB y PostgreSQL: años enteros aunque haya nulos; decimales como float."""
     for c in df.columns:
@@ -71,6 +95,11 @@ def main() -> int:
         df.to_csv(destino, index=False)
         resumen[destino.name] = len(df)
         print(f"  {destino.relative_to(RAIZ)}: {len(df)} filas")
+    series = pd.read_csv(DATA / "viz_series.csv", dtype={"id_estable": str})
+    rup = rupturas(series)
+    rup.to_csv(DATA / "viz_rupturas.csv", index=False)
+    resumen["viz_rupturas.csv"] = len(rup)
+    print(f"  5_visualizacion/data/viz_rupturas.csv: {len(rup)} filas")
     if not resumen.get("viz_treemap.csv"):
         print("AVISO: viz_treemap y viz_series están vacías hasta que se cargue ana_metricas (fase 4).")
     log_evento("exportar_viz", fuente=args.fuente, filas=resumen)

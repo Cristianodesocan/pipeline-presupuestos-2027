@@ -1,0 +1,27 @@
+# Cambios de perímetro dentro de una serie continua (3_carga/exportar_viz.py → 5_visualizacion/data/viz_rupturas.csv).
+#
+# Una serie puede seguir siendo «la misma» unidad (el crosswalk enlaza sus códigos año a año) aunque cambien las
+# carteras que agrupa. La web dibuja punteado el tramo que cruza el cambio, pone el nombre de cada año en el tooltip
+# y en el treemap, y en el año del cambio da la variación homogénea (el año anterior reexpresado con la estructura
+# nueva, columna «ajustado» del Tomo 3) en vez de la bruta.
+#
+#   dimension, vista   las de viz_series.csv (seccion / organica)
+#   codigo             código de la unidad en el año del cambio; el id_estable se resuelve con dim_<dimension>
+#   anio               primer año con el perímetro nuevo
+#   nota               qué entra y qué sale (se muestra en la leyenda y en el tooltip)
+
+rupturas:
+  - dimension: seccion
+    vista: organica
+    codigo: "23"
+    anio: 2016
+    nota: >-
+      En 2016 la consejería asume Empleo (antes en Empleo, Industria y Comercio, sección 15) y cede Cultura y
+      Deportes (a Turismo, Cultura y Deportes, sección 16).
+  - dimension: seccion
+    vista: organica
+    codigo: "23"
+    anio: 2020
+    nota: >-
+      En 2020 la consejería cede Empleo (a Economía, Conocimiento y Empleo, sección 15) y Vivienda (a Obras
+      Públicas, Transportes y Vivienda, sección 11); queda Derechos Sociales, Igualdad, Diversidad y Juventud.

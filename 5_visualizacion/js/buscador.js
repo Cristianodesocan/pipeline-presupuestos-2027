@@ -17,7 +17,7 @@ export function crearBuscador({ contenedor, opciones, alElegir, placeholder, eti
   const lista = document.createElement("div"); lista.className = "sugerencias"; lista.id = uid; lista.hidden = true;
   lista.setAttribute("role", "listbox");
   lista.setAttribute("aria-label", etiqueta);
-  const indice = opciones.map((o) => normalizar(`${o.codigo || ""} ${o.etiqueta} ${o.grupo || ""}`));
+  const indice = opciones.map((o) => normalizar(`${o.codigo || ""} ${o.etiqueta} ${o.grupo || ""} ${o.detalle || ""}`));
   let visibles = [], activa = -1;
 
   const abrir = (si) => { lista.hidden = !si; input.setAttribute("aria-expanded", String(si)); };
@@ -47,6 +47,7 @@ export function crearBuscador({ contenedor, opciones, alElegir, placeholder, eti
       const b = document.createElement("div"); b.className = "opc"; b.id = `${uid}-${i}`; b.setAttribute("role", "option");
       if (o.codigo) { const c = document.createElement("span"); c.className = "cod"; c.textContent = o.codigo; b.append(c); }
       b.append(document.createTextNode(o.etiqueta));
+      if (o.detalle) { const s = document.createElement("small"); s.className = "det"; s.textContent = o.detalle; b.append(s); }
       b.addEventListener("mousedown", (e) => e.preventDefault());   // que el input no pierda el foco antes del clic
       b.addEventListener("click", () => elegir(o));
       lista.append(b);
